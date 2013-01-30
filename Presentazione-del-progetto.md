@@ -1,9 +1,7 @@
-Progetto portale DemocracyOnline
-
-Questo documento vuole essere un’analisi sommaria dei servizi che deve offrire il nuovo portale. Le idee ed il contributo di tutti è benvenuto.
+QUesta pagina è un'analisi sommaria dei servizi che deve offrire il nuovo portale. Le idee ed il contributo di tutti è benvenuto.
 
 # Introduzione
-Il seguente documento descrive le varie funzionalità offerte dal portale DemocracyOnline. 
+Il seguente documento descrive le varie funzionalità offerte dal portale Airesis - Scegli di partecipare. 
 
 Il portale è un'applicazione, dall'aspetto social, concentrato sul confronto e sull'esposizione di idee e proposte. 
 
