@@ -13,3 +13,20 @@ Nell'ultima parte del documento vedremo qualche configurazione avanzata per perm
 
 # 2. Preparazione dell'ambiente
 
+## 2.1. Installare Ruby
+
+## 2.2. Installare Rubygems
+
+## 2.3. Installare Rails
+
+## 2.4. Installare PostgreSQL 9.1
+
+## 2.5. Installare Redis IO
+
+## 2.6. Installare SOLR su Apache Tomca
+
+# 3. Installare Airesis
+
+# 4. Installazione dei servizi
+
+# 5. Configurazione di Rails con Apache WebServer
