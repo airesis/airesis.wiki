@@ -1,7 +1,7 @@
 # Installation Istructions
 # Installation Istructions
 Here is the complete guide to install Airesis in your local environment. Is divided into sections so you can install modules as you need them
-[Installation Istructions](wiki/Installation)
+[Installation Istructions](wiki/Installation-Instruction)
 
 # REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
