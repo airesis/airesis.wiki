@@ -122,8 +122,7 @@ Precompilare gli assets di progetto con
 `rake assets:precompile`
 
 Inizializzare l’applicazione con
-
-rails s -e production
+`rails s -e production`
 
 L’applicazione sarà ora started and running e raggiungibile su http://localhost:3000. Per fare il binding dell’applicazione su un indirizzo specifico eseguire il comando rails con l’opzione -b X.X.X.X
 
@@ -134,20 +133,17 @@ I servizi da eseguire sono i seguenti:
 * Server Faye  (RealTime publisher)
 * SOLR (indicizzatore contenuti)
 * Redis (database noSQL per cache e code)
-*  Postgres  (database)
+* Postgres  (database)
 
 # 5. Configurazione di Rails con Apache WebServer (opzionale)
 Installare passenger
-
-gem install passenger
+`gem install passenger`
 
 installare Apache
-
-passenger-install-apache2-module
+`passenger-install-apache2-module`
 
 e seguire le istruzioni a schermo
 
 modificare la configurazione di apache come indicato nell’installazione appena terminata
-
-sudo vim /etc/apache2/apache2.conf
+`sudo vim /etc/apache2/apache2.conf`
 
