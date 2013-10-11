@@ -135,7 +135,7 @@ I servizi da eseguire sono i seguenti:
 * Redis (database noSQL per cache e code)
 * Postgres  (database)
 
-# 5. Configurazione di Rails con Apache WebServer (opzionale)
+# 5. Configuring Rails with Apache WebServer (only in production)
 Installare passenger
 `gem install passenger`
 
