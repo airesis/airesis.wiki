@@ -7,7 +7,7 @@ Scaricare la versione desiderata dal repository pubblico ufficiale o dal reposit
 configurare l’applicazione modificando i seguenti file:
 
 `database.yml`
-impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
+copiare il file database.yml.example in  database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
 `environment.rb`
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
