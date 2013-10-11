@@ -17,7 +17,7 @@ Per l'installazione di Airesis in produzione su un proprio server ci si può riv
 
 [Environment Configuration](wiki/Environment-Configuration)
 
-[Airesis Installation](wiki/Installation-Instruction)
+[Airesis Installation](wiki/Airesis-Installation)
 
 # REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
