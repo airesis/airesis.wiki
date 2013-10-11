@@ -4,12 +4,12 @@ When there will be difference between Debian and Windows they will be underlined
 It's taken from an Italian Guide so it will be in Italian Language and we will slowly translate it.
 Maybe you can help us doing it! ;)
 
-# 1. Introduzione
+# 1. Preface
 Questa guida permette, se seguita passo passo, di installare completamente Airesis su un sistema Linux con distribuzione Debian senza difficoltà. 
 Airesis necessita di diversi servizi e configurazioni per essere avviato. 
 Si tratta di una applicazione RubyOnRails standard quindi qualsiasi procedura di installazione di una applicazione di questo tipo va bene. 
-In questa guida copriremo sia l'installazione di tutte le applicazioni necessarie che la configurazione iniziale. 
-Nell'ultima parte del documento vedremo qualche configurazione avanzata per permettere una clusterizzazione dell'applicazione e il suo deploy dietro ad Apache.
+In questa guida copriremo sia l'installazione di tutte le applicazioni necessarie che la configurazione iniziale necessarie per lo **sviluppo**. 
+Per l'installazione di Airesis in produzione su un proprio server ci si può rivolgere al Team di Sviluppo che fornisce servizi di assistenza e manutenzione.
 
 # 2. Preparazione dell'ambiente
 Installare una qualsiasi versione di Linux sul server. La guida farà riferimento ad una distribuzione Debian Based e quindi alcuni comandi potrebbero non essere presenti in distribuzioni non derivate da debian.
@@ -71,12 +71,6 @@ riavviare postgres
 E' indispensabile installare anche Redis IO. La procedura è la seguente:
 `sudo apt-get install redis-server`
 
-## 2.6. Installare SOLR su Apache Tomcat (opzionale)
-SOLR è il servizio di indicizzazione dei contenuti di di Airesis. 
-Se si utilizza la funzionalità di ricerca libera dei testi è necessario installare e configurare adeguatamente tale servizio.
-
-TODO
-
 # 3. Installare Airesis
 
 ##3.1 - Scaricare Airesis da Git
@@ -88,7 +82,7 @@ Scaricare la versione desiderata dal repository pubblico ufficiale o dal reposit
 configurare l’applicazione modificando i seguenti file:
 
 `database.yml`
-impostando sotto la sezione production la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
+impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
 `environment.rb`
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
@@ -97,34 +91,30 @@ Compilare le costanti necessarie per i vari servizi di IdentityProvider (se util
 impostare la url del sito
 
 `config/initializer/resque.rb`
-la connessione a Redis.IO
+connection to Redis.IO
 
 `config/initializer/constants.rb`
-nome del sito e email di contatto
+website name and contact email addresses
 
 `config/initializers/maktoub.rb`
-layout e informazioni sulle email
+layout e email settings
 
-TODO
 
-3.2 - Inizializzazione applicazione e database 
-Installare il Bundler con
+3.2 - Application and Database Initialization
+Install Bundler with
 
 `gem install bundler`
 
-Installare le gemme con
+Install necessary gems with
 `bundle install`
 
 Creare il database e popolarlo con le informazioni iniziali tramite il comando
 `rake db:setup`
 
-Precompilare gli assets di progetto con
-`rake assets:precompile`
-
 Inizializzare l’applicazione con
-`rails s -e production`
+`rails s -e development`
 
-L’applicazione sarà ora started and running e raggiungibile su http://localhost:3000. Per fare il binding dell’applicazione su un indirizzo specifico eseguire il comando rails con l’opzione -b X.X.X.X
+L’applicazione sarà ora started and running e raggiungibile su http://localhost:3000. 
 
 # 4. Installazione dei servizi
 I servizi da eseguire sono i seguenti:
@@ -134,16 +124,4 @@ I servizi da eseguire sono i seguenti:
 * SOLR (indicizzatore contenuti)
 * Redis (database noSQL per cache e code)
 * Postgres  (database)
-
-# 5. Configuring Rails with Apache WebServer (only in production)
-Installare passenger
-`gem install passenger`
-
-installare Apache
-`passenger-install-apache2-module`
-
-e seguire le istruzioni a schermo
-
-modificare la configurazione di apache come indicato nell’installazione appena terminata
-`sudo vim /etc/apache2/apache2.conf`
 
