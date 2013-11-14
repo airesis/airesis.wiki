@@ -1,6 +1,3 @@
-
-Airesis - Scegli di partecipare
-===========================================
 La prima web application per l'e-democracy completamente OpenSource e gratuita
 
 
