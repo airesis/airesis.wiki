@@ -6,3 +6,4 @@ Here is a list of all the REST services currently available. It comes also with 
 * [Proposals summary](Proposals-Summary)
 * [Group proposals list](Group-Proposals-List)
 * [Proposal detail](Proposal-Detail) 
+* [Post a contribute in a proposal](ProposalComment-Post)
