@@ -9,19 +9,19 @@
 **Example**:
 
     {"debate": {
-    "id": 1,
-    "count": 579
+      "id": 1,
+      "count": 579
     },
     "votation": {
-    "id": 2,
-    "count": 57
+      "id": 2,
+      "count": 57
     },
     "voted": {
-    "id": 3,
-    "count": 72
+      "id": 3,
+      "count": 72
     },
     "revision": {
-    "id": 4,
-    "count": 29
+      "id": 4,
+      "count": 29
     }
     }
