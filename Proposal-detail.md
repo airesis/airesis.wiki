@@ -2,7 +2,7 @@
 
 **Method**: GET
 
-**Address**: /proposals/ID
+**Address**: /proposals/ID.json
 
 **Description**: Retrieve all the proposal useful data
 
