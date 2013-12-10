@@ -9,6 +9,7 @@
 **Request Example**:
 
 **Response Example**:
+
     empty response with 200 OK
 
     {"error":true}
