@@ -2,7 +2,11 @@
 
 **Method**: GET
 
-**Address**: /groups/GROUP_ID/tab_list.json?state=1
+**Address**: /tab_list.json
+
+**Params**:
+  * state: specify the state required [1,2,3,4]
+  * group_id: specify the group id
 
 **Description**: Retrieve all the proposals in a specific state
 
