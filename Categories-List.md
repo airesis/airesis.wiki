@@ -2,7 +2,7 @@
 
 **Method**: GET
 
-**Address**: /proposal_categories
+**Address**: /proposal_categories.json
 
 **Description**: Retrieve all the categories defined in the portal app
 
