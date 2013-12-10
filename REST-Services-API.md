@@ -3,6 +3,6 @@ Here is a list of all the REST services currently available. It comes also with 
 * [Authentication](Authentication)
 * [Categories list](Categories-List)
 * [Open Space proposals summary](OpenSpace-Summary)
-* [Proposals summary](Proposals-List)
+* [Proposals summary](Proposals-Summary)
 * [Group proposals list](Group-Proposals-List)
 * [Proposal detail](Proposal-Detail) 
