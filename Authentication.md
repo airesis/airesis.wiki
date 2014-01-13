@@ -12,4 +12,29 @@ That's a simple example of how to do it:
 7. **Client:** HTTP GET /groups/1/proposals/ID_OF_PROTECTED_PROPOSAL.json?auth_token=ASDERfsfgewrvsa@#$%5
 8. **Server:** status=200, show you the ultra secret group proposal
 
-That's it! Just simple and stupid...if it works...
+That's it! Just simple and stupid...
+
+
+### PHP Example
+`<html>
+<body>
+<?php
+$auth_url = 'https://www.airesis.it/tokens.json';
+$curl = curl_init($auth_url);
+$curl_post_data = array(
+        'email' => 'YOUR_EMAIL',
+        'password' => 'YOUR_PASSWORD'
+);
+curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
+curl_setopt($curl, CURLOPT_POST, true);
+curl_setopt($curl, CURLOPT_POSTFIELDS, $curl_post_data);
+$curl_response = curl_exec($curl);
+curl_close($curl);
+$decoded = json_decode($curl_response);
+$token = $decoded->token;
+echo 'Your token: ' . $token;
+echo '<br/>';
+
+?>
+</body>
+</html>`
