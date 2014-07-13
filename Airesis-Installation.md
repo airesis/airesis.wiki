@@ -9,7 +9,7 @@ configurare l’applicazione modificando i seguenti file:
 `database.yml`
 copiare il file database.yml.example in  database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
-Attenzione: la password della sezione development deve coincidere con la password di postgresql che avete installato in precedenza, altrimenti non riuscirà a collegarsi per creare le tables.
+Attenzione: la password della sezione development deve coincidere con la password di postgresql.
 
 `environment.rb`
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
