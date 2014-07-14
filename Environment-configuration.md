@@ -53,6 +53,8 @@ con
 riavviare postgres
 `sudo service postgresql restart`
 
+Attenzione: la versione 9.1 di postgresql è disponibile per Ubuntu 12, ma non è disponibile per ubuntu 10 e 14.
+
 ## 5. Installare Redis IO
 E' indispensabile installare anche Redis IO. La procedura è la seguente:
 `sudo apt-get install redis-server`
