@@ -7,12 +7,16 @@ Scaricare la versione desiderata dal repository pubblico ufficiale o dal reposit
 configurare l’applicazione modificando i seguenti file:
 
 `database.yml`
-copiare il file database.yml.example in  database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
+copiare il file database.yml.example in database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
 Attenzione: la password della sezione development deve coincidere con la password di postgresql installato precedentemente.
 
 `environment.rb`
+copiare il file environment.rb.example in environment.rb 
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
+
+`paypal.yml`
+copiare il file paypal.yml.example in paypal.yml
 
 `production.rb`
 impostare la url del sito
