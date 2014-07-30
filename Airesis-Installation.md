@@ -48,7 +48,7 @@ Lanciare l'installazione di airesis (si popolerà il database con le informazion
 Inizializzare l’applicazione con
 `rails s -e development`
 
-L’applicazione sarà ora started and running e raggiungibile su http://localhost:3000. 
+L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000](http://localhost:3000). 
 
 # 3. Installazione dei servizi
 I servizi da eseguire sono i seguenti:
