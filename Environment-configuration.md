@@ -2,7 +2,7 @@ Installare una qualsiasi versione di Linux sulla propria macchina. La guida farÃ
 
 Aggiornare lâ€™ambiente tramite il comando
 
-sudo apt-get update && sudo apt-get upgrade
+`sudo apt-get update && sudo apt-get upgrade`
 
 ## 1. Installare Ruby
 Per installare Ruby si utilizza rvm e devo essere digitati i seguenti comandi
