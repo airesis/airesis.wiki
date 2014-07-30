@@ -35,11 +35,11 @@ layout e email settings
 
 
 ###2.1 - Application and Database Initialization
-Install Bundler with
+Installare il Bundler con il comando
 
 `gem install bundler`
 
-Install necessary gems with
+Installare le gemme necessarie con il comando
 `bundle install`
 
 Lanciare l'installazione di airesis (si popolerà il database con le informazioni iniziali) tramite il comando
