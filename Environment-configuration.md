@@ -57,3 +57,15 @@ salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 ## 5. Installare Redis IO
 * E' indispensabile installare anche Redis IO. La procedura è la seguente:
 `sudo apt-get install redis-server`
+
+## 6. Strumenti Aggiuntivi: Installare RubyMine
+È consigliato utilizzare RubyMine invece del normale terminale per l'installazione,l'avvio e la gestione di Airesis.
+
+* Per utilizzare RubyMine è necessario installare OpenJDK
+`sudo apt-get install openjdk-7-jre`
+
+* Scaricare RubyMine da [http://www.jetbrains.com/ruby/download/](http://www.jetbrains.com/ruby/download/)
+
+* Estrarre utilizzando il comando `tar xfz RubyMine-6.3.3.tar.gz`
+
+* Avviare `rubymine.sh` dalla sotto-cartella bin
