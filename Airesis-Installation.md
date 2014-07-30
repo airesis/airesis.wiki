@@ -49,7 +49,7 @@ L’applicazione sarà ora started and running e raggiungibile su http://localho
 
 # 3. Installazione dei servizi
 I servizi da eseguire sono i seguenti:
-* Un’istanza di resque:scheduler (schedulatore di eventi)
+* Un’istanza dello schedulatore di eventi con il comando `rake resque:scheduler`
 * Almeno una istanza di resque:work (processore servizi Rails)
 * Server Faye  (RealTime publisher)
 * SOLR (indicizzatore contenuti) con il comando `rake sunspot:solr:start`
