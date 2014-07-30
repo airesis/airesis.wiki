@@ -46,6 +46,7 @@ e modificare la riga
 `local all postgres peer`
 con
 `local all postgres md5`
+
 salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 
 riavviare postgres
