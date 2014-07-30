@@ -2,46 +2,46 @@ Installare una qualsiasi versione di Linux sulla propria macchina. La guida far�
 
 Aggiornare l’ambiente tramite il comando
 
-`sudo apt-get update && sudo apt-get upgrade`
+* `sudo apt-get update && sudo apt-get upgrade`
 
 ## 1. Installare Ruby
-Per installare Ruby si utilizza rvm e devo essere digitati i seguenti comandi
+* Per installare Ruby si utilizza rvm e devo essere digitati i seguenti comandi
 `sudo apt-get install curl`
 `\curl -L https://get.rvm.io | bash -s stable`
 `source ~/.rvm/scripts/rvm`
 
-rvm installerà le dipendenze necessarie con il comando
+* rvm installerà le dipendenze necessarie con il comando
 `rvm requirements`
 
-installare Ruby 1.9.3
+* installare Ruby 1.9.3
 `rvm install 1.9.3`
 
-definire Ruby 1.9.3 la versione di default del sistema
+* definire Ruby 1.9.3 la versione di default del sistema
 `rvm use 1.9.3 --default`
 
-al termine dare il comando
+* al termine dare il comando
 `ruby -v`
 
 per verificare la corretta installazione.
 
 ## 2. Installare Rubygems
-`rvm rubygems current`
+* `rvm rubygems current`
 
 ## 3. Installare Rails
-`gem install rails`
+* `gem install rails`
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
 ## 4. Installare PostgreSQL 9.1
-`sudo apt-get install postgresql-9.1`
+* `sudo apt-get install postgresql-9.1`
 
 Attenzione: la versione 9.1 di postgresql è disponibile per Ubuntu 12, ma non è disponibile per ubuntu 10 e 14.
 
-modificare la password dell’utente postgres con
+* modificare la password dell’utente postgres con
 `sudo -u postgres psql template1`
 `ALTER USER postgres with encrypted password 'your_password';`
 `\q`
 
-aprire il file
+* aprire il file
 `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
 
 e modificare la riga
@@ -51,7 +51,7 @@ con
 
 salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 
-riavviare postgres
+* riavviare postgres
 `sudo service postgresql restart`
 
 ## 5. Installare Redis IO
