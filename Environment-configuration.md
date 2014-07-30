@@ -57,7 +57,7 @@ salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 * E' indispensabile installare anche Redis IO. La procedura è la seguente:
 `sudo apt-get install redis-server`
 
-## 6. Strumenti Aggiuntivi: RubyMine & pgAdmin
+## 6. Consigliati: RubyMine & pgAdmin
 È consigliato utilizzare RubyMine invece del normale terminale per l'installazione,l'avvio e la gestione di Airesis e pgAdmin per la gestione dei database di PostgreSQL.
 
 * Per utilizzare RubyMine è necessario installare OpenJDK
