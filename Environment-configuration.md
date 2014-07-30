@@ -43,7 +43,7 @@ aprire il file
 `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
 
 e modificare la riga
-`local all postgres`
+`local all postgres peer`
 con
 `local all postgres md5`
 
