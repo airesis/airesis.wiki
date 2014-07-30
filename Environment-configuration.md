@@ -21,7 +21,6 @@ Aggiornare l’ambiente tramite il comando
 
 * al termine dare il comando
 `ruby -v`
-
 per verificare la corretta installazione.
 
 ## 2. Installare Rubygems
