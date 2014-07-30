@@ -42,8 +42,8 @@ Install Bundler with
 Install necessary gems with
 `bundle install`
 
-Creare il database e popolarlo con le informazioni iniziali tramite il comando
-`rake db:setup`
+Lanciare l'installazione di airesis (si popolerà il database con le informazioni iniziali) tramite il comando
+`rake airesis:setup`
 
 Inizializzare l’applicazione con
 `rails s -e development`
@@ -53,7 +53,7 @@ L’applicazione sarà ora started and running e raggiungibile su http://localho
 # 3. Installazione dei servizi
 I servizi da eseguire sono i seguenti:
 * Un’istanza dello schedulatore di eventi con il comando `rake resque:scheduler`
-* Almeno una istanza di resque:work (processore servizi Rails)
+* Almeno una istanza del processore servizi Rails con il comando `rake resque:work` 
 * Server Faye  (RealTime publisher)
 * SOLR (indicizzatore contenuti) con il comando `rake sunspot:solr:start`
 * Redis (database noSQL per cache e code)
