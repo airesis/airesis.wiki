@@ -52,7 +52,7 @@ I servizi da eseguire sono i seguenti:
 * Un’istanza di resque:scheduler (schedulatore di eventi)
 * Almeno una istanza di resque:work (processore servizi Rails)
 * Server Faye  (RealTime publisher)
-* SOLR (indicizzatore contenuti) con il comando "rake sunspot:solr:start"
+* SOLR (indicizzatore contenuti) con il comando `rake sunspot:solr:start`
 * Redis (database noSQL per cache e code)
 * Postgres  (database)
 
