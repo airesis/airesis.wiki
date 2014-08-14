@@ -33,8 +33,6 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 ## 4. Installare PostgreSQL 9.1
 * `sudo apt-get install postgresql-9.1`
 
-Attenzione: la versione 9.1 di PostgreSQL è disponibile per Ubuntu 12, ma non è disponibile per ubuntu 10 e 14.
-
 * modificare la password dell’utente postgres con
 `sudo -u postgres psql template1`
 `ALTER USER postgres with encrypted password 'your_password';`
