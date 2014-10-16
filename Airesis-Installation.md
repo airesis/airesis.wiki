@@ -1,11 +1,11 @@
 ##1 - Scaricare Airesis da Git
 La seguente procedura di installazione è valida per qualsiasi versione di Airesis attualmente presente.
 
-1. Installare il comando Git con `sudo apt-get install git`
+* Installare il comando Git con `sudo apt-get install git`
 
 Scaricare la versione desiderata dal repository pubblico ufficiale o dal repository sul quale risiede la propria fork personalizzata.
 
-2. `git clone git://github.com/coorasse/Airesis.git`
+* `git clone git://github.com/coorasse/Airesis.git`
 
 ##2 - Configurare l’applicazione
 Configurare l’applicazione modificando i seguenti file:
@@ -44,13 +44,13 @@ layout e email settings
 * Installare le gemme necessarie con il comando
 `DEBUG=1 bundle install` 
 
-Lanciare l'installazione di airesis (si popolerà il database con le informazioni iniziali) tramite il comando
+* Lanciare l'installazione di airesis (si popolerà il database con le informazioni iniziali) tramite il comando
 `rake airesis:setup`
 
-Inizializzare l’applicazione con
+* Inizializzare l’applicazione con
 `rails s -e development`
 
-L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000](http://localhost:3000). 
+* L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000](http://localhost:3000). 
 
 # 3. Installazione dei servizi
 I servizi da eseguire sono i seguenti:
