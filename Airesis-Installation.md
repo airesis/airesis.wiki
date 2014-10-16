@@ -1,11 +1,11 @@
 ##1 - Scaricare Airesis da Git
 La seguente procedura di installazione è valida per qualsiasi versione di Airesis attualmente presente.
 
-* Installare il comando Git con `sudo apt-get install git`
+1. Installare il comando Git con `sudo apt-get install git`
 
 Scaricare la versione desiderata dal repository pubblico ufficiale o dal repository sul quale risiede la propria fork personalizzata.
 
-* `git clone git://github.com/coorasse/Airesis.git`
+2. `git clone git://github.com/coorasse/Airesis.git`
 
 ##2 - Configurare l’applicazione
 Configurare l’applicazione modificando i seguenti file:
@@ -60,4 +60,3 @@ I servizi da eseguire sono i seguenti:
 * SOLR (indicizzatore contenuti) con il comando `rake sunspot:solr:start`
 * Redis (database noSQL per cache e code)
 * Postgres  (database)
-
