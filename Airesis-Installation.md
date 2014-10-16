@@ -44,7 +44,7 @@ Installare il Bundler con il comando
 Installare le gemme necessarie con il comando
 `bundle install` 
 
-(Se volete visualizzare la lista delle gem che installate usate questo comando invece del precedente `DEBUG=1 bundle install`)
+_(Se volete visualizzare la lista delle gem che installate usate questo comando invece del precedente `DEBUG=1 bundle install`)_
 
 Lanciare l'installazione di airesis (si popolerà il database con le informazioni iniziali) tramite il comando
 `rake airesis:setup`
