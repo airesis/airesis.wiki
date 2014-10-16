@@ -4,7 +4,8 @@ La seguente procedura di installazione è valida per qualsiasi versione di Aires
 * Installare il comando Git con `sudo apt-get install git`
 
 Scaricare la versione desiderata dal repository pubblico ufficiale o dal repository sul quale risiede la propria fork personalizzata.
-`git clone git://github.com/coorasse/Airesis.git`
+
+* `git clone git://github.com/coorasse/Airesis.git`
 
 ##2 - Configurare l’applicazione
 configurare l’applicazione modificando i seguenti file:
