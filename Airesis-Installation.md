@@ -8,41 +8,40 @@ Scaricare la versione desiderata dal repository pubblico ufficiale o dal reposit
 * `git clone git://github.com/coorasse/Airesis.git`
 
 ##2 - Configurare l’applicazione
-configurare l’applicazione modificando i seguenti file:
+Configurare l’applicazione modificando i seguenti file:
 
-`database.yml`
+* `database.yml`
 copiare il file database.yml.example in database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
 Attenzione: la password della sezione development deve coincidere con la password di PostgreSQL installato precedentemente.
 
-`environment.rb`
+* `environment.rb`
 copiare il file environment.rb.example in environment.rb 
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
 
-`paypal.yml`
+* `paypal.yml`
 copiare il file paypal.yml.example in paypal.yml
 
-`production.rb`
+* `production.rb`
 impostare la url del sito
 
-`config/initializer/resque.rb`
+* `config/initializer/resque.rb`
 connection to Redis.IO
 
-`config/initializer/constants.rb`
+* `config/initializer/constants.rb`
 website name and contact email addresses
 
-`config/initializers/maktoub.rb`
+* `config/initializers/maktoub.rb`
 layout e email settings
 
 
 ###2.1 - Application and Database Initialization
-Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
+* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
 
-Installare il Bundler con il comando
-
+* Installare il Bundler con il comando
 `gem install bundler`
 
-Installare le gemme necessarie con il comando
+* Installare le gemme necessarie con il comando
 `DEBUG=1 bundle install` 
 
 Lanciare l'installazione di airesis (si popolerà il database con le informazioni iniziali) tramite il comando
