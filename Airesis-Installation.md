@@ -35,6 +35,8 @@ layout e email settings
 
 
 ###2.1 - Application and Database Initialization
+Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
+
 Installare il Bundler con il comando
 
 `gem install bundler`
