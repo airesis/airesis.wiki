@@ -56,7 +56,7 @@ layout e email settings
 I servizi da eseguire sono i seguenti:
 * SOLR (indicizzatore contenuti) con il comando `bundle exec rake sunspot:solr:start`
   
-(ricordate che SOLR necessita di Java Runtime, se non lo avete potete installarlo con il comando `sudo apt-get install default-jre`)
+(ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo tenete installato potete farlo con il comando `sudo apt-get install default-jre`)
 
 * Un’istanza dello schedulatore di eventi con il comando `rake resque:scheduler`
 
