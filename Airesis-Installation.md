@@ -1,3 +1,5 @@
+**Attenzione:** Assicuratevi di aver completato prima la guida [Environment configuration](https://github.com/coorasse/Airesis/wiki/Environment-configuration) prima di procedere con l'installazione di Airesis.
+
 ##1 - Scaricare Airesis da Git
 La seguente procedura di installazione è valida per qualsiasi versione di Airesis attualmente presente.
 
