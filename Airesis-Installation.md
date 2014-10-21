@@ -54,10 +54,15 @@ layout e email settings
 
 # 3. Installazione dei servizi
 I servizi da eseguire sono i seguenti:
-* Un’istanza dello schedulatore di eventi con il comando `rake resque:scheduler`
-* Almeno una istanza del processore servizi Rails con il comando `rake resque:work` 
-* Server Faye  (RealTime publisher)
 * SOLR (indicizzatore contenuti) con il comando `bundle exec rake sunspot:solr:start`
   (ricordate che SOLR necessita di Java Runtime, se non lo avete potete installarlo con il comando `sudo apt-get install default-jre`
+
+* Un’istanza dello schedulatore di eventi con il comando `rake resque:scheduler`
+
+* Almeno una istanza del processore servizi Rails con il comando `rake resque:work` 
+
+* Server Faye  (RealTime publisher)
+
 * Redis (database noSQL per cache e code)
+
 * Postgres  (database)
