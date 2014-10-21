@@ -61,7 +61,7 @@ salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 * Per utilizzare RubyMine è necessario installare OpenJDK
 `sudo apt-get install openjdk-7-jre`
 
-* Scaricare RubyMine da [http://www.jetbrains.com/ruby/download/](http://www.jetbrains.com/ruby/download/)
+* Scaricare [RubyMine](http://www.jetbrains.com/ruby/download/) 
 
 * Estrarre utilizzando il comando `tar xfz RubyMine-6.3.3.tar.gz`
 
