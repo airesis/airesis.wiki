@@ -43,6 +43,9 @@ layout e email settings
 * Installare il Bundler con il comando
 `gem install bundler`
 
+* Installare il pacchetto libqt4-dev con il comando
+`sudo apt-get install libqt4-dev` 
+
 * Installare le gemme necessarie con il comando
 `DEBUG=1 bundle install` 
 
