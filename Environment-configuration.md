@@ -9,7 +9,7 @@ Aggiornare l’ambiente tramite il comando
 
  `sudo apt-get install curl`
 
- `\curl -L https://get.rvm.io | bash -s stable`
+ `\curl -L https://get.rvm.io | bash`
 
  `source ~/.rvm/scripts/rvm`
 
