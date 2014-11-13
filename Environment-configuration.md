@@ -21,7 +21,7 @@ Aggiornare l’ambiente tramite il comando
 
 * definire Ruby 2.1.0 la versione di default del sistema
 
-`rvm use 2.1.0 --default`
+ `rvm use 2.1.0 --default`
 
 * al termine dare il comando
 `ruby -v`
