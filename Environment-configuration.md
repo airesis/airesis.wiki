@@ -1,4 +1,5 @@
-Installare una qualsiasi versione di Linux sulla propria macchina. La guida farà riferimento ad una distribuzione Debian Based e quindi alcuni comandi potrebbero non essere presenti in distribuzioni non derivate da debian.
+Installare una qualsiasi versione di Linux sulla propria macchina. 
+La guida è basata su Airesis 4.0.5 e farà riferimento ad Ubuntu 14.10 (una distribuzione Debian Based) e quindi alcuni comandi potrebbero non essere presenti o diversi in distribuzioni non derivate da debian.
 
 Aggiornare l’ambiente tramite il comando
 
