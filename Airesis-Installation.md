@@ -17,7 +17,7 @@ Configurare l’applicazione modificando i seguenti file:
 * `database.yml`
 copiare il file database.yml.example in database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
-Attenzione: la password della sezione development deve coincidere con la password di PostgreSQL installato precedentemente.
+**Attenzione:** la password della sezione development deve coincidere con la password di PostgreSQL installato precedentemente.
 
 * `application.yml`
 copiare il file application.example.yml in application.example.yml 
