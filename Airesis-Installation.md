@@ -17,8 +17,8 @@ copiare il file database.yml.example in database.yml impostando sotto la sezione
 
 Attenzione: la password della sezione development deve coincidere con la password di PostgreSQL installato precedentemente.
 
-* `environment.rb`
-copiare il file environment.rb.example in environment.rb 
+* `application.yml`
+copiare il file application.example.yml in application.example.yml 
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
 
 * `paypal.yml`
