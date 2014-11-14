@@ -50,11 +50,11 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 * aprire il file "pg_hba.conf" con il comando
 `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
 
-e modificare la riga **local all postgres peer** con **local all postgres md5**
+ e modificare la riga _local all postgres peer_ con _**local all postgres md5**_
 
-salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
+ salvate la modifica con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 
-* riavviare postgres
+* riavviare PostgreSQL
 `sudo service postgresql restart`
 
 ## 5. Installare Redis IO
