@@ -39,7 +39,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 ## 4. Installare PostgreSQL 9.4
 * `sudo apt-get install postgresql postgresql-contrib`
 
-* modificare la password dell’utente postgres con
+* modificare la password dell’utente postgres con i seguenti comandi
 
  `sudo -u postgres psql template1`
  
@@ -47,13 +47,10 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
  `\q`
 
-* aprire il file
+* aprire il file "pg_hba.conf" con il comando
 `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
 
-e modificare la riga
-`local all postgres peer`
-con
-`local all postgres md5`
+e modificare la riga **local all postgres peer** con **local all postgres md5**
 
 salvate con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 
