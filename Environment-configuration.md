@@ -25,14 +25,11 @@ Aggiornare l’ambiente tramite il comando
 `ruby -v`
 per verificare la corretta installazione.
 
-## 2. Installare Rubygems
-* `rvm rubygems current`
-
-## 3. Installare Rails
+## 2. Installare Rails
 * `gem install rails`
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-## 4. Installare PostgreSQL 9.3
+## 3. Installare PostgreSQL 9.3
 * `sudo apt-get install postgresql postgresql-contrib`
 
 * modificare la password dell’utente postgres con i seguenti comandi
@@ -56,12 +53,12 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 * riavviare PostgreSQL
 `sudo service postgresql restart`
 
-## 5. Installare Redis IO
+## 4. Installare Redis IO
 * E' indispensabile installare anche Redis IO. La procedura è la seguente:
 
  `sudo apt-get install redis-server`
 
-## 6. Consigliati: RubyMine & pgAdmin
+## 5. Consigliati: RubyMine & pgAdmin
 È consigliato utilizzare RubyMine invece del normale terminale per l'installazione,l'avvio e la gestione di Airesis e pgAdmin per la gestione dei database di PostgreSQL.
 
 * Per utilizzare RubyMine è necessario installare OpenJDK
