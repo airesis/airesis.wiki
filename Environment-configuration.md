@@ -50,7 +50,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 * aprire il file "pg_hba.conf" con il comando
 `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
 
- e modificare la riga _local all postgres peer_ con _**local all postgres md5**_
+ e modificare la riga _**local all postgres peer**_ con _**local all postgres md5**_
 
  salvate la modifica con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
 
