@@ -43,9 +43,9 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
  `sudo -u postgres psql template1`
  
- `ALTER USER postgres with password 'tua_password';`
+ `ALTER USER postgres with password 'your_password';`
  
- (cambiare **_tua_password_** con la password che volete inserire)
+ (cambiare **_your_password_** con la password che volete inserire)
 
  `\q`
 
