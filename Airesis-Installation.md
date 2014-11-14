@@ -57,7 +57,7 @@ layout e email settings
 
 Alla prima schermata premete **_Invio_** due volte per avviare l'installazione, si popolerà il database. 
 
-In seguito il programma vi farà due domande: la prima vi chiederà se volete abilitare la registrazione ad Airesis anche tramite i social networks (scegliete premendo **_Y_** o **_N_**) la seconda vi chiederà se volete abilitare il Recaptcha (scegliete premendo **_Y_** o **_N_**).
+In seguito il programma vi farà due domande: la prima vi chiederà se volete abilitare la registrazione ad Airesis anche tramite i social networks (scegliete premendo **_Y_** o **_N_**), la seconda vi chiederà se volete abilitare il Recaptcha (scegliete premendo **_Y_** o **_N_**).
 
 * Inizializzare l’applicazione con
 `rails s -e development`
