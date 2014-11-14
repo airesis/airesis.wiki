@@ -56,6 +56,7 @@ layout e email settings
 `rake airesis:setup`
 
 Alla prima schermata premete **_Invio_** due volte per avviare l'installazione, si popolerà il database. 
+
 In seguito il programma vi chiederà se volete abilitare la registrazione ad Airesis anche tramite i social networks (scegliete premendo Y o N) e vi chiederà se volete abilitare il Recaptcha (scegliete premendo Y o N).
 Fatto!
 
