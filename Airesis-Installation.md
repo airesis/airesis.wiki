@@ -52,12 +52,8 @@ layout e email settings
 * Installare le gemme necessarie con il comando
 `DEBUG=1 bundle install` 
 
-* Lanciare l'installazione di Airesis tramite il comando
-`rake airesis:setup`
-
-Alla prima schermata premete **_Invio_** due volte per avviare l'installazione, si popolerà il database. 
-
-In seguito il programma vi farà due domande: la prima vi chiederà se volete abilitare la registrazione ad Airesis anche tramite i social networks (scegliete premendo **_Y_** o **_N_**), la seconda vi chiederà se volete abilitare il Recaptcha (scegliete premendo **_Y_** o **_N_**).
+* Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
+`rake db:setup`
 
 * Inizializzare l’applicazione con
 `rails s`
