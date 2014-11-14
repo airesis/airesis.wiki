@@ -70,4 +70,4 @@ I servizi da eseguire sono i seguenti:
   
 (ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo avete installato potete farlo con il comando `sudo apt-get install default-jre`)
 
-* Un’istanza di Sidekiq con il comando `sidekiq`
+* Sidekiq con il comando `sidekiq`
