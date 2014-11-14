@@ -60,7 +60,7 @@ Alla prima schermata premete **_Invio_** due volte per avviare l'installazione, 
 In seguito il programma vi farà due domande: la prima vi chiederà se volete abilitare la registrazione ad Airesis anche tramite i social networks (scegliete premendo **_Y_** o **_N_**), la seconda vi chiederà se volete abilitare il Recaptcha (scegliete premendo **_Y_** o **_N_**).
 
 * Inizializzare l’applicazione con
-`rails s -e development`
+`rails s`
 
 * L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
@@ -70,10 +70,4 @@ I servizi da eseguire sono i seguenti:
   
 (ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo avete installato potete farlo con il comando `sudo apt-get install default-jre`)
 
-* Un’istanza dello schedulatore di eventi con il comando `rake resque:scheduler`
-
-* Almeno una istanza del processore servizi Rails con il comando `rake resque:work` 
-
-* Server Faye  (RealTime publisher)
-
-* Redis (database noSQL per cache e code)
+* Un’istanza di Sidekiq con il comando `sidekiq`
