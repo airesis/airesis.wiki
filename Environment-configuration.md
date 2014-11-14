@@ -36,8 +36,8 @@ per verificare la corretta installazione.
 * `gem install rails`
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-## 4. Installare PostgreSQL 9.1
-* `sudo apt-get install postgresql-9.1`
+## 4. Installare PostgreSQL 9.4
+* `sudo apt-get install postgresql postgresql-contrib`
 
 * modificare la password dell’utente postgres con
 `sudo -u postgres psql template1`
