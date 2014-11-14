@@ -77,5 +77,3 @@ I servizi da eseguire sono i seguenti:
 * Server Faye  (RealTime publisher)
 
 * Redis (database noSQL per cache e code)
-
-* Postgres  (database)
