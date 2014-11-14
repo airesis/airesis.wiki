@@ -40,9 +40,12 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 * `sudo apt-get install postgresql postgresql-contrib`
 
 * modificare la password dell’utente postgres con
-`sudo -u postgres psql template1`
-`ALTER USER postgres with encrypted password 'your_password';`
-`\q`
+
+ `sudo -u postgres psql template1`
+ 
+ `ALTER USER postgres with encrypted password 'your_password';`
+
+ `\q`
 
 * aprire il file
 `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
