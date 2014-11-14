@@ -1,6 +1,6 @@
 Installare una qualsiasi versione di Linux sulla propria macchina.
  
-_La guida è basata su Airesis 4.0.5 e farà riferimento ad Ubuntu 14.10 (una distribuzione Debian Based) e quindi alcuni comandi potrebbero non essere presenti o diversi in distribuzioni non derivate da debian._
+_La guida è basata su Airesis 4.0.6 e farà riferimento ad Ubuntu 14.04 (una distribuzione Debian Based) e quindi alcuni comandi potrebbero non essere presenti o diversi in distribuzioni non derivate da debian._
 
 Aggiornare l’ambiente tramite il comando
 
@@ -36,7 +36,7 @@ per verificare la corretta installazione.
 * `gem install rails`
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-## 4. Installare PostgreSQL 9.4
+## 4. Installare PostgreSQL 9.3
 * `sudo apt-get install postgresql postgresql-contrib`
 
 * modificare la password dell’utente postgres con i seguenti comandi
