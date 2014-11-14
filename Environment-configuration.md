@@ -48,7 +48,8 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
  `\q`
 
 * aprire il file "pg_hba.conf" con il comando
-`sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
+
+ `sudo nano /etc/postgresql/9.1/main/pg_hba.conf`
 
  e modificare la riga _**local all postgres peer**_ con _**local all postgres md5**_
 
