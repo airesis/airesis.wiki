@@ -1,4 +1,4 @@
-QUesta pagina è un'analisi sommaria dei servizi che deve offrire il nuovo portale. Le idee ed il contributo di tutti è benvenuto.
+Questa pagina è un'analisi sommaria dei servizi che deve offrire il nuovo portale. Le idee ed il contributo di tutti è benvenuto.
 
 # Introduzione
 Il seguente documento descrive le varie funzionalità offerte dal portale Airesis - Scegli di partecipare. 
