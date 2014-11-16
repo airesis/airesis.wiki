@@ -61,7 +61,7 @@ layout e email settings
 
 * L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
-##3. Installazione dei servizi
+##3. Esecuzione dei servizi
 I servizi da eseguire sono i seguenti:
 * SOLR (indicizzatore contenuti) con il comando `bundle exec rake sunspot:solr:start`
   
