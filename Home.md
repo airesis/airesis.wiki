@@ -1,11 +1,11 @@
-# Installation Istructions
-# Installation Istructions
-Ecco la guida completa per installare Airesis nell'ambiente locale.  È diviso in sezioni in modo da poter
-installare i moduli quando se ne ha bisogno.
-Si consiglia di utilizzare una distribuzione basata su Debian (es. Ubuntu), ma i passaggi sono gli stessi anche in ambiente Windows.
+# 1. Prefazione
 
-# 1. Preface
-Questa guida permette, se seguita passo passo, di installare completamente Airesis su un sistema Linux con distribuzione Debian senza difficoltà. 
+[Che cos'è Airesis](https://github.com/coorasse/Airesis/wiki/Airesis---Scegli-di-partecipare)
+
+# 2. Istruzioni per l'installazione
+Ecco la guida completa per installare Airesis nell'ambiente locale.  È divisa in sezioni in modo da poter
+installare i moduli quando se ne ha bisogno.
+Questa guida permette, se seguita passo passo, di installare completamente Airesis su un sistema Linux con distribuzione Debian (es. Ubuntu) senza difficoltà, ma i passaggi sono gli stessi anche in ambiente Windows.
 Airesis necessita di diversi servizi e configurazioni per essere avviato. 
 Si tratta di una applicazione RubyOnRails standard quindi qualsiasi procedura di installazione di una applicazione di questo tipo va bene. 
 Per l'installazione di Airesis in produzione su un proprio server ci si può rivolgere anche al Team di Sviluppo che fornisce servizi di assistenza e manutenzione.
@@ -18,9 +18,9 @@ Per l'installazione di Airesis in produzione su un proprio server ci si può riv
 
 [[Italian] Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Airesis-Installation)
 
-# REST Services
+# 3. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
 
-# Release Notes
+# 4. Release Notes
 We have a complete list of release notes (in italian) located here: [Release Notes](https://docs.google.com/document/d/1C8cwT7DB4fp3Oq-har2ZxGRT1g0msLn3cCaYBOUD-70/edit)
