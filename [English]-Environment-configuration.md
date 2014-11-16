@@ -66,12 +66,12 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
 * To connect to the database:
 
-Name: _Airesis_
+ Name: _Airesis_
 
-Host: _localhost_
+ Host: _localhost_
 
-Username: _postgres_
+ Username: _postgres_
 
-Password: _ the password you entered in PostgreSQL_
+ Password: _ the password you entered in PostgreSQL_
 
 Once completed this guide you can switch to the guide
