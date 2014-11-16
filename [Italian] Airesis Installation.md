@@ -68,7 +68,7 @@ per il layout e le impostazioni delle email
 
  `rails s`
 
-* L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
+* L’applicazione sarà ora avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
 ##4. Esecuzione dei servizi
 I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
