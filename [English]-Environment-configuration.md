@@ -13,11 +13,11 @@ Updating the environment with the command
 
 * rvm may install the necessary dependencies with the command
 
-`rvm requirements`
+ `rvm requirements`
 
 * install Ruby 2.1.0
 
-`rvm install 2.1.0`
+ `rvm install 2.1.0`
 
 * define Ruby 2.1.0 version system default
 
