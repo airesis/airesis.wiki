@@ -1,2 +1,25 @@
 **Caution:** Make sure you have completed the guide [Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration) before proceeding with the installation of Airesis.
 
+_This guide is based on Airesis v 4.0.6 and will refer to Ubuntu 14.04 (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
+
+## 1 - Download Airesis from Git
+The following installation procedure is valid for any version of Airesis currently present.
+
+* Install Git with the command `sudo apt-get install git`
+
+Download the desired version from the repository public official or from the repository of your fork customized.
+
+* `git clone git://github.com/coorasse/Airesis.git`
+
+## 2 - Configure the application
+Configure the application by changing the following files:
+
+* `database.yml`
+rename the file "database.example.yml" in "database.yml"
+
+Here you can edit user and password database of Airesis.
+
+** Warning: ** database passwords of Airesis must match the password of PostgreSQL installed previously.
+
+
+
