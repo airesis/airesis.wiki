@@ -1,12 +1,8 @@
 # Installation Istructions
 # Installation Istructions
-Here is the complete guide to install Airesis in your local environment. Is divided into sections so you can 
-install modules as you need them.
-Here is a complete list of operations to install Airesis on your machine.
-We suggest you to use a Debian-based Distribution but the steps are the same on a Windows Environment too.
-When there will be difference between Debian and Windows they will be underlined.
-It's taken from an Italian Guide so it will be in Italian Language and we will slowly translate it.
-Maybe you can help us doing it! ;)
+Ecco la guida completa per installare Airesis nell'ambiente locale.  È diviso in sezioni in modo da poter
+installare i moduli quando se ne ha bisogno.
+Si consiglia di utilizzare una distribuzione basata su Debian (es. Ubuntu), ma i passaggi sono gli stessi anche in ambiente Windows.
 
 # 1. Preface
 Questa guida permette, se seguita passo passo, di installare completamente Airesis su un sistema Linux con distribuzione Debian senza difficoltà. 
