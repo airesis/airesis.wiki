@@ -19,7 +19,7 @@ rename the file "database.example.yml" in "database.yml"
 
 Here you can edit user and password database of Airesis.
 
-** Warning: ** database passwords of Airesis must match the password of PostgreSQL installed previously.
+**Warning:** database passwords of Airesis must match the password of PostgreSQL installed previously.
 
 
 
