@@ -45,7 +45,7 @@ website name and contact email addresses
 layout e email settings
 
 
-###2.1 - Application and Database Initialization
+###2.1 - Installazione e primo avvio di Airesis
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
 
 * Installare il Bundler con il comando
@@ -64,14 +64,15 @@ layout e email settings
 
  `rake db:setup`
 
-* Inizializzare l’applicazione con
+* Inizializzare l’applicazione con il comando
 
  `rails s`
 
 * L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
 ##3. Esecuzione dei servizi
-I servizi da eseguire sono i seguenti:
+I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
+
 * SOLR (indicizzatore contenuti) con il comando `bundle exec rake sunspot:solr:start`
   
 (ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo avete installato potete farlo con il comando `sudo apt-get install default-jre`)
