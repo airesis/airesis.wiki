@@ -42,7 +42,7 @@ per la connessione con Redis.IO
 website name and contact email addresses
 
 * `config/initializers/maktoub.rb`
-layout e email settings
+per il layout e le impostazioni delle email
 
 
 ##3. Installazione e primo avvio di Airesis
