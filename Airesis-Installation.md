@@ -44,6 +44,7 @@ layout e email settings
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
 
 * Installare il Bundler con il comando
+
 `gem install bundler`
 
 * Installare i pacchetti _libpq-dev_ e _libqt4-dev_ necessari per le gemme con il comando
@@ -51,9 +52,11 @@ layout e email settings
  `sudo apt-get install libpq-dev libqt4-dev` 
 
 * Installare le gemme necessarie con il comando
+
 `DEBUG=1 bundle install` 
 
 * Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
+
 `rake db:setup`
 
 * Inizializzare l’applicazione con
