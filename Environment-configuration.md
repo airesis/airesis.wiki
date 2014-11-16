@@ -65,7 +65,11 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 `sudo apt-get install pgadmin3`
 
 * Per la connessione ai database:
+
 Nome: Airesis
+
 Host: localhost
+
 Username: postgres
+
 Password: la password che avete inserito in PostgreSQL
