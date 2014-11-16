@@ -73,7 +73,9 @@ layout e email settings
 ## 4. Execution Services
 The services to be performed, with other instances of the terminal, are the following:
 
-* SOLR (indexer content) with the command `bundle exec rake sunspot:solr:start`
+* SOLR (indexer content) with the command 
+
+ `bundle exec rake sunspot:solr:start`
 
 (remember that SOLR requires Java Runtime to start, if you have not installed, you can do it with the command `sudo apt-get install default-jre`)
 
