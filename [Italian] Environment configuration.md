@@ -54,7 +54,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 `sudo service postgresql restart`
 
 ## 4. Installare Redis IO
-* E' indispensabile installare anche Redis IO. La procedura è la seguente:
+* E' indispensabile installare anche Redis IO. Il comando è il seguente:
 
  `sudo apt-get install redis-server`
 
