@@ -26,6 +26,7 @@ Compilare le costanti necessarie per i vari servizi di IdentityProvider (se util
 * `paypal.yml`
 rinominare il file paypal.yml.example in paypal.yml
 
+**Facoltativi:**
 * `production.rb`
 impostare la url del sito
 
