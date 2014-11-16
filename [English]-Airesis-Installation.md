@@ -47,3 +47,17 @@ layout e email settings
 
 ## 3. Installation and first start of Airesis
 * Set the terminal in the location of the folder of your Airesis (Example. _cd Airesis_)
+
+* Install the Bundler with the command
+
+ `gem install bundler`
+
+* Install the packages _libpq-dev_ and _libqt4-dev_ necessary for gems with the command
+
+ `sudo apt-get install libpq-dev libqt4-dev` 
+
+* Install the gems you need with the command
+
+ `DEBUG=1 bundle install` 
+
+* Launch the installation of Airesis through the command (will populate the database)
