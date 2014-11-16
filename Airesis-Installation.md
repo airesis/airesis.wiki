@@ -24,7 +24,7 @@ rinominare il file application.example.yml in application.yml
 Compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
 
 * `paypal.yml`
-rinominare il file paypal.yml.example in paypal.yml
+rinominare il file paypal.example.yml in paypal.yml
 
 **Facoltativi:**
 * `production.rb`
