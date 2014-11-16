@@ -58,10 +58,14 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
  `sudo apt-get install redis-server`
 
-## 5. Consigliato: RubyMine & pgAdmin
+## 5. Consigliato: pgAdmin
 È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
 
 * Per installare pgAdmin
 `sudo apt-get install pgadmin3`
 
 * Per la connessione ai database:
+Nome: Airesis
+Host: localhost
+Username: postgres
+Password: la password che avete inserito in PostgreSQL
