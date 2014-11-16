@@ -45,7 +45,7 @@ layout e email settings
 
 * Installare il Bundler con il comando
 
-`gem install bundler`
+ `gem install bundler`
 
 * Installare i pacchetti _libpq-dev_ e _libqt4-dev_ necessari per le gemme con il comando
 
@@ -53,14 +53,15 @@ layout e email settings
 
 * Installare le gemme necessarie con il comando
 
-`DEBUG=1 bundle install` 
+ `DEBUG=1 bundle install` 
 
 * Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
 
-`rake db:setup`
+ `rake db:setup`
 
 * Inizializzare l’applicazione con
-`rails s`
+
+ `rails s`
 
 * L’applicazione sarà ora started and running e raggiungibile su [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
