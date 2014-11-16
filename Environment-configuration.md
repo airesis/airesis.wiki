@@ -58,17 +58,10 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
  `sudo apt-get install redis-server`
 
-## 5. Consigliati: RubyMine & pgAdmin
-È consigliato utilizzare RubyMine invece del normale terminale per l'installazione,l'avvio e la gestione di Airesis e pgAdmin per la gestione dei database di PostgreSQL.
-
-* Per utilizzare RubyMine è necessario installare OpenJDK
-`sudo apt-get install openjdk-7-jre`
-
-* Scaricare [RubyMine](http://www.jetbrains.com/ruby/download/) 
-
-* Estrarre utilizzando il comando `tar xfz RubyMine-6.3.3.tar.gz`
-
-* Avviare `rubymine.sh` dalla sotto-cartella bin
+## 5. Consigliato: RubyMine & pgAdmin
+È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
 
 * Per installare pgAdmin
 `sudo apt-get install pgadmin3`
+
+* Per la connessione ai database:
