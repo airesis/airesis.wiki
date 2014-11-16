@@ -38,7 +38,7 @@ the operation will take a bit 'of time. Be patient.
  
  `ALTER USER postgres with password 'your_password';`
 
-(change **_your_password_** with the password that you want to insert)
+ (change **_your_password_** with the password that you want to insert)
 
  `\q`
 
@@ -46,5 +46,32 @@ the operation will take a bit 'of time. Be patient.
 
  `sudo nano /etc/postgresql/9.3/main/pg_hba.conf`
 
-and change the line _**local all postgres peer**_ with _**local all postgres md5**_
+ and change the line _**local all postgres peer**_ with _**local all postgres md5**_
 
+ saved the change with `Ctrl+O` and then `Enter`. Finally outputs with `Ctrl+X`
+
+* restart PostgreSQL
+`sudo service postgresql restart`
+
+## 4. Install Redis IO
+* You must also install Redis IO. The procedure is the following:
+
+ `sudo apt-get install redis-server`
+
+## 5. Recommended: pgAdmin
+It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
+
+* To install pgAdmin
+`sudo apt-get install pgadmin3`
+
+* To connect to the database:
+
+  Name: _Airesis_
+
+  Host: _localhost_
+
+  Username: _postgres_
+
+  Password: _ the password you entered in PostgreSQL_
+
+Once completed this guide you can switch to the guide
