@@ -66,10 +66,10 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 * Per la connessione ai database:
 
-Nome: Airesis
+ Nome: _Airesis_
 
-Host: localhost
+ Host: _localhost_
 
-Username: postgres
+ Username: _postgres_
 
-Password: la password che avete inserito in PostgreSQL
+ Password: _la password che avete inserito in PostgreSQL_
