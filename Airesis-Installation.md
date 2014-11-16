@@ -15,7 +15,7 @@ Scaricare la versione desiderata dal repository pubblico ufficiale o dal reposit
 Configurare l’applicazione modificando i seguenti file:
 
 * `database.yml`
-rinominare il file _database.example.yml_ in _database.yml_ impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
+rinominare il file database.example.yml in database.yml impostando sotto la sezione development la connessione al database. Inserire il nome di un database ancora inesistente che verrà creato in automatico.
 
 **Attenzione:** la password della sezione development deve coincidere con la password di PostgreSQL installato precedentemente.
 
