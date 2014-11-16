@@ -16,6 +16,7 @@ Configurare l’applicazione modificando i seguenti file:
 
 * `database.yml`
 rinominare il file "database.example.yml" in "database.yml" 
+
 Qui puoi modificare utente e password dei database di Airesis.
 
 **Attenzione:** le password dei database di Airesis devono coincidere con le password di PostgreSQL installato precedentemente.
