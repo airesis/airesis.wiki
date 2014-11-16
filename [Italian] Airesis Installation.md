@@ -36,7 +36,7 @@ Qui puoi aggiungere i dati per il servizio PayPal.
 impostare la url del sito
 
 * `config/initializer/resque.rb`
-connection to Redis.IO
+per la connessione con Redis.IO
 
 * `config/initializer/constants.rb`
 website name and contact email addresses
