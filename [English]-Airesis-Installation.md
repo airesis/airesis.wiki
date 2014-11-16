@@ -61,3 +61,20 @@ layout e email settings
  `DEBUG=1 bundle install` 
 
 * Launch the installation of Airesis through the command (will populate the database)
+
+ `rake db:setup`
+
+* Initialize the application with the command
+
+ `rails s`
+
+* The application will now be launched and accessed at
+
+## 4. Execution Services
+The services to be performed, with other instances of the terminal, are the following:
+
+* SOLR (indexer content) with the command `bundle exec rake sunspot:solr:start`
+
+(remember that SOLR requires Java Runtime to start, if you have not installed, you can do it with the command `sudo apt-get install default-jre`)
+
+* Sidekiq with the command `sidekiq`
