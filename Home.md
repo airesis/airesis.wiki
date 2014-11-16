@@ -2,6 +2,8 @@
 
 [Che cos'è Airesis](https://github.com/coorasse/Airesis/wiki/Airesis---Scegli-di-partecipare)
 
+[Presentazione del progetto](https://github.com/coorasse/Airesis/wiki/Presentazione-del-progetto)
+
 # 2. Istruzioni per l'installazione
 Ecco la guida completa per installare Airesis nell'ambiente locale.  È divisa in sezioni in modo da poter
 installare i moduli quando se ne ha bisogno.
