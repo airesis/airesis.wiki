@@ -15,16 +15,19 @@ Scaricare la versione desiderata dal repository pubblico ufficiale o dal reposit
 Configurare l’applicazione modificando i seguenti file:
 
 * `database.yml`
-rinominare il file "database.example.yml" in "database.yml" Qui puoi modificare utente e password dei database di Airesis.
+rinominare il file "database.example.yml" in "database.yml" 
+Qui puoi modificare utente e password dei database di Airesis.
 
 **Attenzione:** le password dei database di Airesis devono coincidere con le password di PostgreSQL installato precedentemente.
 
 * `application.yml`
 rinominare il file "application.example.yml" in "application.yml" 
+
 Qui puoi compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha.
 
 * `paypal.yml`
 rinominare il file "paypal.example.yml" in "paypal.yml" 
+
 Qui puoi aggiungere i dati per il servizio PayPal.
 
 **Facoltativi:**
