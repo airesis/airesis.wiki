@@ -21,5 +21,29 @@ Here you can edit user and password database of Airesis.
 
 **Warning:** database passwords of Airesis must match the password of PostgreSQL installed previously.
 
+* `application.yml`
+rename the file "application.example.yml" in "application.yml"
+
+Here you can fill in the necessary constants for the various services IdentityProvider (if used), and GoogleMaps Recaptcha.
+
+* `paypal.yml`
+rename the file "paypal.example.yml" in "paypal.yml"
+
+Here you can add data for the PayPal service.
+
+**Optional:**
+* `production.rb`
+set the url of the site
+
+* `config/initializer/resque.rb`
+for the connection with Redis.IO
+
+* `config/initializer/constants.rb`
+website name and contact email addresses
+
+* `config/initializers/maktoub.rb`
+layout e email settings
 
 
+## 3. Installation and first start of Airesis
+* Set the terminal in the location of the folder of your Airesis (Example. _cd Airesis_)
