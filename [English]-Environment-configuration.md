@@ -1,6 +1,6 @@
 Install any version of Linux on your machine.
 
-_This guide is based on Airesis v 4.0.6 and will refer to Ubuntu 14.04 (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
+_This guide is based on Airesis v. 4.0.6 and will refer to Ubuntu 14.04 (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
 
 Updating the environment with the command
 
