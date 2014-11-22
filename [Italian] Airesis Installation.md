@@ -75,7 +75,8 @@ I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
 
 * SOLR (indicizzatore contenuti) con il comando 
 
- `bundle exec rake sunspot:solr:start`
+Per avviarlo: `bundle exec rake sunspot:solr:start`
+Per fermarlo: `bundle exec sunspot-solr stop`
   
 (ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo avete installato potete farlo con il comando `sudo apt-get install default-jre`)
 
