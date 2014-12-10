@@ -24,7 +24,9 @@ Qui puoi modificare utente e password dei database di Airesis.
 * `application.yml`
 rinominare il file "application.example.yml" in "application.yml" 
 
-Qui puoi compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha. Potete consultare anche questa guida dettagliata: [Guida "application.xml"](test)
+Qui puoi compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha. 
+
+Potete consultare anche questa guida dettagliata: [Guida "application.xml"](test)
 
 * `paypal.yml`
 rinominare il file "paypal.example.yml" in "paypal.yml" 
