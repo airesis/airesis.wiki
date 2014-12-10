@@ -26,7 +26,7 @@ rinominare il file "application.example.yml" in "application.yml"
 
 Qui puoi compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha. 
 
-Potete consultare anche questa guida dettagliata: [Guida "application.xml"](test)
+Potete consultare anche questa guida dettagliata: [Guida "application.xml"](https://github.com/coorasse/Airesis/wiki/Come-configurare-%22application.xml%22)
 
 * `paypal.yml`
 rinominare il file "paypal.example.yml" in "paypal.yml" 
