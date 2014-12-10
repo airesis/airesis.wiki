@@ -20,13 +20,13 @@ GOOGLE_APP_SECRET: "inserisci qui il secret"
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un applicazione google da [questa](https://developers.google.com/google-apps/) pagina 
 
-##2 - Configurare l'account email del supporto segnalazioni
+##2 - Configurare l'account del supporto segnalazioni
 error reporting addresses
 
 ERROR_SENDER: "inserite qui l'email delle segnalazioni"
-#can also be a list of addresses separated by comma
+
 ERROR_RECEIVER: ""
-#if you add this line exceptions will not be delivered
+
 DISABLE_ERROR_NOTIFICATION: ""
 
 ##3 - Configurare i dati per l'accesso in amministratore
