@@ -1,23 +1,23 @@
 ##1 - Configurare le applicazione social
 ####1.1[Facoltativo] Configurare l'applicazione Facebook
 
-FACEBOOK_APP_ID: "inserisci qui l'id"
+FACEBOOK_APP_ID: "_inserisci qui l'id_"
 
-FACEBOOK_APP_SECRET: "inserisci qui il secret"
+FACEBOOK_APP_SECRET: "_inserisci qui il secret_"
 
 Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida
 
 ####1.2[Facoltativo] Configurare l'applicazione Twitter
 
-TWITTER_APP_ID: "inserisci qui l'id"
-TWITTER_APP_SECRET: "inserisci qui il secret"
+TWITTER_APP_ID: "_inserisci qui l'id_"
+TWITTER_APP_SECRET: "_inserisci qui il secret_"
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un applicazione twitter da [questa](https://dev.twitter.com/) pagina 
 
 ####1.3[Facoltativo] Configurare l'applicazione Google
 
-GOOGLE_APP_ID: "inserisci qui l'id"
-GOOGLE_APP_SECRET: "inserisci qui il secret"
+GOOGLE_APP_ID: "_inserisci qui l'id_"
+GOOGLE_APP_SECRET: "_inserisci qui il secret_"
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un applicazione google da [questa](https://developers.google.com/google-apps/) pagina 
 
@@ -35,10 +35,10 @@ APP_SHORT_NAME: "Airesis"
 
 APP_LONG_NAME: "Airesis - Scegli di partecipare"
 
-APP_EMAIL_ADDRESS: "inserite qui l'email di airesis (comparirà in alcune parti del sito tra cui le Condizioni)"
+APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis (comparirà in alcune parti del sito tra cui le Condizioni)_"
 
-SITE: "inserite qui l'indirizzo del vostro sito web"
+SITE: "_inserite qui l'indirizzo del vostro sito web_"
 
-ADMIN_EMAIL: "inserite qui l'email del vostro account amministratore"
+ADMIN_EMAIL: "_inserite qui l'email del vostro account amministratore_"
 
-ADMIN_PASSWORD: "insetire qui la password del vostro account amministratore"
+ADMIN_PASSWORD: "_insetire qui la password del vostro account amministratore_"
