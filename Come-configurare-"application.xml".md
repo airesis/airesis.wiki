@@ -35,7 +35,9 @@ APP_SHORT_NAME: "Airesis"
 
 APP_LONG_NAME: "Airesis - Scegli di partecipare"
 
-APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis (comparirà in alcune parti del sito tra cui le Condizioni)_"
+APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis_"
+
+(comparirà in alcune parti del sito tra cui le Condizioni)
 
 SITE: "_inserite qui l'indirizzo del vostro sito web_"
 
