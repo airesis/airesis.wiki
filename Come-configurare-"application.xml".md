@@ -1,4 +1,4 @@
-#####################
+##1 - Configurare le applicazione social
 [Facoltativo] Configurare la vostra applicazione Facebook per l'uso in Airesis (registrazione/login)
 
 FACEBOOK_APP_ID: "inserisci qui l'id"
