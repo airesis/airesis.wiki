@@ -36,7 +36,7 @@ RECAPTCHA_PRIVATE: "_inserire qui la chiave privata del recaptcha_"
 
 Potete generare le chiavi Google Recaptcha da [questa](https://www.google.com/recaptcha/intro/index.html) pagina.
 
-#####1.6 Configurare il servizio di geocoding
+#####1.6 Configurare il servizio di Geocoding
 
 GEOSPATIAL_NAME: "_inserisci qui l'username_"
 
