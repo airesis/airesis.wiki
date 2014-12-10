@@ -48,9 +48,9 @@ ERROR_SENDER: "inserite qui l'email delle segnalazioni"
 
 ###3 - Configurare i dati per l'accesso in amministratore
 
-APP_SHORT_NAME: "Airesis"
+APP_SHORT_NAME: "_Airesis_"
 
-APP_LONG_NAME: "Airesis - Scegli di partecipare"
+APP_LONG_NAME: "_Airesis - Scegli di partecipare_"
 
 APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis_"
 
