@@ -25,16 +25,22 @@ Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per g
 
 #####1.4 Configurare Google Maps
 
-MAPS_API_KEY: "inserire qui la vostra chiave per utilizzare il servizio maps di google in airesis"
+MAPS_API_KEY: "_inserire qui la vostra chiave per utilizzare il servizio maps di google in airesis_"
 
 Potete generare la vostra Google Maps Key da [questa](https://developers.google.com/maps/web/) pagina.
 
 #####1.5 Configurare il Google Recaptcha
 
-RECAPTCHA_PUBLIC: "inserire qui la chiave pubblica del recaptcha"
-RECAPTCHA_PRIVATE: "inserire qui la chiave privata del recaptcha"
+RECAPTCHA_PUBLIC: "_inserire qui la chiave pubblica del recaptcha_"
+RECAPTCHA_PRIVATE: "_inserire qui la chiave privata del recaptcha_"
 
 Potete generare le chiavi Google Recaptcha da [questa](https://www.google.com/recaptcha/intro/index.html) pagina.
+
+#####1.6 Configurare il servizio di geocoding
+
+GEOSPATIAL_NAME: "_inserisci qui l'username_"
+
+Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato è [http://www.geonames.org/](http://www.geonames.org/). È usato da [https://github.com/panthomakos/timezone](https://github.com/panthomakos/timezone) per ottenere il timezone degli utenti basandosi sulla latitudine e la longitudine.
 
 ###2 - Configurare l'account del supporto segnalazioni
 
