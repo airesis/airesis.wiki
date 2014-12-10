@@ -7,6 +7,7 @@
 # 2. Istruzioni per l'installazione
 Ecco la guida completa per installare Airesis nell'ambiente locale.  È divisa in sezioni in modo da poter
 installare i moduli quando se ne ha bisogno.
+
 Questa guida permette, se seguita passo passo, di installare completamente Airesis su un sistema Linux con distribuzione Debian (es. Ubuntu) senza difficoltà, ma i passaggi sono gli stessi anche in ambiente Windows.
 Airesis necessita di diversi servizi e configurazioni per essere avviato. 
 Si tratta di una applicazione RubyOnRails standard quindi qualsiasi procedura di installazione di una applicazione di questo tipo va bene. 
