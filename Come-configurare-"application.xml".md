@@ -31,8 +31,13 @@ DISABLE_ERROR_NOTIFICATION: ""
 ##3 - Configurare i dati per l'accesso in amministratore
 
 APP_SHORT_NAME: "Airesis"
+
 APP_LONG_NAME: "Airesis - Scegli di partecipare"
+
 APP_EMAIL_ADDRESS: "inserite qui l'email di airesis (comparirà in alcune parti del sito tra cui le Condizioni)"
+
 SITE: "inserite qui l'indirizzo del vostro sito web"
+
 ADMIN_EMAIL: "inserite qui l'email del vostro account amministratore"
+
 ADMIN_PASSWORD: "insetire qui la password del vostro account amministratore"
