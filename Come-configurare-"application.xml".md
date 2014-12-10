@@ -2,6 +2,7 @@
 ####1.1[Facoltativo] Configurare l'applicazione Facebook
 
 FACEBOOK_APP_ID: "inserisci qui l'id"
+
 FACEBOOK_APP_SECRET: "inserisci qui il secret"
 
 Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida
