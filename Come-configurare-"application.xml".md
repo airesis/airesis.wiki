@@ -27,10 +27,6 @@ Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per g
 
 ERROR_SENDER: "inserite qui l'email delle segnalazioni"
 
-ERROR_RECEIVER: ""
-
-DISABLE_ERROR_NOTIFICATION: ""
-
 ###3 - Configurare i dati per l'accesso in amministratore
 
 APP_SHORT_NAME: "Airesis"
