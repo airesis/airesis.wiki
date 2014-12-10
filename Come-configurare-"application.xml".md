@@ -1,19 +1,19 @@
-###1 - Configurare le applicazione social
-[Facoltativo] Configurare la vostra applicazione Facebook per l'uso in Airesis (registrazione/login)
+##1 - Configurare le applicazione social
+###1.1[Facoltativo] Configurare la vostra applicazione Facebook per l'uso in Airesis (registrazione/login)
 
 FACEBOOK_APP_ID: "inserisci qui l'id"
 FACEBOOK_APP_SECRET: "inserisci qui il secret"
 
 Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida
 
-[Facoltativo] Configurare la vostra applicazione Twitter per l'uso in Airesis (registrazione/login)
+###1.2[Facoltativo] Configurare la vostra applicazione Twitter per l'uso in Airesis (registrazione/login)
 
 TWITTER_APP_ID: "inserisci qui l'id"
 TWITTER_APP_SECRET: "inserisci qui il secret"
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un applicazione twitter da [questa](https://dev.twitter.com/) pagina 
 
-[Facoltativo] Configurare la vostra applicazione Google per l'uso in Airesis (registrazione/login)
+###1.3[Facoltativo] Configurare la vostra applicazione Google per l'uso in Airesis (registrazione/login)
 
 GOOGLE_APP_ID: "inserisci qui l'id"
 GOOGLE_APP_SECRET: "inserisci qui il secret"
