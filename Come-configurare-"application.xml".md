@@ -23,6 +23,12 @@ GOOGLE_APP_SECRET: "_inserisci qui il secret_"
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un applicazione google da [questa](https://developers.google.com/google-apps/) pagina 
 
+#####1.4 Configurare Google Maps
+
+MAPS_API_KEY: "inserire qui la vostra chiave per utilizzare il servizio maps di google in airesis"
+
+Potete generare la vostra Google Maps Key da [questa](https://developers.google.com/maps/web/) pagina.
+
 ###2 - Configurare l'account del supporto segnalazioni
 
 ERROR_SENDER: "inserite qui l'email delle segnalazioni"
