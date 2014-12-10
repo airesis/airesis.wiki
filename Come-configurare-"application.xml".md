@@ -29,6 +29,13 @@ MAPS_API_KEY: "inserire qui la vostra chiave per utilizzare il servizio maps di 
 
 Potete generare la vostra Google Maps Key da [questa](https://developers.google.com/maps/web/) pagina.
 
+#####1.5 Configurare il Google Recaptcha
+
+RECAPTCHA_PUBLIC: "inserire qui la chiave pubblica del recaptcha"
+RECAPTCHA_PRIVATE: "inserire qui la chiave privata del recaptcha"
+
+Potete generare le chiavi Google Recaptcha da [questa](https://www.google.com/recaptcha/intro/index.html) pagina.
+
 ###2 - Configurare l'account del supporto segnalazioni
 
 ERROR_SENDER: "inserite qui l'email delle segnalazioni"
