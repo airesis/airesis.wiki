@@ -57,6 +57,22 @@ website name and contact email addresses
 * `config/initializers/maktoub.rb`
 per il layout e le impostazioni delle email
 
+##4 - Configurazione per la produzione
+
+Modificare il file config/database.yml nella sezione _production_ in questo modo:
+
+```
+production:
+  adapter: postgresql
+  encoding: unicode
+  database: airesis_production
+  pool: 5
+  username: postgres
+  password: 
+  host: db
+  port: 5432
+```
+
 
 
 sudo nano /etc/default/docker
