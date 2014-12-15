@@ -23,7 +23,39 @@ Scaricare Yachtsman/Airesis/docker che trovate al seguente indirizzo:
 * `[https://github.com/Yachtsman/Airesis/tree/docker](https://github.com/Yachtsman/Airesis/tree/docker)`
 
 ##3 - Configurare l’applicazione
+Configurare l’applicazione modificando i seguenti file:
 
+* `database.yml`
+rinominare il file "database.example.yml" in "database.yml" 
+
+Qui puoi modificare utente e password dei database di Airesis.
+
+**Attenzione:** le password dei database di Airesis devono coincidere con le password di PostgreSQL installato precedentemente.
+
+* `application.yml`
+rinominare il file "application.example.yml" in "application.yml" 
+
+Qui puoi compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha. 
+
+Potete consultare anche questa guida dettagliata: [Guida "application.xml"](https://github.com/coorasse/Airesis/wiki/Come-configurare-%22application.xml%22)
+
+* `paypal.yml`
+rinominare il file "paypal.example.yml" in "paypal.yml" 
+
+Qui puoi aggiungere i dati per il servizio PayPal.
+
+**Facoltativi:**
+* `production.rb`
+impostare la url del sito
+
+* `config/initializer/resque.rb`
+per la connessione con Redis.IO
+
+* `config/initializer/constants.rb`
+website name and contact email addresses
+
+* `config/initializers/maktoub.rb`
+per il layout e le impostazioni delle email
 
 
 
