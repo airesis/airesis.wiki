@@ -129,11 +129,14 @@ Eseguire in ordine i seguenti comandi:
 * `sudo docker run -i -t ubuntu /bin/bash`
 
 ##7 - Installare Pip
-* Eseguire il seguente comando
+* Installare Pip con il seguente comando
 
  `sudo apt-get install python-pip`
 
 ##8 - Installare Fig
+* Installare Fig con il seguente comando
+
+ `sudo pip install -U fig`
 
 ##9 - Avviare Airesis in modalità Produzione
 
