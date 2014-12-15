@@ -5,15 +5,16 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 (una
 ##1 - Sostituire Ruby
 
 * installare Ruby 2.1.5
-`rvm install 2.1.5`
+
+ `rvm install 2.1.5`
 
 * definire Ruby 2.1.5 la versione di default del sistema
  
  `rvm use 2.1.5 --default`
 
-* al termine dare il comando
-`ruby -v`
-per verificare la corretta installazione.
+* al termine verificare la corretta installazione con il comando
+
+ `ruby -v`
 
 ##2 - Scaricare Yachtsman/Airesis/docker
 
