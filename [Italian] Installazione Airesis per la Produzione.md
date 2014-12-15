@@ -105,7 +105,7 @@ REDIS_URL: "redis://redis:6379/12"
 
  `rails s`
 
-##6 - Installare ed avviare Airesis in modalità Produzione
+##6 - Avviare Airesis in modalità Produzione
 
 * Spegnete Airesis precedentemente avviato in Sviluppo premendo contemporaneamente `Ctrl+C`
 
