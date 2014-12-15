@@ -59,7 +59,7 @@ per il layout e le impostazioni delle email
 
 ##4 - Configurazione per la produzione
 
-Modificare il file config/database.yml nella sezione _production_ in questo modo:
+* Modificare il file config/database.yml nella sezione _production_ in questo modo:
 
 ```
 production:
@@ -72,6 +72,14 @@ production:
   host: db
   port: 5432
 ```
+
+* Modificare il file config/application.yml nella sezione _REDIS_URL_ in questo modo:
+
+```
+REDIS_URL: "redis://redis:6379/12"
+```
+
+* 
 
 
 
