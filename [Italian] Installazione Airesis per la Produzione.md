@@ -3,6 +3,9 @@
 _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-bit (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
 ##1 - Sostituire Ruby
+* Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
+
+ `sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm`
 
 * installare Ruby 2.1.5
 
