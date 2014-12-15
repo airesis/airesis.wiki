@@ -77,6 +77,6 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 Una volta completata questa guida puoi scegliere se: 
 
-* Installare Airesis per lo Sviluppo [Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Airesis-Installation)
+* Installare Airesis per lo Sviluppo [Installa Airesis per lo Sviluppo](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis-per-lo-Sviluppo)
 
 * Installare Airesis per la Produzione
