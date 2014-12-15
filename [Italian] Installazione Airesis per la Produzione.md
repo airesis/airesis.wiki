@@ -154,9 +154,3 @@ Eseguire in ordine i seguenti comandi:
  `sudo fig -p airesis run web rake db:setup`
  
  `sudo fig -p airesis up`
-
-
-sudo nano /etc/default/docker
-
-
-sudo fig -p airesis build
