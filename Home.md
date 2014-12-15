@@ -13,13 +13,9 @@ Airesis necessita di diversi servizi e configurazioni per essere avviato.
 Si tratta di una applicazione RubyOnRails standard quindi qualsiasi procedura di installazione di una applicazione di questo tipo va bene. 
 Per l'installazione di Airesis in produzione su un proprio server ci si può rivolgere anche al Team di Sviluppo che fornisce servizi di assistenza e manutenzione.
 
-[[English] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration)
+* [[English] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration)
 
-[[English] Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Airesis-Installation)
-
-[[Italian] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Environment-configuration)
-
-[[Italian] Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Airesis-Installation)
+* [[Italian] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Environment-configuration)
 
 # 3. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
