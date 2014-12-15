@@ -75,7 +75,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
  Password: _la password che avete inserito in PostgreSQL_
 
 
-Una volta completata questa guida puoi scegliere se: 
+## 6. Installa Airesis
 
 * [Installa Airesis per lo Sviluppo](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis-per-lo-Sviluppo)
 
