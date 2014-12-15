@@ -20,7 +20,7 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 (una
 
 Scaricare Yachtsman/Airesis/docker che trovate al seguente indirizzo:
 
-[https://github.com/Yachtsman/Airesis/tree/docker](https://github.com/Yachtsman/Airesis/tree/docker)
+* [https://github.com/Yachtsman/Airesis/tree/docker](https://github.com/Yachtsman/Airesis/tree/docker)
 
 ##3 - Configurare l’applicazione
 Configurare l’applicazione modificando i seguenti file:
