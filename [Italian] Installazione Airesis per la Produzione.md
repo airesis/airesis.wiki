@@ -140,7 +140,12 @@ Eseguire in ordine i seguenti comandi:
  
  `sudo fig -p airesis up`
 
+##7 - Installare Pip
+* Eseguire il seguente comando
 
+ `sudo apt-get install python-pip`
+
+##8 - Installare Fig
 
 
 sudo nano /etc/default/docker
