@@ -131,7 +131,7 @@ Eseguire in ordine i seguenti comandi:
 ##7 - Installare Pip
 * Installare Pip con il seguente comando
 
- `sudo apt-get install python-pip`
+ `sudo apt-get install python-pip python-dev`
 
 ##8 - Installare Fig
 * Installare Fig con il seguente comando
