@@ -79,7 +79,42 @@ production:
 REDIS_URL: "redis://redis:6379/12"
 ```
 
-* 
+##5 - Eseguite un primo avvio in Sviluppo
+
+* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
+
+* Installare il Bundler con il comando
+
+ `gem install bundler`
+
+* Installare i pacchetti _libpq-dev_ e _libqt4-dev_ necessari per le gemme con il comando
+
+ `sudo apt-get install libpq-dev libqt4-dev` 
+
+* Installare le gemme necessarie con il comando
+
+ `DEBUG=1 bundle install` 
+
+* Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
+
+ `rake db:setup`
+
+* Inizializzare l’applicazione con il comando
+
+ `rails s`
+
+##6 - Avviare airesis in modalità Produzione
+
+* Spegnete Airesis precedentemente avviato in Sviluppo premendo contemporaneamente `Ctrl+C`
+
+* Lanciate dalla directory del vostro Airesis i tre seguenti comandi:
+
+ `sudo fig -p airesis build`
+
+ `sudo fig -p airesis run web rake db:setup`
+ 
+ `sudo fig -p airesis up`
+
 
 
 
