@@ -2,12 +2,11 @@
 
 _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-##1 - Scaricare Airesis da Git
-La seguente procedura di installazione è valida per qualsiasi versione di Airesis attualmente presente.
+##1 - Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando `sudo apt-get install git`
 
-Scaricare la versione desiderata dal repository pubblico ufficiale o dal repository sul quale risiede la propria fork personalizzata.
+Scaricare coorasse/Airesis dal repository pubblico ufficiale:
 
 * `git clone git://github.com/coorasse/Airesis.git`
 
