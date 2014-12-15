@@ -57,7 +57,7 @@ website name and contact email addresses
 * `config/initializers/maktoub.rb`
 per il layout e le impostazioni delle email
 
-##3 - Eseguire il primo avvio di Airesis
+##4 - Eseguire il primo avvio di Airesis
 
 È fondamentale eseguire il primo avvio di Airesis nella modalità Sviluppo, affinchè si crei la cartella **tmp**.
 
@@ -83,7 +83,7 @@ per il layout e le impostazioni delle email
 
  `rails s`
 
-##4 - Configurazione per la produzione
+##5 - Configurazione per la produzione
 
 * Modificare il file config/database.yml nella sezione _production_ in questo modo:
 
@@ -105,8 +105,7 @@ production:
 REDIS_URL: "redis://redis:6379/12"
 ```
 
-
-##5 - Avviare Airesis in modalità Produzione
+##6 - Avviare Airesis in modalità Produzione
 
 * Spegnete Airesis precedentemente avviato in Sviluppo premendo contemporaneamente `Ctrl+C`
 
