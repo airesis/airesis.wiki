@@ -81,7 +81,7 @@ REDIS_URL: "redis://redis:6379/12"
 
 ##5 - Eseguite il primo avvio di Airesis
 
-È fondamentale eseguire il primo avvio di Airesis dalla modalità sviluppo, affinchè si crei la cartella **tmp**.
+È fondamentale eseguire il primo avvio di Airesis nella modalità Sviluppo, affinchè si crei la cartella **tmp**.
 
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
 
