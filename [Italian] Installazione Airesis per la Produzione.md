@@ -129,6 +129,8 @@ Eseguire in ordine i seguenti comandi:
 
 * `sudo apt-get install lxc-docker`
 
+* `sudo docker run -i -t ubuntu /bin/bash`
+
 ##6 - Avviare Airesis in modalità Produzione
 
 * Spegnete Airesis precedentemente avviato in Sviluppo premendo contemporaneamente `Ctrl+C`
