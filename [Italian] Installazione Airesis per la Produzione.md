@@ -86,6 +86,13 @@ per il layout e le impostazioni delle email
 
  `rails s`
 
+* Aprite un altro terminale e lanciate Sidekiq (in modo che genera i file) con il comando:
+ 
+ `sidekiq`
+
+* A questo punto terminare sia Sidekiq, sia Airesis in entrambi i terminali con la combinazione:
+ `Ctrl+C`
+
 ##5 - Configurazione per la produzione
 
 * Modificare il file config/database.yml nella sezione _production_ in questo modo:
@@ -139,8 +146,6 @@ Eseguire in ordine i seguenti comandi:
  `sudo pip install -U fig`
 
 ##9 - Avviare Airesis in modalità Produzione
-
-* Spegnete Airesis precedentemente avviato in Sviluppo premendo contemporaneamente `Ctrl+C`
 
 * Lanciate dalla directory del vostro Airesis i tre seguenti comandi:
 
