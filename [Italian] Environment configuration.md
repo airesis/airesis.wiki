@@ -13,20 +13,19 @@ Aggiornare l’ambiente tramite il comando
 
 * rvm installerà le dipendenze necessarie con il comando
 
-`rvm requirements`
+ `rvm requirements`
 
 * installare Ruby 2.1.0
 
-`rvm install 2.1.0`
+ `rvm install 2.1.0`
 
 * definire Ruby 2.1.0 la versione di default del sistema
  
  `rvm use 2.1.0 --default`
 
-* al termine dare il comando
+* al termine verificare la corretta installazione con il comando
 
 `ruby -v`
-per verificare la corretta installazione.
 
 ## 2. Installare Rails
 * `gem install rails`
