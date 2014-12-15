@@ -25,7 +25,7 @@ Aggiornare l’ambiente tramite il comando
 
 * al termine verificare la corretta installazione con il comando
 
-`ruby -v`
+ `ruby -v`
 
 ## 2. Installare Rails
 * `gem install rails`
