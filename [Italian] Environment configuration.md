@@ -75,4 +75,8 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
  Password: _la password che avete inserito in PostgreSQL_
 
 
-Una volta completata questa guida puoi passare alla guida [Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Airesis-Installation)
+Una volta completata questa guida puoi scegliere se: 
+
+* Installare Airesis per lo Sviluppo [Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Airesis-Installation)
+
+* Installare Airesis per la Produzione
