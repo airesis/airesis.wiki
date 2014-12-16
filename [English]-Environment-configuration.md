@@ -31,9 +31,11 @@ the operation will take a bit 'of time. Be patient.
 ## 3. Install PostgreSQL 9.3
 > sudo apt-get install postgresql postgresql-contrib
 
-* change the password of the user postgres with the following commands
+* enter in template1 with command
 
 > sudo -u postgres psql template1
+
+* change the password of the user postgres with the following command
  
 > ALTER USER postgres with password 'your_password';
 
