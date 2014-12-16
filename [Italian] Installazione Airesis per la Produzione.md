@@ -190,5 +190,7 @@ l'operazione impiegherà circa 40 minuti. Pazientare.
 * Il secondo comando costruirà il database _airesis_production_
 
 > sudo fig -p airesis run web rake db:setup
+
+l'operazione impiegherà circa 40 minuti. Pazientare.
  
  `sudo fig -p airesis up`
