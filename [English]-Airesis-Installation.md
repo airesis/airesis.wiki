@@ -46,7 +46,7 @@ layout e email settings
 
 
 ## 3. Installation and first start of Airesis
-* Set the terminal in the location of the folder of your Airesis (Example. _cd Airesis_)
+* Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
 
 * Install the Bundler with the command
 
