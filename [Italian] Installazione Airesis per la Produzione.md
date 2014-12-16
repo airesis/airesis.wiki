@@ -4,24 +4,26 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-b
 
 ##1 - Scaricare coorasse/Airesis da Git
 
-* Installare Git con il comando `sudo apt-get install git`
+* Installare Git con il comando 
+
+> sudo apt-get install git
 
 ##2 - Sostituire Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
- `sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm`
+> sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
 
 * installare Ruby 2.1.5
 
- `rvm install 2.1.5`
+> rvm install 2.1.5
 
 * definire Ruby 2.1.5 la versione di default del sistema
  
- `rvm use 2.1.5 --default`
+> rvm use 2.1.5 --default
 
 * al termine verificare la corretta installazione con il comando
 
- `ruby -v`
+> ruby -v
 
 ##3 - Scaricare Yachtsman/Airesis/docker
 
@@ -72,27 +74,27 @@ per il layout e le impostazioni delle email
 
 * Installare il Bundler con il comando
 
- `gem install bundler`
+> gem install bundler
 
 * Installare i pacchetti _libpq-dev_ e _libqt4-dev_ necessari per le gemme con il comando
 
- `sudo apt-get install libpq-dev libqt4-dev` 
+> sudo apt-get install libpq-dev libqt4-dev 
 
 * Installare le gemme necessarie con il comando
 
- `DEBUG=1 bundle install` 
+> DEBUG=1 bundle install
 
 * Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
 
- `rake db:setup`
+> rake db:setup
 
 * Inizializzare l’applicazione con il comando
 
- `rails s`
+> rails s
 
 * Aprite un altro terminale e lanciate Sidekiq (in modo che genera i file) con il comando:
  
- `sidekiq`
+> sidekiq
 
 * A questo punto terminare sia Sidekiq, sia Airesis in entrambi i terminali con la combinazione:
  `Ctrl+C`
@@ -121,7 +123,8 @@ REDIS_URL: "redis://redis:6379/12"
 
 ##7 - Installare Docker
 Eseguire in ordine i seguenti comandi:
-* `sudo apt-get update`
+
+> sudo apt-get update`
 
 * `sudo apt-get install docker.io`
 
@@ -146,24 +149,24 @@ Eseguire in ordine i seguenti comandi:
 ##8 - Installare Pip
 * Installare Pip con il seguente comando
 
- `sudo apt-get install python-pip python-dev`
+> sudo apt-get install python-pip python-dev
 
 ##9 - Installare Fig
 * Installare Fig con il seguente comando
 
- `sudo pip install -U fig`
+> sudo pip install -U fig
 
 ##10 - Avviare Airesis in modalità Produzione
 Lanciate dalla directory del vostro Airesis i tre seguenti comandi:
 
 * Il primo comando installerà tutte le componenti necessarie per eseguire Airesis in produzione
 
- `sudo fig -p airesis build`
+> sudo fig -p airesis build
 
 l'operazione impiegherà circa 40 minuti. Pazientare.
 
 * Il secondo comando costruirà il database _airesis_production_
 
- `sudo fig -p airesis run web rake db:setup`
+> sudo fig -p airesis run web rake db:setup
  
  `sudo fig -p airesis up`
