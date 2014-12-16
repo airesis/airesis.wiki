@@ -140,21 +140,33 @@ Eseguire in ordine i seguenti comandi:
 
 > sudo apt-get update
 
-* installare apt-transport-https con il comando
+* installare _apt-transport-https_ con il comando
 
 > sudo apt-get install apt-transport-https
 
-* `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 36A1D7869245C8950F966E92D8576A8BA88D21E9`
+* aggiungere la chiave della Docker repository 
+
+> sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 36A1D7869245C8950F966E92D8576A8BA88D21E9
+
+* aggiungere la repository del Docker
 
 > sudo sh -c "echo deb https://get.docker.com/ubuntu docker main\ > /etc/apt/sources.list.d/docker.list"
 
-* `sudo apt-get update`
+* aggiornare di nuovo
 
-* `sudo apt-get install lxc-docker`
+> sudo apt-get update
 
-* `sudo docker run -i -t ubuntu /bin/bash`
+* installare _lxc-docker_ con il comando
 
-* `exit`
+> sudo apt-get install lxc-docker
+
+* verificare che funzioni tutto con il comando
+
+> sudo docker run -i -t ubuntu /bin/bash
+
+* infine uscire dal _root_ digitando
+
+> exit
 
 ##8 - Installare Pip
 * Installare Pip con il seguente comando
