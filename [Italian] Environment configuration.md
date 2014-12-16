@@ -1,6 +1,6 @@
 Installare una qualsiasi versione di Linux sulla propria macchina.
  
-_Questa guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-bit (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
+_Questa guida è basata su Airesis v. 4.0.13.1 e farà riferimento ad Ubuntu 14.04 64-bit (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
 Aggiornare l’ambiente tramite il comando
 
