@@ -4,11 +4,13 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-b
 
 ##1 - Scaricare coorasse/Airesis da Git
 
-* Installare Git con il comando `sudo apt-get install git`
+* Installare Git con il comando 
+
+> sudo apt-get install git
 
 Scaricare coorasse/Airesis dal repository pubblico ufficiale:
 
-* `git clone git://github.com/coorasse/Airesis.git`
+> git clone git://github.com/coorasse/Airesis.git
 
 ##2 - Configurare l’applicazione
 Configurare l’applicazione modificando i seguenti file:
@@ -51,26 +53,25 @@ per il layout e le impostazioni delle email
 
 * Installare il Bundler con il comando
 
- `gem install bundler`
+> gem install bundler
 
 * Installare i pacchetti _libpq-dev_ e _libqt4-dev_ necessari per le gemme con il comando
 
- `sudo apt-get install libpq-dev libqt4-dev` 
+> sudo apt-get install libpq-dev libqt4-dev
 
 * Installare le gemme necessarie con il comando
 
- `DEBUG=1 bundle install` 
+> DEBUG=1 bundle install
 
 * Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
 
- `rake db:setup`
+> rake db:setup
 
 * Inizializzare l’applicazione con il comando
 
- `rails s`
+> rails s
 
 Per chiudere Airesis basta premere contemporaneamente `Ctrl+C` nel terminale.
-
 
 * L’applicazione sarà ora avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
@@ -79,10 +80,10 @@ I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
 
 * SOLR (indicizzatore contenuti) con il comando 
 
-Per avviarlo: `bundle exec rake sunspot:solr:start`
+Per avviarlo: > bundle exec rake sunspot:solr:start
 
-Per fermarlo: `bundle exec sunspot-solr stop`
+Per fermarlo: > bundle exec sunspot-solr stop
   
 (ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo avete installato potete farlo con il comando `sudo apt-get install default-jre`)
 
-* Sidekiq con il comando `sidekiq`
+* Sidekiq con il comando > sidekiq
