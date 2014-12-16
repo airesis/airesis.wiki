@@ -25,12 +25,14 @@ to verify the correct installation.
 
 ## 2. Install Rails
 * install rails
+
 > gem install rails
 
 the operation will take a bit 'of time. Be patient.
 
 ## 3. Install PostgreSQL 9.3
 * install postgreSQL with command
+
 > sudo apt-get install postgresql postgresql-contrib
 
 * enter in template1 with command
