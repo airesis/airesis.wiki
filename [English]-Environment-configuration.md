@@ -25,6 +25,7 @@ to verify the correct installation.
 
 ## 2. Install Rails
 > gem install rails
+
 the operation will take a bit 'of time. Be patient.
 
 ## 3. Install PostgreSQL 9.3
