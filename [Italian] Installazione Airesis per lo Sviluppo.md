@@ -49,7 +49,7 @@ per il layout e le impostazioni delle email
 
 
 ##3. Installazione e primo avvio di Airesis
-* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
+* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
 
 * Installare il Bundler con il comando
 
