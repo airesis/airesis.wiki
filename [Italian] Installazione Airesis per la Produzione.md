@@ -139,6 +139,8 @@ Eseguire in ordine i seguenti comandi:
 
 * `sudo docker run -i -t ubuntu /bin/bash`
 
+* `exit`
+
 ##8 - Installare Pip
 * Installare Pip con il seguente comando
 
