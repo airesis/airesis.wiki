@@ -124,15 +124,25 @@ REDIS_URL: "redis://redis:6379/12"
 ##7 - Installare Docker
 Eseguire in ordine i seguenti comandi:
 
+* aggiornare con il comando
+
 > sudo apt-get update`
 
-* `sudo apt-get install docker.io`
+* installare l'ultima versione del docker
 
-* `source /etc/bash_completion.d/docker.io`
+> sudo apt-get install docker.io
 
-* `sudo apt-get update`
+* abilitare la scheda di completamento del docker
 
-* `sudo apt-get install apt-transport-https`
+> source /etc/bash_completion.d/docker.io
+
+* aggiornare di nuovo
+
+> sudo apt-get update
+
+* installare apt-transport-https con il comando
+
+> sudo apt-get install apt-transport-https
 
 * `sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv-keys 36A1D7869245C8950F966E92D8576A8BA88D21E9`
 
