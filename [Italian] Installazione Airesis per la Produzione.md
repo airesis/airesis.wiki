@@ -2,7 +2,15 @@
 
 _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-bit (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-##1 - Sostituire Ruby
+##1 - Scaricare coorasse/Airesis da Git
+
+* Installare Git con il comando `sudo apt-get install git`
+
+Scaricare coorasse/Airesis dal repository pubblico ufficiale:
+
+* `git clone git://github.com/coorasse/Airesis.git`
+
+##2 - Sostituire Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
  `sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm`
@@ -19,13 +27,13 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-b
 
  `ruby -v`
 
-##2 - Scaricare Yachtsman/Airesis/docker
+##3 - Scaricare Yachtsman/Airesis/docker
 
 Scaricare Yachtsman/Airesis/docker che trovate al seguente indirizzo:
 
 * [https://github.com/Yachtsman/Airesis/tree/docker](https://github.com/Yachtsman/Airesis/tree/docker)
 
-##3 - Configurare l’applicazione
+##4 - Configurare l’applicazione
 Configurare l’applicazione modificando i seguenti file:
 
 * `database.yml`
@@ -60,7 +68,7 @@ website name and contact email addresses
 * `config/initializers/maktoub.rb`
 per il layout e le impostazioni delle email
 
-##4 - Eseguire il primo avvio di Airesis
+##5 - Eseguire il primo avvio di Airesis
 
 È fondamentale eseguire il primo avvio di Airesis nella modalità Sviluppo, affinchè si crei la cartella **tmp**.
 
@@ -93,7 +101,7 @@ per il layout e le impostazioni delle email
 * A questo punto terminare sia Sidekiq, sia Airesis in entrambi i terminali con la combinazione:
  `Ctrl+C`
 
-##5 - Configurazione per la produzione
+##6 - Configurazione per la produzione
 
 * Modificare il file config/database.yml nella sezione _production_ in questo modo:
 
@@ -115,7 +123,7 @@ production:
 REDIS_URL: "redis://redis:6379/12"
 ```
 
-##6 - Installare Docker
+##7 - Installare Docker
 Eseguire in ordine i seguenti comandi:
 * `sudo apt-get update`
 
@@ -135,17 +143,17 @@ Eseguire in ordine i seguenti comandi:
 
 * `sudo docker run -i -t ubuntu /bin/bash`
 
-##7 - Installare Pip
+##8 - Installare Pip
 * Installare Pip con il seguente comando
 
  `sudo apt-get install python-pip python-dev`
 
-##8 - Installare Fig
+##9 - Installare Fig
 * Installare Fig con il seguente comando
 
  `sudo pip install -U fig`
 
-##9 - Avviare Airesis in modalità Produzione
+##10 - Avviare Airesis in modalità Produzione
 
 * Lanciate dalla directory del vostro Airesis i tre seguenti comandi:
 
