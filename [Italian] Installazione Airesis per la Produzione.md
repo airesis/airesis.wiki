@@ -6,10 +6,6 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-b
 
 * Installare Git con il comando `sudo apt-get install git`
 
-Scaricare coorasse/Airesis dal repository pubblico ufficiale:
-
-* `git clone git://github.com/coorasse/Airesis.git`
-
 ##2 - Sostituire Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
