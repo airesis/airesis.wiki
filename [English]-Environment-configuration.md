@@ -9,36 +9,36 @@ Updating the environment with the command
 ## 1. Install Ruby
 * To install Ruby must use rvm and must be typed the following command
 
- `sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm`
+> sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
 
 * install Ruby 2.1.0
 
- `rvm install 2.1.0`
+> rvm install 2.1.0
 
 * define Ruby 2.1.0 version system default
 
- `rvm use 2.1.0 --default`
+> rvm use 2.1.0 --default
 
 * at the end give the command
-`ruby -v`
+> ruby -v
 to verify the correct installation.
 
 ## 2. Install Rails
-* `gem install rails`
+> gem install rails
 the operation will take a bit 'of time. Be patient.
 
 ## 3. Install PostgreSQL 9.3
-* `sudo apt-get install postgresql postgresql-contrib`
+> sudo apt-get install postgresql postgresql-contrib
 
 * change the password of the user postgres with the following commands
 
- `sudo -u postgres psql template1`
+> sudo -u postgres psql template1
  
- `ALTER USER postgres with password 'your_password';`
+> ALTER USER postgres with password 'your_password';
 
  (change **_your_password_** with the password that you want to insert)
 
- `\q`
+> \q
 
 * open the file "pg_hba.conf" with the command
 
