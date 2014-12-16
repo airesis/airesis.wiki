@@ -4,7 +4,7 @@ _This guide is based on Airesis v. 4.0.6 and will refer to Ubuntu 14.04 64-bit (
 
 Updating the environment with the command
 
- > sudo apt-get update && sudo apt-get upgrade
+> sudo apt-get update && sudo apt-get upgrade
 
 ## 1. Install Ruby
 * To install Ruby must use rvm and must be typed the following command
@@ -43,25 +43,27 @@ the operation will take a bit 'of time. Be patient.
 
 * open the file "pg_hba.conf" with the command
 
- `sudo nano /etc/postgresql/9.3/main/pg_hba.conf`
+> sudo nano /etc/postgresql/9.3/main/pg_hba.conf
 
  and change the line _**local all postgres peer**_ with _**local all postgres md5**_
 
  saved the change with `Ctrl+O` and then `Enter`. Finally outputs with `Ctrl+X`
 
 * restart PostgreSQL
-`sudo service postgresql restart`
+
+> sudo service postgresql restart
 
 ## 4. Install Redis IO
 * You must also install Redis IO. The command is the following:
 
- `sudo apt-get install redis-server`
+> sudo apt-get install redis-server
 
 ## 5. Recommended: pgAdmin
 It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
 * To install pgAdmin
-`sudo apt-get install pgadmin3`
+
+> sudo apt-get install pgadmin3
 
 * To connect to the database:
 
