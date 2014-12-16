@@ -4,7 +4,7 @@ _This guide is based on Airesis v. 4.0.6 and will refer to Ubuntu 14.04 64-bit (
 
 Updating the environment with the command
 
-> sudo apt-get update && sudo apt-get upgrade
+ > sudo apt-get update && sudo apt-get upgrade
 
 ## 1. Install Ruby
 * To install Ruby must use rvm and must be typed the following command
