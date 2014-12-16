@@ -70,7 +70,7 @@ per il layout e le impostazioni delle email
 
 È fondamentale eseguire il primo avvio di Airesis nella modalità Sviluppo, affinchè si crei la cartella **tmp** all'interno del vostro Airesis.
 
-* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. 'cd Airesis')
+* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
 
 * Installare il Bundler con il comando
 
