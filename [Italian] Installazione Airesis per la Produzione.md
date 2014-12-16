@@ -152,10 +152,15 @@ Eseguire in ordine i seguenti comandi:
  `sudo pip install -U fig`
 
 ##10 - Avviare Airesis in modalità Produzione
+Lanciate dalla directory del vostro Airesis i tre seguenti comandi:
 
-* Lanciate dalla directory del vostro Airesis i tre seguenti comandi:
+* Il primo comando installerà tutte le componenti necessarie per eseguire Airesis in produzione
 
  `sudo fig -p airesis build`
+
+l'operazione impiegherà circa 40 minuti. Pazientare.
+
+* Il secondo comando costruirà il database _airesis_production_
 
  `sudo fig -p airesis run web rake db:setup`
  
