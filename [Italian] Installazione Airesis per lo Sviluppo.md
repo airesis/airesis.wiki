@@ -1,6 +1,6 @@
 **Attenzione:** Assicuratevi di aver completato la guida [Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Environment-configuration) prima di procedere con l'installazione di Airesis.
 
-_La guida è basata su Airesis v. 4.0.13.1 e farà riferimento ad Ubuntu 14.04 64-bit (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
+_La guida è basata su **Airesis v. 4.0.13.1** e farà riferimento ad **Ubuntu 14.04 64-bit** (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
 ##1 - Scaricare coorasse/Airesis da Git
 
