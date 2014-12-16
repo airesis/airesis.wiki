@@ -7,10 +7,6 @@ _La guida è basata su Airesis v. 4.0.6 e farà riferimento ad Ubuntu 14.04 64-b
 
  `sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm`
 
-* rvm installerà le dipendenze necessarie con il comando
-
- `rvm requirements`
-
 * installare Ruby 2.1.5
 
  `rvm install 2.1.5`
