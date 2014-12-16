@@ -68,7 +68,7 @@ per il layout e le impostazioni delle email
 
 ##5 - Eseguire il primo avvio di Airesis
 
-È fondamentale eseguire il primo avvio di Airesis nella modalità Sviluppo, affinchè si crei la cartella **tmp**.
+È fondamentale eseguire il primo avvio di Airesis nella modalità Sviluppo, affinchè si crei la cartella **tmp** all'interno del vostro Airesis.
 
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. _cd Airesis_)
 
