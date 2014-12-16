@@ -11,10 +11,6 @@ Updating the environment with the command
 
  `sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm`
 
-* rvm may install the necessary dependencies with the command
-
- `rvm requirements`
-
 * install Ruby 2.1.0
 
  `rvm install 2.1.0`
