@@ -156,9 +156,9 @@ Eseguire in ordine i seguenti comandi:
 
 > sudo apt-get update
 
-* installare _lxc-docker_ con il comando
+* installare _**lxc-docker-1.4.1**_ con il comando
 
-> sudo apt-get install lxc-docker
+> sudo apt-get install lxc-docker-1.4.1
 
 * verificare che funzioni tutto con il comando
 
