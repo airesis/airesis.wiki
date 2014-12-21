@@ -45,7 +45,7 @@ website name and contact email addresses
 layout e email settings
 
 
-## 3. Installation and first start of Airesis in Development Mode
+## 3. Installation and first start of Airesis in Development mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
 
 * Install the Bundler with the command
