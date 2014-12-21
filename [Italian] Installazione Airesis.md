@@ -99,7 +99,7 @@ Per fermarlo:
 
 > rake assets:precompile RAILS_ENV=production
 
-(
+l'operazione impiegherà un po’ di tempo. Pazientare.
 
 * Installare il database airesis_production
 
