@@ -48,7 +48,7 @@ website name and contact email addresses
 per il layout e le impostazioni delle email
 
 
-##3. Installazione e primo avvio di Airesis
+##3. Installazione e primo avvio di Airesis in Sviluppo
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
 
 * Installare il Bundler con il comando
@@ -93,3 +93,5 @@ Per fermarlo:
 * Sidekiq con il comando 
 
 > sidekiq
+
+##5. Avviare Airesis in Produzione
