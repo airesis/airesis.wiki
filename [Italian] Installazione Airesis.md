@@ -101,7 +101,7 @@ Per fermarlo:
 
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-* Installare il database airesis_production
+* Installare il database _airesis_production_
 
 > rake db:setup RAILS_ENV=production
 
