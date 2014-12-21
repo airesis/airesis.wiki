@@ -26,6 +26,8 @@ rename the file "application.example.yml" in "application.yml"
 
 Here you can fill in the necessary constants for the various services IdentityProvider (if used), and GoogleMaps Recaptcha.
 
+You can also refer to this detailed guide:[How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/How-to-configure-%22application.xml%22)
+
 * `paypal.yml`
 rename the file "paypal.example.yml" in "paypal.yml"
 
