@@ -95,3 +95,16 @@ Per fermarlo:
 > sidekiq
 
 ##5. Avviare Airesis in Produzione
+* Precompilare gli assets necessari per la modalità produzione
+
+> rake assets:precompile RAILS_ENV=production
+
+(
+
+* Installare il database airesis_production
+
+> rake db:setup RAILS_ENV=production
+
+* Avviare Airesis in modalità Produzione
+
+> rails s -e production
