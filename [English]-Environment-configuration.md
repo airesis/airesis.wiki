@@ -81,4 +81,4 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
  Password: _ the password you entered in PostgreSQL_
 
-Once completed this guide you can switch to the guide [Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Airesis-Installation)
+## 6. [Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Airesis-Installation)
