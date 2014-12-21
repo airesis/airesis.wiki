@@ -2,14 +2,14 @@
 
 _This guide is based on **Airesis v. 4.0.13.1** and will refer to **Ubuntu 14.04 64-bit** (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
 
-## 1 - Download Airesis from Git
-The following installation procedure is valid for any version of Airesis currently present.
+## 1 - Download coorasse/Airesis from Git
+* Install Git with the command 
 
-* Install Git with the command `sudo apt-get install git`
+> sudo apt-get install git
 
-Download the desired version from the repository public official or from the repository of your fork customized.
+* Download the desired version from the repository public official or from the repository of your fork customized.
 
-* `git clone git://github.com/coorasse/Airesis.git`
+> git clone git://github.com/coorasse/Airesis.git
 
 ## 2 - Configure the application
 Configure the application by changing the following files:
@@ -50,33 +50,57 @@ layout e email settings
 
 * Install the Bundler with the command
 
- `gem install bundler`
+> gem install bundler
 
 * Install the packages _libpq-dev_ and _libqt4-dev_ necessary for gems with the command
 
- `sudo apt-get install libpq-dev libqt4-dev` 
+> sudo apt-get install libpq-dev libqt4-dev
 
 * Install the gems you need with the command
 
- `DEBUG=1 bundle install` 
+> DEBUG=1 bundle install 
 
 * Launch the installation of Airesis through the command (will populate the database)
 
- `rake db:setup`
+> rake db:setup
 
 * Initialize the application with the command
 
- `rails s`
+> rails s
 
-* The application will now be launched and accessed at
+* The application will now be launched and accessed at [http://localhost:3000](http://localhost:3000)
 
 ## 4. Execution Services
 The services to be performed, with other instances of the terminal, are the following:
 
 * SOLR (indexer content) with the command 
 
- `bundle exec rake sunspot:solr:start`
+To start:
+
+> bundle exec rake sunspot:solr:start
+
+To turn it off:
+
+> bundle exec sunspot-solr stop
 
 (remember that SOLR requires Java Runtime to start, if you have not installed, you can do it with the command `sudo apt-get install default-jre`)
 
-* Sidekiq with the command `sidekiq`
+* Sidekiq with the command 
+
+> sidekiq
+
+## 5. Start Airesis in Production
+
+* Precompile the assets necessary for the production mode
+
+> rake assets:precompile RAILS_ENV=production
+
+the operation will take a bit 'of time. Be patient.
+
+* Install the database _airesis_production_
+
+> rake db:setup RAILS_ENV=production
+
+* Start Airesis in Production Mode
+
+> rails s -e production
