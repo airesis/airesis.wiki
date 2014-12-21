@@ -1,4 +1,4 @@
-###1 - Configurare le applicazione social
+###1 - Configurare le applicazioni social
 #####1.1[Facoltativo] Configurare l'applicazione Facebook
 
 FACEBOOK_APP_ID: "_inserisci qui l'id_"
