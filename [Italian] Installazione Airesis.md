@@ -94,13 +94,13 @@ Per fermarlo:
 > sidekiq
 
 ##5. Avviare Airesis in Produzione
-* Precompilare gli assets necessari per la modalità produzione
+* Compilare gli assets necessari per la modalità produzione
 
 > rake assets:precompile RAILS_ENV=production
 
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-Nel caso vogliate ricompilare gli assets, dovete prima cancellare quelli precedentemente compilati usando il comando `rake assets:clobber`.
+Nel caso, in seguito, volete vogliate compilarli di nuovo, dovete prima cancellare quelli vecchi usando il comando `rake assets:clobber`.
 
 * Installare il database _airesis_production_
 
