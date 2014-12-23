@@ -37,3 +37,28 @@ RECAPTCHA_PRIVATE: "_insert here the recaptcha private key_"
 You can generate the Google Recaptcha keys from [this](https://www.google.com/recaptcha/intro/index.html) page.
 
 ##### 1.6 Configure the Geocoding service
+
+GEOSPATIAL_NAME: "_insert here the username_"
+
+Is used to geocode users when they first sign to Airesis. The service that is used is [http://www.geonames.org/](http://www.geonames.org/). It is used by [https://github.com/panthomakos/timezone](https://github.com/panthomakos/timezone) to get the timezone of the users based on the latitude and longitude.
+
+### 2 - Configure support alerts account
+
+ERROR_SENDER: "enter here the email for alerts"
+
+### 3 - Configure the administrator account
+
+APP_SHORT_NAME: "_Airesis_"
+
+APP_LONG_NAME: "_Airesis - Scegli di partecipare_"
+
+APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis_"
+
+(comparirà in alcune parti del sito tra cui le Condizioni)
+
+SITE: "_inserite qui l'indirizzo del vostro sito web_"
+
+ADMIN_EMAIL: "_inserite qui l'email del vostro account amministratore_"
+
+ADMIN_PASSWORD: "_insetire qui la password del vostro account amministratore_"
+
