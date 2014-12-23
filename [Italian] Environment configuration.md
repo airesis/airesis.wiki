@@ -23,13 +23,7 @@ Aggiornare l’ambiente tramite il comando
 
 > ruby -v
 
-## 2. Installare Rails
-
-> gem install rails
-
-l'operazione impiegherà un po’ di tempo. Pazientare.
-
-## 3. Installare PostgreSQL 9.3
+## 2. Installare PostgreSQL 9.3
 
 > sudo apt-get install postgresql postgresql-contrib
 
@@ -59,14 +53,14 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 > sudo service postgresql restart
 
-## 4. Installare Redis IO
+## 3. Installare Redis IO
 * E' indispensabile installare anche Redis IO. Il comando è il seguente:
 
 > sudo apt-get install redis-server
 
-## 5. [Installa Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
+## 4. [Installa Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
 
-## 6. Consigliato: pgAdmin
+## 5. Consigliato: pgAdmin
 È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
 
 * Per installare pgAdmin
