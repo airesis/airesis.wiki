@@ -44,7 +44,7 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 
 ###2 - Configurare l'account del supporto segnalazioni
 
-ERROR_SENDER: "inserite qui l'email delle segnalazioni"
+ERROR_SENDER: "inserite qui l'email per le segnalazioni"
 
 ###3 - Configurare i dati per l'accesso in amministratore
 
