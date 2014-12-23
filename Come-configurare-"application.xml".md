@@ -2,16 +2,14 @@
 #####1.1[Facoltativo] Configurare l'applicazione Facebook
 
 > FACEBOOK_APP_ID: "_inserisci qui l'id_"
-
 > FACEBOOK_APP_SECRET: "_inserisci qui il secret_"
 
 Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida.
 
 #####1.2[Facoltativo] Configurare l'applicazione Twitter
 
-TWITTER_APP_ID: "_inserisci qui l'id_"
-
-TWITTER_APP_SECRET: "_inserisci qui il secret_"
+> TWITTER_APP_ID: "_inserisci qui l'id_"
+> TWITTER_APP_SECRET: "_inserisci qui il secret_"
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un'applicazione twitter da [questa](https://dev.twitter.com/) pagina.
 
