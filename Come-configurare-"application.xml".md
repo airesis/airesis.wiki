@@ -60,4 +60,4 @@ SITE: "_inserite qui l'indirizzo del vostro sito web_"
 
 ADMIN_EMAIL: "_inserite qui l'email del vostro account amministratore_"
 
-ADMIN_PASSWORD: "_insetire qui la password del vostro account amministratore_"
+ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
