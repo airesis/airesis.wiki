@@ -13,7 +13,7 @@ TWITTER_APP_ID: "_inserisci qui l'id_"
 
 TWITTER_APP_SECRET: "_inserisci qui il secret_"
 
-Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un applicazione twitter da [questa](https://dev.twitter.com/) pagina. 
+Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un'applicazione twitter da [questa](https://dev.twitter.com/) pagina.
 
 #####1.3[Facoltativo] Configurare l'applicazione Google
 
@@ -21,7 +21,7 @@ GOOGLE_APP_ID: "_inserisci qui l'id_"
 
 GOOGLE_APP_SECRET: "_inserisci qui il secret_"
 
-Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un applicazione google da [questa](https://developers.google.com/google-apps/) pagina 
+Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un'applicazione google da [questa](https://developers.google.com/google-apps/) pagina.
 
 #####1.4 Configurare Google Maps
 
