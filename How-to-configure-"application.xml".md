@@ -24,3 +24,9 @@ GOOGLE_APP_SECRET: "_enter secret here_"
 The procedure is the same used for the creation of the application for the other social. You can create a Google application from [this](https://developers.google.com/google-apps/) page.
 
 ##### 1.4 Configure Google Maps
+
+MAPS_API_KEY: "_enter here your key to use the service of google maps in airesis_"
+
+You can create your Google Maps Key from [this](https://developers.google.com/maps/web/) page.
+
+##### 1.5 Configure Google Recaptcha
