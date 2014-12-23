@@ -14,22 +14,19 @@ _This guide is based on **Airesis v. 4.0.13.1** and will refer to **Ubuntu 14.04
 ## 2 - Configure the application
 Configure the application by changing the following files:
 
-* `database.yml`
-rename the file "database.example.yml" in "database.yml"
+* rename the file `database.example.yml` in `database.yml`
 
 Here you can edit user and password database of Airesis.
 
 **Warning:** database passwords of Airesis must match the password of PostgreSQL installed previously.
 
-* `application.yml`
-rename the file "application.example.yml" in "application.yml"
+* rename the file `application.example.yml` in `application.yml`
 
 Here you can fill in the necessary constants for the various services IdentityProvider (if used), and GoogleMaps Recaptcha.
 
 You can also refer to this detailed guide: [How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/How-to-configure-%22application.xml%22)
 
-* `paypal.yml`
-rename the file "paypal.example.yml" in "paypal.yml"
+* rename the file `paypal.example.yml` in `paypal.yml`
 
 Here you can add data for the PayPal service.
 
