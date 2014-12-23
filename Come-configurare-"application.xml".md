@@ -13,7 +13,7 @@ TWITTER_APP_ID: "_inserisci qui l'id_"
 
 TWITTER_APP_SECRET: "_inserisci qui il secret_"
 
-Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un applicazione twitter da [questa](https://dev.twitter.com/) pagina 
+Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un applicazione twitter da [questa](https://dev.twitter.com/) pagina. 
 
 #####1.3[Facoltativo] Configurare l'applicazione Google
 
