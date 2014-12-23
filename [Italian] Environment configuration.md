@@ -64,7 +64,9 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 > sudo apt-get install redis-server
 
-## 5. Consigliato: pgAdmin
+## 5. [Installa Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
+
+## 6. Consigliato: pgAdmin
 È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
 
 * Per installare pgAdmin
@@ -80,6 +82,3 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
  Username: _postgres_
 
  Password: _la password che avete inserito in PostgreSQL_
-
-
-## 6. [Installa Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
