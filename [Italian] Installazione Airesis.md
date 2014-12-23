@@ -60,6 +60,8 @@ per il layout e le impostazioni delle email
 
 > DEBUG=1 bundle install
 
+l'operazione impiegherà un po’ di tempo. Pazientare.
+
 * Lanciare l'installazione di Airesis tramite il comando (verrà popolato il database)
 
 > rake db:setup
