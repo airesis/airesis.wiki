@@ -25,7 +25,7 @@ The procedure is the same used for the creation of the application for the other
 
 ##### 1.4 Configure Google Maps
 
-MAPS_API_KEY: "_insert here your key to use the service of google maps in airesis_"
+MAPS_API_KEY: "_insert here your key to use the service of google maps in Airesis_"
 
 You can create your Google Maps Key from [this](https://developers.google.com/maps/web/) page.
 
@@ -50,15 +50,14 @@ ERROR_SENDER: "enter here the email for alerts"
 
 APP_SHORT_NAME: "_Airesis_"
 
-APP_LONG_NAME: "_Airesis - Scegli di partecipare_"
+APP_LONG_NAME: "_Airesis - Choose to participate_"
 
-APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis_"
+APP_EMAIL_ADDRESS: "_enter here the main email of Airesis_"
 
-(comparirà in alcune parti del sito tra cui le Condizioni)
+(appear in some parts of the site including the Conditions)
 
-SITE: "_inserite qui l'indirizzo del vostro sito web_"
+SITE: "_enter here the address of your website_"
 
-ADMIN_EMAIL: "_inserite qui l'email del vostro account amministratore_"
+ADMIN_EMAIL: "_enter here the email of your administrator account_"
 
-ADMIN_PASSWORD: "_insetire qui la password del vostro account amministratore_"
-
+ADMIN_PASSWORD: "_insert here the password for your administrator account_"
