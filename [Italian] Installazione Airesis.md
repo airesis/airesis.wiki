@@ -99,6 +99,7 @@ Per fermarlo:
 > rake assets:precompile RAILS_ENV=production
 
 l'operazione impiegherà un po’ di tempo. Pazientare.
+
 Nel caso vogliate ricompilare gli assets, dovete prima cancellare quelli precedentemente compilati usando il comando `rake assets:clobber`.
 
 * Installare il database _airesis_production_
