@@ -5,7 +5,7 @@ FACEBOOK_APP_ID: "_inserisci qui l'id_"
 
 FACEBOOK_APP_SECRET: "_inserisci qui il secret_"
 
-Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida
+Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida.
 
 #####1.2[Facoltativo] Configurare l'applicazione Twitter
 
