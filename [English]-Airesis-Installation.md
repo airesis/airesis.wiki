@@ -59,6 +59,8 @@ layout e email settings
 
 > DEBUG=1 bundle install 
 
+the operation will take a bit 'of time. Be patient.
+
 * Launch the installation of Airesis through the command (will populate the database)
 
 > rake db:setup
