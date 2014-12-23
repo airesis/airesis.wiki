@@ -25,7 +25,7 @@ Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per g
 
 #####1.4 Configurare Google Maps
 
-MAPS_API_KEY: "_inserire qui la vostra chiave per utilizzare il servizio maps di google in airesis_"
+MAPS_API_KEY: "_inserire qui la vostra chiave per utilizzare il servizio maps di google in Airesis_"
 
 Potete generare la vostra Google Maps Key da [questa](https://developers.google.com/maps/web/) pagina.
 
@@ -52,7 +52,7 @@ APP_SHORT_NAME: "_Airesis_"
 
 APP_LONG_NAME: "_Airesis - Scegli di partecipare_"
 
-APP_EMAIL_ADDRESS: "_inserite qui l'email di airesis_"
+APP_EMAIL_ADDRESS: "_inserite qui l'email principale di Airesis_"
 
 (comparirà in alcune parti del sito tra cui le Condizioni)
 
