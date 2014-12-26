@@ -87,7 +87,7 @@ Per fermarlo:
 
 > bundle exec sunspot-solr stop
   
-(ricordate che SOLR necessita di Java Runtime per avviarsi, se non lo avete installato potete farlo con il comando `sudo apt-get install default-jre`)
+(ricordate che SOLR necessita di Java per avviarsi, se non lo avete installato potete farlo con i comandi `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`)
 
 * Sidekiq con il comando 
 
