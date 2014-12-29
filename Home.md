@@ -1,8 +1,5 @@
-# 1. Foreword
+# 1. Wiki of Airesis
 
-* [Che cos'è Airesis](https://github.com/coorasse/Airesis/wiki/Che-cos'%C3%A8-Airesis)
-
-* [Le Funzionalità](https://github.com/coorasse/Airesis/wiki/Le-Funzionalit%C3%A0-di-Airesis)
 
 # 2. Installation Instructions
 Here is the complete guide to install Airesis in the local environment. It is divided into sections so you can install modules when you need it.
