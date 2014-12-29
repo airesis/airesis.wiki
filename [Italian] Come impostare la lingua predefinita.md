@@ -1,5 +1,6 @@
-La lingua predefinita è l'Inglese. 
-Questo è definito nel file `application.rb` come qualsiasi altra applicazione Rails con la seguente stringa:
+La lingua predefinita è l'Inglese. Questo è definito nel file `application.rb` 
+
+come qualsiasi altra applicazione Rails con la seguente stringa:
 
 `config.i18n.default_locale = :en`
 
