@@ -106,6 +106,10 @@ Nel caso, in seguito, volete vogliate compilarli di nuovo, dovete prima cancella
 
 > rake db:setup RAILS_ENV=production
 
+* Aprire il file Airesis/config/environments/production.rb e modificare così
+
+ `config.serve_static_assets = true`
+
 * Avviare Airesis in modalità Produzione
 
 > rails s -e production
