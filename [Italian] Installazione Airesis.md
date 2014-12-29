@@ -25,7 +25,7 @@ Qui puoi modificare utente e password dei database di Airesis.
 
 Qui puoi compilare le costanti necessarie per i vari servizi di IdentityProvider (se utilizzati), GoogleMaps e Recaptcha. 
 
-Potete consultare anche questa guida dettagliata: [Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/Come-configurare-%22application.xml%22)
+Potete consultare anche questa guida dettagliata: [Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
 
 * rinominare il file `paypal.example.yml` in `paypal.yml` 
 
