@@ -1,6 +1,6 @@
 # 1. Prefazione
 
-* [Che cos'è Airesis](https://github.com/coorasse/Airesis/wiki/Airesis---Scegli-di-partecipare)
+* [Che cos'è Airesis](https://github.com/coorasse/Airesis/wiki/Che-cos'%C3%A8-Airesis)
 
 * [Presentazione del progetto](https://github.com/coorasse/Airesis/wiki/Presentazione-del-progetto)
 
