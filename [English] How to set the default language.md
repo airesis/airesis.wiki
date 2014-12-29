@@ -14,7 +14,7 @@ You can change the following line to any other language available. Some examples
 
 Airesis detected the localization of the application from the domain in which is running and, if it does not recognize the domain, fallbacks to the default language.
 
-If you are running on http://localhost:3000 the default language will be used.
+If you are running on [http://localhost:3000](http://localhost:3000) the default language will be used.
 
 If you define some domains on /etc/hosts you can try how Airesis acts with different domains also in development. An example can be:
 
