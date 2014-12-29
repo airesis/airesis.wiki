@@ -5,13 +5,12 @@
 * [Le Funzionalità](https://github.com/coorasse/Airesis/wiki/Le-Funzionalit%C3%A0-di-Airesis)
 
 # 2. Installation Instructions
-Ecco la guida completa per installare Airesis nell'ambiente locale.  È divisa in sezioni in modo da poter
-installare i moduli quando se ne ha bisogno.
+Here is the complete guide to install Airesis in the local environment. It is divided into sections so you can install modules when you need it.
 
-Questa guida permette, se seguita passo passo, di installare completamente Airesis su un sistema Linux con distribuzione Debian (es. Ubuntu) senza difficoltà, ma i passaggi sono gli stessi anche in ambiente Windows.
-Airesis necessita di diversi servizi e configurazioni per essere avviato. 
-Si tratta di una applicazione RubyOnRails standard quindi qualsiasi procedura di installazione di una applicazione di questo tipo va bene. 
-Per l'installazione di Airesis in produzione su un proprio server ci si può rivolgere anche al Team di Sviluppo che fornisce servizi di assistenza e manutenzione.
+This guide allows, if followed step by step, to completely install Airesis on a Linux system with Debian (example Ubuntu) without difficulty ,but the steps are the same also in the Windows environment.
+Airesis requires different services and configurations to be started.
+This is a standard RubyOnRails application.
+For the installation of Airesis in production on a your own server you can also contact the Development Team that provides support services and maintenance.
 
 * [[English] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration)
 
