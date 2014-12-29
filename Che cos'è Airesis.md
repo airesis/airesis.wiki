@@ -54,26 +54,3 @@ Per i termini della licenza si rimanda al file LICENSE disponibile all'interno d
 Chiunque installi e sviluppi l'applicazione è tenuto a rispettare i termini della licenza e ad incorporare nel footer del proprio sito la seguente dicitura:
 
 Powered by <a href="http://www.airesis.it">Airesis - Scegli di partecipare </a>
-
-
-Configurazione e installazione
-- 
-L'applicazione si installa come una qualsiasi applicazione RubyOnRails.
-
-Scaricare il progetto 
-
-    git clone https://github.com/coorasse/Airesis.git 
-    cd Airesis
-
-Installare le librerie
-
-    bundle install
-    
-Configurare il database
-
-    vim config/database.yml
-    rake db:setup
-    
-Eseguire Airesis
-
-    rails s
