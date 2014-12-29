@@ -18,7 +18,7 @@ For the installation of Airesis in production on a your own server you can also 
 
 # 3. Additional Guides
 
-* [[English] How to set the default language](https://github.com/coorasse/Airesis/wiki/How-to-set-the-default-language)
+* [[English] How to set the default language](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-the-default-language)
 
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
