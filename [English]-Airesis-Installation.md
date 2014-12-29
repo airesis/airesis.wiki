@@ -102,7 +102,7 @@ the operation will take a bit 'of time. Be patient.
 
 > rake db:setup RAILS_ENV=production
 
-* Open the file Airesis/config/environments/production.rb and change this line in this way
+* Open the file _Airesis/config/environments/production.rb_ and change this line in this way
 
 `config.serve_static_assets = true`
 
