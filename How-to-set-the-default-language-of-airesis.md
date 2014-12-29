@@ -1,4 +1,4 @@
-The default language is English. This is defined in application.rb
+The default language is English. This is defined in `application.rb`
 
 as any other Rails Application with the following string:
 
