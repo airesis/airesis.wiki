@@ -29,10 +29,10 @@ Airesis provides a complete suite of REST Services in JSON format to build perso
 We have a complete list of release notes (in italian) located here: [Release Notes](https://docs.google.com/document/d/1C8cwT7DB4fp3Oq-har2ZxGRT1g0msLn3cCaYBOUD-70/edit)
 
 # 6. Licenza d'uso
-Il presente software è rilasciato sotto licenza AGPL.
+This software is released under AGPL license.
 
-Per i termini della licenza si rimanda al file LICENSE disponibile all'interno del progetto.
+For the license terms , see the `LICENSE` file available within the project.
 
-Chiunque installi e sviluppi l'applicazione è tenuto a rispettare i termini della licenza e ad incorporare nel footer del proprio sito la seguente dicitura:
+Anyone who installs the application must comply with the terms of the license and to incorporate in the footer of your site with the following phrase:
 
 Powered by [Airesis - Scegli di partecipare ](http://www.airesis.it/)
