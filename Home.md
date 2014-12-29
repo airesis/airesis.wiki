@@ -28,7 +28,7 @@ Airesis provides a complete suite of REST Services in JSON format to build perso
 # 5. Release Notes
 We have a complete list of release notes (in italian) located here: [Release Notes](https://docs.google.com/document/d/1C8cwT7DB4fp3Oq-har2ZxGRT1g0msLn3cCaYBOUD-70/edit)
 
-# 6. Licenza d'uso
+# 6. Application License
 This software is released under AGPL license.
 
 For the license terms , see the `LICENSE` file available within the project.
