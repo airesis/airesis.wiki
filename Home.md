@@ -1,5 +1,7 @@
 # 1. Wiki of Airesis
+* [[English] Wiki of Airesis](http://wiki.airesis.eu/doku.php?id=en:start)
 
+* [[Italian] Wiki di Airesis](http://wiki.airesis.eu/doku.php?id=it:start)
 
 # 2. Installation Instructions
 Here is the complete guide to install Airesis in the local environment. It is divided into sections so you can install modules when you need it.
