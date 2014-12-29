@@ -2,15 +2,15 @@ The default language is English. This is defined in application.rb
 
 as any other Rails Application with the following string:
 
-> config.i18n.default_locale = :en
+`config.i18n.default_locale = :en`
 
 You can change the following line to any other language available. Some examples:
 
-> config.i18n.default_locale = :'it-IT'
+`config.i18n.default_locale = :'it-IT'`
 
-> config.i18n.default_locale = :'fr-FR'
+`config.i18n.default_locale = :'fr-FR'`
 
-> config.i18n.default_locale = :'de-DE'
+`config.i18n.default_locale = :'de-DE'`
 
 Airesis detected the localization of the application from the domain in which is running and, if it does not recognize the domain, fallbacks to the default language.
 
