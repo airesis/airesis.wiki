@@ -19,7 +19,9 @@ If you are running on http://localhost:3000 the default language will be used.
 If you define some domains on /etc/hosts you can try how Airesis acts with different domains also in development. An example can be:
 
 > 127.0.0.1 www.airesisdev.it
+
 > 127.0.0.1 www.airesisdev.eu
+
 > 127.0.0.1 www.airesisdev.fr
 
 You can then develop following http://www.airesisdev.it:3000 to see the application localized in Italian.
