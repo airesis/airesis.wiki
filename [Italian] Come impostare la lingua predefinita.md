@@ -1,14 +1,14 @@
-La lingua predefinita è l'inglese. Questo è definito nel file application.rb come qualsiasi altra applicazione Rails con la seguente stringa:
+La lingua predefinita è l'inglese. Questo è definito nel file `application.rb` come qualsiasi altra applicazione Rails con la seguente stringa:
 
-config.i18n.default_locale = :en
+`config.i18n.default_locale = :en`
 
 È possibile modificare la seguente riga per qualsiasi altra lingua disponibile. Ecco alcuni esempi:
 
-config.i18n.default_locale = :'it-IT'
+`config.i18n.default_locale = :'it-IT'`
 
-config.i18n.default_locale = :'fr-FR'
+`config.i18n.default_locale = :'fr-FR'`
 
-config.i18n.default_locale = :'de-DE'
+`config.i18n.default_locale = :'de-DE'`
 
 Airesis rileva la localizzazione dell'applicazione dal dominio su cui è in esecuzione, e se non riconosce il dominio, utilizza la lingua predefinita.
 
