@@ -24,3 +24,4 @@ Se si definiscono alcuni domini su /etc/hosts si può visionare come agisce Aire
 
 > 127.0.0.1 www.airesisdev.fr
 
+È quindi, ad esempio, possibile inserire [http://www.airesisdev.it:3000/](http://www.airesisdev.it:3000/) per vedere l'applicazione localizzata in italiano.
