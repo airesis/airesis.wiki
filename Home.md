@@ -1,10 +1,10 @@
-# 1. Prefazione
+# 1. Foreword
 
 * [Che cos'è Airesis](https://github.com/coorasse/Airesis/wiki/Che-cos'%C3%A8-Airesis)
 
 * [Le Funzionalità](https://github.com/coorasse/Airesis/wiki/Le-Funzionalit%C3%A0-di-Airesis)
 
-# 2. Istruzioni per l'installazione
+# 2. Installation Instructions
 Ecco la guida completa per installare Airesis nell'ambiente locale.  È divisa in sezioni in modo da poter
 installare i moduli quando se ne ha bisogno.
 
@@ -17,9 +17,12 @@ Per l'installazione di Airesis in produzione su un proprio server ci si può riv
 
 * [[Italian] Configurazione ambiente](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurazione-ambiente)
 
-# 3. REST Services
+# 3. Additional Guides
+
+
+# 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
 
-# 4. Release Notes
+# 5. Release Notes
 We have a complete list of release notes (in italian) located here: [Release Notes](https://docs.google.com/document/d/1C8cwT7DB4fp3Oq-har2ZxGRT1g0msLn3cCaYBOUD-70/edit)
