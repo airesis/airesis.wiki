@@ -74,8 +74,7 @@ Per chiudere Airesis basta premere contemporaneamente `Ctrl+C` nel terminale.
 
 L’applicazione sarà ora avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
-##4. Esecuzione dei servizi
-I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
+## I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
 
 * SOLR (indicizzatore contenuti) con il comando 
 
