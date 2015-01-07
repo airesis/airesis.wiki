@@ -54,7 +54,7 @@ per il layout e le impostazioni delle email
 
 * Installare i pacchetti _libpq-dev_ e _libqt4-dev_ necessari per le gemme con il comando
 
-> sudo apt-get install libpq-dev libqt4-dev
+> sudo apt-get install libpq-dev libqt4-dev imagemagick
 
 * Installare le gemme necessarie con il comando
 
