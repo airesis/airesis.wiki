@@ -80,11 +80,11 @@ Aprire un secondo terminale ed eseguire i seguenti servizi:
 
 Per avviarlo: 
 
-> bundle exec rake sunspot:solr:start
+> rake sunspot:solr:start
 
 Per fermarlo: 
 
-> bundle exec sunspot-solr stop
+> rake sunspot:solr:stop
   
 Attenzione: SOLR necessita di Java per avviarsi, se non lo avete installato potete farlo con i comandi `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
 
