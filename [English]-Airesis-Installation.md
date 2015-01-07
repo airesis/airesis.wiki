@@ -78,11 +78,11 @@ The services to be performed, with other instances of the terminal, are the foll
 
 To start:
 
-> bundle exec rake sunspot:solr:start
+> rake sunspot:solr:start
 
 To turn it off:
 
-> bundle exec sunspot-solr stop
+> rake sunspot:solr:stop
 
 (remember that SOLR requires Java Runtime to start, if you have not installed, you can do it with the command `sudo apt-get install default-jre`)
 
