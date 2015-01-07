@@ -94,6 +94,8 @@ Attenzione: SOLR necessita di Java per avviarsi, se non lo avete installato pote
 > sidekiq
 
 ##5. Avviare Airesis in Produzione
+Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione necessaria per l'utilizzo di Airesis su un proprio server.
+
 * Compilare gli assets necessari per la modalità produzione
 
 > rake assets:precompile RAILS_ENV=production
@@ -114,6 +116,16 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 > rails s -e production
 
-Avviare SORL con il comando
+* SORL in modalità produzione
+
+Per avviarlo: 
 
 > rake sunspot:solr:start RAILS_ENV=production
+
+Per fermarlo: 
+
+> rake sunspot:solr:stop RAILS_ENV=production
+
+* Avviare Sidekiq con il comando
+
+> sidekiq
