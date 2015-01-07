@@ -53,7 +53,7 @@ layout e email settings
 
 * Install the packages _libpq-dev_ and _libqt4-dev_ necessary for gems with the command
 
-> sudo apt-get install libpq-dev libqt4-dev
+> sudo apt-get install libpq-dev libqt4-dev imagemagick
 
 * Install the gems you need with the command
 
