@@ -118,12 +118,13 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 * Aprire il file Airesis/config/sunspot.yml e modificare la sezione _production_ così
 
-> production:
-  solr:
-    hostname: localhost
-    port: 8983
-    log_level: WARNING
-    path: /solr/default
+> production: 
+  
+> solr:
+    > hostname: localhost
+    > port: 8983
+    > log_level: WARNING
+    > path: /solr/default
 
 * SORL in modalità produzione
 
