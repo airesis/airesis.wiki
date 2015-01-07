@@ -113,3 +113,7 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 * Avviare Airesis in modalità Produzione
 
 > rails s -e production
+
+Avviare SORL con il comando
+
+> rake sunspot:solr:start RAILS_ENV=production
