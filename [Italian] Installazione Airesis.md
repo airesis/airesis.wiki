@@ -100,7 +100,7 @@ Per fermarlo:
 
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-Nel caso, in seguito, volete vogliate compilarli di nuovo, dovete prima cancellare quelli vecchi usando il comando `rake assets:clobber`.
+Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli vecchi usando il comando `rake assets:clobber`.
 
 * Installare il database _airesis_production_
 
