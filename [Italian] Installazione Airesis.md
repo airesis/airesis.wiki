@@ -116,15 +116,9 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 > rails s -e production
 
-* Aprire il file Airesis/config/sunspot.yml e modificare la sezione _production_ così
+* Aprire il file Airesis/config/sunspot.yml e modificare la path della sezione _production_ così
 
-> production: 
-  
-> solr:
-    > hostname: localhost
-    > port: 8983
-    > log_level: WARNING
-    > path: /solr/default
+> path: /solr/default
 
 * SORL in modalità produzione
 
