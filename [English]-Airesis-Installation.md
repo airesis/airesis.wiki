@@ -98,6 +98,8 @@ To turn it off:
 
 the operation will take a bit 'of time. Be patient.
 
+Warning: To recompile them a second time , you must first delete the old ones using the command `rake assets:clobber`.
+
 * Install the database _airesis_production_
 
 > rake db:setup RAILS_ENV=production
