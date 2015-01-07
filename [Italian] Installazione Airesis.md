@@ -74,7 +74,7 @@ Per chiudere Airesis basta premere contemporaneamente `Ctrl+C` nel terminale.
 
 L’applicazione sarà ora avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
-## I servizi da eseguire, con altre istanze del terminale, sono i seguenti:
+Aprire un secondo terminale ed eseguire i seguenti servizi:
 
 * SOLR (indicizzatore contenuti) con il comando 
 
@@ -92,7 +92,7 @@ Attenzione: SOLR necessita di Java per avviarsi, se non lo avete installato pote
 
 > sidekiq
 
-##5. Avviare Airesis in Produzione
+##4. Avviare Airesis in Produzione
 Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione necessaria per l'utilizzo di Airesis su un proprio server.
 
 * Compilare gli assets necessari per la modalità produzione
