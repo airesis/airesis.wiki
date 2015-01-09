@@ -2,7 +2,7 @@
 
 _La guida è basata su **Airesis v. 4.0.13.1** e farà riferimento ad **Ubuntu 14.04 64-bit** (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-##1 - Scaricare coorasse/Airesis da Git
+##1. Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
 
@@ -12,7 +12,7 @@ Scaricare coorasse/Airesis dal repository pubblico ufficiale:
 
 > git clone git://github.com/coorasse/Airesis.git
 
-##2 - Configurare l’applicazione
+##2. Configurare l’applicazione
 Configurare l’applicazione modificando i seguenti file:
 
 * rinominare il file `database.example.yml` in `database.yml` 
@@ -86,7 +86,7 @@ Per fermarlo:
 
 > rake sunspot:solr:stop
   
-Attenzione: SOLR necessita di Java per avviarsi, se non lo avete installato potete farlo con i comandi `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
+Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
 
 * Sidekiq con il comando 
 
