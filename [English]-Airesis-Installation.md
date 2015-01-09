@@ -85,11 +85,12 @@ To turn it off:
 
 Warning: SOLR requires Java to start , if it is not installed, you can do it with the commands `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
 
-* Sidekiq with the command 
+* Start Sidekiq with the command 
 
 > sidekiq
 
 ##4. Start Airesis in Production
+After configuring Airesis in Development mode , you can switch to production , necessary for the use of Airesis on its own server .
 
 * Precompile the assets necessary for the production mode
 
@@ -110,3 +111,19 @@ Warning: To recompile them a second time, you must first delete the old ones usi
 * Start Airesis in Production Mode
 
 > rails s -e production
+
+* Open the file Airesis/config/sunspot.yml and change the path of the section _production_ from `path: /solr/production` to `path: /solr/default`
+
+* The commands to start SORL in production mode are
+
+To start:
+
+> rake sunspot:solr:start RAILS_ENV=production
+
+To turn it off:
+
+> rake sunspot:solr:stop RAILS_ENV=production
+
+* Start Sidekiq with the command
+
+> sidekiq
