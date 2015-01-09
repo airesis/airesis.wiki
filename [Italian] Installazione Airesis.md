@@ -88,7 +88,7 @@ Per fermarlo:
   
 Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
 
-* Sidekiq con il comando 
+* Avviare Sidekiq con il comando 
 
 > sidekiq
 
