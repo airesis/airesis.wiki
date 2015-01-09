@@ -2,7 +2,7 @@
 
 _This guide is based on **Airesis v. 4.0.13.1** and will refer to **Ubuntu 14.04 64-bit** (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
 
-## 1 - Download coorasse/Airesis from Git
+##1. Download coorasse/Airesis from Git
 * Install Git with the command 
 
 > sudo apt-get install git
@@ -11,7 +11,7 @@ _This guide is based on **Airesis v. 4.0.13.1** and will refer to **Ubuntu 14.04
 
 > git clone git://github.com/coorasse/Airesis.git
 
-## 2 - Configure the application
+##2. Configure the application
 Configure the application by changing the following files:
 
 * rename the file `database.example.yml` in `database.yml`
@@ -44,14 +44,14 @@ website name and contact email addresses
 layout e email settings
 
 
-## 3. Installation and first start of Airesis in Development mode
+##3. Installation and first start of Airesis in Development mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
 
 * Install the Bundler with the command
 
 > gem install bundler
 
-* Install the packages _libpq-dev_ and _libqt4-dev_ necessary for gems with the command
+* Install the packages _libpq-dev_ and _libqt4-dev_ _imagemagick_ necessary for gems with the command
 
 > sudo apt-get install libpq-dev libqt4-dev imagemagick
 
@@ -69,10 +69,9 @@ the operation will take a bit 'of time. Be patient.
 
 > rails s
 
-* The application will now be launched and accessed at [http://localhost:3000](http://localhost:3000)
+The application will now be launched and accessed at [http://localhost:3000](http://localhost:3000)
 
-## 4. Execution Services
-The services to be performed, with other instances of the terminal, are the following:
+Open a second terminal and run the following services:
 
 * SOLR (indexer content) with the command 
 
@@ -84,13 +83,13 @@ To turn it off:
 
 > rake sunspot:solr:stop
 
-(remember that SOLR requires Java Runtime to start, if you have not installed, you can do it with the command `sudo apt-get install default-jre`)
+Warning: SOLR requires Java to start , if it is not installed, you can do it with the commands `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
 
 * Sidekiq with the command 
 
 > sidekiq
 
-## 5. Start Airesis in Production
+##4. Start Airesis in Production
 
 * Precompile the assets necessary for the production mode
 
