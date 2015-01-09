@@ -93,7 +93,7 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 > sidekiq
 
 ##4. Avviare Airesis in Produzione
-Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione necessaria per l'utilizzo di Airesis su un proprio server.
+Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione, necessaria per l'utilizzo di Airesis su un proprio server.
 
 * Compilare gli assets necessari per la modalità produzione
 
