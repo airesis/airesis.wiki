@@ -62,3 +62,5 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 > ADMIN_EMAIL: "_inserite qui l'email del vostro account amministratore_"
 
 > ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
+
+###4 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
