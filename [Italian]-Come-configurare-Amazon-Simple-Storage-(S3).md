@@ -10,4 +10,4 @@
 
 6. Nella pagina appena aperta selezionare "Access Keys (Access Key ID and Secret Access Key)" ed in seguito selezionare "Create New Access Key".
 
-7. Inserire rispettivamente "Access Key ID" nel campo **AWS_ACCESS_KEY_ID: "_idgenerato_"** ed Secret Access Key nel campo **AWS_SECRET_ACCESS_KEY: "_secretgenerato_"** del file application.xml di Airesis.
+7. Inserire rispettivamente "Access Key ID" nel campo **AWS_ACCESS_KEY_ID: "_idgenerato_"** ed "Secret Access Key" nel campo **AWS_SECRET_ACCESS_KEY: "_secretgenerato_"** del file application.xml di Airesis.
