@@ -63,4 +63,4 @@ Is used to geocode users when they first sign to Airesis. The service that is us
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-###4 - [How to configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
+###4 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
