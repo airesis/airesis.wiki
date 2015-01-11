@@ -23,7 +23,7 @@ For the installation of Airesis in production on a your own server you can also 
 
 * [[English] How to set the default language](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-the-default-language)
 
-* [How to configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
+* [[English] How to configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
 
 ### Italian
 
