@@ -3,8 +3,11 @@
 2. Aprire il file Airesis/config/application.yml e nel campo "email service" impostare i seguenti parametri:
 
 > EMAIL_ADDRESS: "smtp.gmail.com"
+
 > EMAIL_USERNAME: "il-vostro-indirizzo@gmail.com"
+
 > EMAIL_PASSWORD: "la-password-del-vostro-indirizzo-email"
+
 > MAILER_DEFAULT_HOST: "il-vostro-dominio"
 
 Attenzione: nel caso stiate provando da localhost impostate MAILER_DEFAULT_HOST: "localhost:3000"
