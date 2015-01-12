@@ -1,0 +1,12 @@
+1. Per poter utilizzare Gmail come server email, bisogna possedere un'email gmail necessaria allo scopo. Se non se ne è possessori, è possibile crearne una a questo indirizzo: [https://accounts.google.com/SignUp](https://accounts.google.com/SignUp)
+
+2. Aprire il file Airesis/config/application.yml e nel campo "email service" impostare i seguenti parametri:
+
+> EMAIL_ADDRESS: "smtp.gmail.com"
+> EMAIL_USERNAME: "il-vostro-indirizzo@gmail.com"
+> EMAIL_PASSWORD: "la-password-del-vostro-indirizzo-email"
+> MAILER_DEFAULT_HOST: "il-vostro-dominio"
+
+Attenzione: nel caso stiate provando da localhost impostate MAILER_DEFAULT_HOST: "localhost:3000"
+
+3. Recarsi nelle Impostazioni del vostro Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) e nella scheda "Accesso" modificate l'impostazione "Accesso per app meno sicure" da "Bloccato" a "Consentito".
