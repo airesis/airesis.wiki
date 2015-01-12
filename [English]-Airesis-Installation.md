@@ -40,10 +40,6 @@ for the connection with Redis.IO
 * `config/initializer/constants.rb`
 website name and contact email addresses
 
-* `config/initializers/maktoub.rb`
-layout e email settings
-
-
 ##3. Installation and first start of Airesis in Development mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
 
