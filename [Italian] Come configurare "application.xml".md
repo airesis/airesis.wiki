@@ -49,7 +49,7 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 Questi parametri permettono di gestire informazioni su eventi e novità della piattaforma. È possibile omettere i social networks che non si intende utilizzare.
 
 > NEWSLETTER_FROM_ADDRESS: "l'indirizzo email "
- la newsletter viene inviata dall'email
+la newsletter viene inviata dall'email
 
 > NEWSLETTER_TWITTER_URL: "url dell'account twitter "
 
