@@ -4,7 +4,7 @@
 
 3. Cliccare "Create Bucket", inserire un nome ed impostare la località desiderata, infine cliccare "Create".
 
-4. Copiare il nome del Bucket appena creato nel campo **AWS_BUCKET: "_nomebucket_"** del file application.xml di Airesis.
+4. Copiare il nome del Bucket appena creato nel campo `AWS_BUCKET: "_nomebucket_"` del file application.xml di Airesis.
 
 5. Dalla Console recarsi nel menù utente in alto a sinistra e selezionare "Security Credentials".
 
