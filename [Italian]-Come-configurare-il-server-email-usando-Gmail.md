@@ -1,6 +1,6 @@
 * Per poter utilizzare Gmail come server email, bisogna possedere un'email gmail necessaria allo scopo. Se non se ne è possessori, è possibile crearne una a questo indirizzo: [https://accounts.google.com/SignUp](https://accounts.google.com/SignUp)
 
-* Aprire il file Airesis/config/application.yml e nel campo "email service" impostare i seguenti parametri:
+* Aprire il file _Airesis/config/application.yml_ e nel campo "email service" impostare i seguenti parametri:
 
 > EMAIL_ADDRESS: "smtp.gmail.com"
 
