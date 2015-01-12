@@ -12,6 +12,4 @@
 
 **Attenzione:** nel caso stiate provando da localhost impostate MAILER_DEFAULT_HOST: "localhost:3000"
 
-* Infine, recarsi nelle Impostazioni del vostro Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) 
-
-e nella scheda "Accesso" modificate l'impostazione "Accesso per app meno sicure" da "Bloccato" a "Consentito".
+* Infine, recarsi nelle Impostazioni del vostro Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) e nella scheda "Accesso" modificate l'impostazione "Accesso per app meno sicure" da "Bloccato" a "Consentito".
