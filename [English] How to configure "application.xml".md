@@ -43,11 +43,13 @@ You can generate the Google Recaptcha keys from [this](https://www.google.com/re
 
 Is used to geocode users when they first sign to Airesis. The service that is used is [http://www.geonames.org/](http://www.geonames.org/). It is used by [https://github.com/panthomakos/timezone](https://github.com/panthomakos/timezone) to get the timezone of the users based on the latitude and longitude.
 
-### 2 - Configure support alerts account
+### 2 - [Configure the email server](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
+
+### 3 - Configure support alerts account
 
 > ERROR_SENDER: "enter here the email for alerts"
 
-### 3 - Configure the administrator account
+### 4 - Configure the administrator account
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -63,4 +65,4 @@ Is used to geocode users when they first sign to Airesis. The service that is us
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-###4 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
+### 5 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
