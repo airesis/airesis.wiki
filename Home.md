@@ -33,6 +33,8 @@ For the installation of Airesis in production on a your own server you can also 
 
 * [[Italian] Come configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
 
+* [[Italian] Come configurare il server email usando Gmail](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
+
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
