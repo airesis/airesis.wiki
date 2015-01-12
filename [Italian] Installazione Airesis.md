@@ -41,10 +41,6 @@ per la connessione con Redis.IO
 * `config/initializer/constants.rb`
 website name and contact email addresses
 
-* `config/initializers/maktoub.rb`
-per il layout e le impostazioni delle email
-
-
 ##3. Installazione e primo avvio di Airesis in Sviluppo
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
 
