@@ -10,6 +10,6 @@
 
 > MAILER_DEFAULT_HOST: "your-domain"
 
-**Note :** if you're trying from localhost , set `MAILER_DEFAULT_HOST: "localhost:3000"`
+**Note :** if the configuration is done from the local machine, set `MAILER_DEFAULT_HOST: "localhost:3000"`
 
 * Finally, go to the Settings of your Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) and in the "Access" tab, change the setting "Access for app less safe " from "Blocked" to "Allowed".
