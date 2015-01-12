@@ -49,6 +49,7 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 Questi parametri permettono di gestire informazioni su eventi e novità della piattaforma. È possibile omettere i social networks che non si intende utilizzare.
 
 > NEWSLETTER_FROM_ADDRESS: "l'indirizzo email "
+ la newsletter viene inviata dall'email
 
 > NEWSLETTER_TWITTER_URL: "url dell'account twitter "
 
@@ -57,6 +58,7 @@ Questi parametri permettono di gestire informazioni su eventi e novità della pi
 > NEWSLETTER_GOOGLEPLUS_URL: "url dell'account googleplus"
 
 > NEWSLETTER_PREFERENCES_URL: "http://il-vostro-dominio/users/alarm_preferences"
+l'indirizzo della gestione degli utenti
 
 > NEWSLETTER_HOME_URL: "il-vostro-dominio"
 
