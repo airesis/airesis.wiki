@@ -25,6 +25,8 @@ For the installation of Airesis in production on a your own server you can also 
 
 * [[English] How to configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
 
+* [[English] How to configure the email server using Gmail](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
+
 ### Italian
 
 * [[Italian] Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
