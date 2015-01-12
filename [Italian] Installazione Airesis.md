@@ -39,7 +39,7 @@ impostare la url del sito
 per la connessione con Redis.IO
 
 * `config/initializer/constants.rb`
-website name and contact email addresses
+l'indirizzo del vostro dominio (viene utilizzato per generare i codici di conferma registrazione)
 
 ##3. Installazione e primo avvio di Airesis in Sviluppo
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
