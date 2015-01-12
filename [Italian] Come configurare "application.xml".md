@@ -45,11 +45,26 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 
 ### 2 - [Configurare il server email](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
 
-### 3 - Configurare l'account del supporto segnalazioni
+### 3 - Configurare i parametri newsletter
+Questi parametri permettono di gestire informazioni su eventi e novità della piattaforma. È possibile omettere i social networks che non si intende utilizzare.
+
+> NEWSLETTER_FROM_ADDRESS: "l'indirizzo email "
+
+> NEWSLETTER_TWITTER_URL: "url dell'account twitter "
+
+> NEWSLETTER_FACEBOOK_URL: "url dell'account facebook"
+
+> NEWSLETTER_GOOGLEPLUS_URL: "url dell'account googleplus"
+
+> NEWSLETTER_PREFERENCES_URL: "http://il-vostro-dominio/users/alarm_preferences"
+
+> NEWSLETTER_HOME_URL: "il-vostro-dominio"
+
+### 4 - Configurare l'account del supporto segnalazioni
 
 > ERROR_SENDER: "inserite qui l'email per le segnalazioni"
 
-### 4 - Configurare i dati per l'accesso in amministratore
+### 5 - Configurare i dati per l'accesso in amministratore
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -65,4 +80,4 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 
 > ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
 
-### 5 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
+### 6 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
