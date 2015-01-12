@@ -1,4 +1,4 @@
-###1 - Configurare le applicazioni social
+### 1 - Configurare le applicazioni social
 #####1.1[Facoltativo] Configurare l'applicazione Facebook
 
 > FACEBOOK_APP_ID: "_inserisci qui l'id_"
@@ -43,11 +43,13 @@ Potete generare le chiavi Google Recaptcha da [questa](https://www.google.com/re
 
 Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato è [http://www.geonames.org/](http://www.geonames.org/). È usato da [https://github.com/panthomakos/timezone](https://github.com/panthomakos/timezone) per ottenere il timezone degli utenti basandosi sulla latitudine e la longitudine.
 
-###2 - Configurare l'account del supporto segnalazioni
+### 2 - [Configurare il server email](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
+
+### 3 - Configurare l'account del supporto segnalazioni
 
 > ERROR_SENDER: "inserite qui l'email per le segnalazioni"
 
-###3 - Configurare i dati per l'accesso in amministratore
+### 4 - Configurare i dati per l'accesso in amministratore
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -63,4 +65,4 @@ Viene usato per geocodificare gli utenti quando si registrano. Il servizio usato
 
 > ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
 
-###4 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
+### 5 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
