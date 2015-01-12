@@ -90,7 +90,7 @@ Warning: SOLR requires Java to start , if it is not installed, you can do it wit
 > sidekiq
 
 ##4. Start Airesis in Production
-After configuring Airesis in Development mode , you can switch to production , necessary for the use of Airesis on its own server .
+After configuring Airesis in Development mode, you can switch to production, necessary for the use of Airesis on its own server.
 
 * Precompile the assets necessary for the production mode
 
