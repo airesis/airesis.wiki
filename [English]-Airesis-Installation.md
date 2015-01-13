@@ -61,6 +61,10 @@ the operation will take a bit 'of time. Be patient.
 
 > rake db:setup
 
+* Create folder _Airesis/private/elfinder_ with the command
+
+> mkdir -p private/elfinder
+
 * Initialize the application with the command
 
 > rails s
