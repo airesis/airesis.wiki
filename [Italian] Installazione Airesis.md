@@ -62,7 +62,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 > rake db:setup
 
-* Aggiungere la cartella _Airesis/private/elfinder_ con il comando
+* Creare la cartella _Airesis/private/elfinder_ con il comando
 
 > mkdir -p private/elfinder
 
