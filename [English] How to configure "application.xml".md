@@ -13,7 +13,7 @@ If you do not know how to do, please consult [this](https://developers.facebook.
 
 > TWITTER_APP_SECRET: "_insert secret here_"
 
-The procedure is the same one used to create the Facebook application. You can create a Twitter application from [this](https://dev.twitter.com/) page.
+The procedure is the same one used to create the Facebook application. You can create a Twitter application from [this](https://spring.io/guides/gs/register-twitter-app/) page.
 
 ##### 1.3 [ Optional] Configure the Google application
 
