@@ -5,7 +5,7 @@
 
 > FACEBOOK_APP_SECRET: "_insert secret here_"
 
-If you do not know how to do, please consult [this](http://www.robertoiacono.it/facebook-wordpress-plugin/) guide.
+If you do not know how to do, please consult [this](https://developers.facebook.com/docs/web/tutorials/scrumptious/register-facebook-application?locale=it_IT) guide.
 
 ##### 1.2 [ Optional] Configure the Twitter application
 
