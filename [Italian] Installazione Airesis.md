@@ -48,7 +48,7 @@ l'indirizzo del vostro dominio (viene utilizzato per generare i codici di confer
 
 > gem install bundler
 
-* Installare i pacchetti _libpq-dev_ e _libqt4-dev_ _imagemagick_ necessari per le gemme con il comando
+* Installare i pacchetti _libpq-dev_, _libqt4-dev_ e _imagemagick_ necessari per le gemme con il comando
 
 > sudo apt-get install libpq-dev libqt4-dev imagemagick
 
