@@ -1,5 +1,5 @@
 ### 1 - Configurare le applicazioni social
-#####1.1[Facoltativo] Configurare l'applicazione Facebook
+#####1.1 [Facoltativo] Configurare l'applicazione Facebook
 
 > FACEBOOK_APP_ID: "_inserisci qui l'id_"
 
@@ -7,7 +7,7 @@
 
 Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robertoiacono.it/facebook-wordpress-plugin/) guida.
 
-#####1.2[Facoltativo] Configurare l'applicazione Twitter
+#####1.2 [Facoltativo] Configurare l'applicazione Twitter
 
 > TWITTER_APP_ID: "_inserisci qui l'id_"
 
@@ -15,7 +15,7 @@ Se non sapete come fare, vi consigliamo di consultare [questa](http://www.robert
 
 Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per Facebook. Potete creare un'applicazione twitter da [questa](https://dev.twitter.com/) pagina.
 
-#####1.3[Facoltativo] Configurare l'applicazione Google
+#####1.3 [Facoltativo] Configurare l'applicazione Google
 
 > GOOGLE_APP_ID: "_inserisci qui l'id_"
 
