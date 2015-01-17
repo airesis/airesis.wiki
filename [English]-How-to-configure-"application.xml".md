@@ -82,6 +82,11 @@ the address of the user management
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-### 6 - 
+### 6 - Configure DEVISE SECRET KEY
+Place the terminal in the root of Airesis and run the following command
+
+> rake secret
+
+Add the secret key generated in the parameter `DEVISE_SECRET_KEY: "here"`
 
 ### 7 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
