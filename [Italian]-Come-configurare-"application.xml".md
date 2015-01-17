@@ -82,4 +82,11 @@ l'indirizzo della gestione degli utenti
 
 > ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
 
-### 6 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
+### 6 - Configurare DEVISE SECRET KEY
+Posizionare il terminale nella root di Airesis e lanciare il seguente comando
+
+> rake secret
+
+Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "_inserire-secret-key_"` 
+
+### 7 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
