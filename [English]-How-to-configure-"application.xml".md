@@ -1,5 +1,5 @@
 ### 1 - Configure social applications
-##### 1.1 [ Optional] Configure the Facebook application
+##### 1.1 [Optional] Configure the Facebook application
 
 > FACEBOOK_APP_ID: "_insert id here_"
 
@@ -7,7 +7,7 @@
 
 If you do not know how to do, please consult [this](https://developers.facebook.com/docs/web/tutorials/scrumptious/register-facebook-application?locale=it_IT) guide.
 
-##### 1.2 [ Optional] Configure the Twitter application
+##### 1.2 [Optional] Configure the Twitter application
 
 > TWITTER_APP_ID: "_insert id here_"
 
@@ -15,7 +15,7 @@ If you do not know how to do, please consult [this](https://developers.facebook.
 
 The procedure is the same one used to create the Facebook application. You can create a Twitter application from [this](https://spring.io/guides/gs/register-twitter-app/) page.
 
-##### 1.3 [ Optional] Configure the Google application
+##### 1.3 [Optional] Configure the Google application
 
 > GOOGLE_APP_ID: "_insert id here_"
 
