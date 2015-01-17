@@ -45,11 +45,28 @@ Is used to geocode users when they first sign to Airesis. The service that is us
 
 ### 2 - [Configure the email server](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
-### 3 - Configure support alerts account
+### 3 - Configure newsletter parameters
+These parameters are used to manage information about events and news of the platform. You can omit the social networks that will not be used.
+
+> NEWSLETTER_FROM_ADDRESS: "email address" 
+The newsletter is sent on behalf of this email
+
+> NEWSLETTER_TWITTER_URL: "twitter url account"
+
+> NEWSLETTER_FACEBOOK_URL: "facebook url account"
+
+> NEWSLETTER_GOOGLEPLUS_URL: "googleplus url account"
+
+> NEWSLETTER_PREFERENCES_URL: "http://your- domain/users/alarm_preferences" 
+the address of the user management
+
+> NEWSLETTER_HOME_URL: "your- domain"
+
+### 4 - Configure support alerts account
 
 > ERROR_SENDER: "enter here the email for alerts"
 
-### 4 - Configure the administrator account
+### 5 - Configure the administrator account
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -65,4 +82,6 @@ Is used to geocode users when they first sign to Airesis. The service that is us
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-### 5 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
+### 6 - 
+
+### 7 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
