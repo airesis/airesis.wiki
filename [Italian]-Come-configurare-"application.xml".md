@@ -87,6 +87,6 @@ Posizionare il terminale nella root di Airesis e lanciare il seguente comando
 
 > rake secret
 
-Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "_inserire-secret-key_"` 
+Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"` 
 
 ### 7 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
