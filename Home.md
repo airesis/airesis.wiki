@@ -8,8 +8,6 @@ Here is the complete guide to install Airesis in the local environment. It is di
 
 This guide allows, if followed step by step, to completely install Airesis on a Linux system with Debian (example Ubuntu) without difficulty, but the steps are the same also in the Windows environment. Airesis is a standard RubyOnRails application.
 
-For support services you can open an Issue [Here](https://github.com/coorasse/Airesis/issues) (Speak English), or contact the Development Team that provides support services and maintenance.
-
 * [[English] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration)
 
 * [[Italian] Configurazione ambiente](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurazione-ambiente)
@@ -43,7 +41,10 @@ Airesis provides a complete suite of REST Services in JSON format to build perso
 # 5. Release Notes
 We have a complete list of release notes located here: [Release Notes](https://docs.google.com/document/d/1C8cwT7DB4fp3Oq-har2ZxGRT1g0msLn3cCaYBOUD-70/edit)
 
-# 6. Application License
+# 6. Technical Support
+For support services you can open an Issue [Here](https://github.com/coorasse/Airesis/issues) (Speak English)
+
+# 7. Application License
 This software is released under AGPL license.
 
 For the license terms , see the `LICENSE` file available within the project.
