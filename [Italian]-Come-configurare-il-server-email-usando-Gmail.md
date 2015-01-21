@@ -13,3 +13,5 @@
 **Attenzione:** `MAILER_DEFAULT_HOST: "www.airesis.eu"` può anche essere tralasciato (indica localhost).
 
 * Infine, recarsi nelle Impostazioni del vostro Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) e nella scheda "Accesso" modificate l'impostazione "Accesso per app meno sicure" da "Bloccato" a "Consentito".
+
+**Attenzione**: Gmail impone un tetto di 100 destinatari per invio e 500 messaggi al giorno: se si supera questa restrizione, Google può bloccare il vostro account. In alternativa, è possibile utilizzare un SMTP professionale.
