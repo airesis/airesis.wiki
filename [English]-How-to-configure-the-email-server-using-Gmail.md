@@ -13,3 +13,5 @@
 **Note :** `MAILER_DEFAULT_HOST: "www.airesis.eu"` can also be omitted (indicates localhost).
 
 * Finally, go to the Settings of your Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) and in the "Access" tab, change the setting "Access for app less safe " from "Blocked" to "Allowed".
+
+**Warning**: Gmail imposes a limit of 100 recipients for sending and 500 messages every day. If you exceed this restriction, Google can block your account. Alternatively, you can use an SMTP professional.
