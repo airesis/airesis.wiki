@@ -70,9 +70,9 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 > rails s
 
-Per chiudere Airesis basta premere contemporaneamente `Ctrl+C` nel terminale.
-
 L’applicazione sarà ora avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
+
+Per chiudere Airesis basta premere contemporaneamente `Ctrl+C` nel terminale.
 
 Aprire un secondo terminale ed eseguire i seguenti servizi:
 
