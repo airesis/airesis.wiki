@@ -71,6 +71,8 @@ the operation will take a bit 'of time. Be patient.
 
 The application will now be launched and accessed at [http://localhost:3000](http://localhost:3000)
 
+To close Airesis just press simultaneously in the terminal `Ctrl+C`.
+
 Open a second terminal and run the following services:
 
 * SOLR (indexer content) with the command 
