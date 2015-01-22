@@ -62,9 +62,14 @@ l'indirizzo della gestione degli utenti
 
 > NEWSLETTER_HOME_URL: "il-vostro-dominio"
 
-### 4 - Configurare l'account del supporto segnalazioni
+### 4 - Configurare l'account degli errori
+Quando Airesis va incontro ad un errore, apparirà un avviso e verrà automaticamente inviata un email. 
+I seguenti campi riguardano rispettivamente il mittente ed il destinatario per la recezione degli errori di Airesis.
 
-> ERROR_SENDER: "inserite qui l'email per le segnalazioni"
+> ERROR_SENDER: "inserire qui l'email del mittente"
+
+> ERROR_RECEIVER: "inserire qui l'email del destinatario"
+Per l'email del destinatario, è possibile aggiungere anche più di una email separandole da una virgola.
 
 ### 5 - Configurare i dati per l'accesso in amministratore
 
