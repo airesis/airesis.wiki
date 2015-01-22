@@ -50,7 +50,7 @@ These parameters are used to manage information about events and news of the pla
 
 > NEWSLETTER_FROM_ADDRESS: "email address" 
 
-The newsletter is sent on behalf of this email
+The newsletter is sent on behalf of this email.
 
 > NEWSLETTER_TWITTER_URL: "twitter url account"
 
@@ -60,7 +60,7 @@ The newsletter is sent on behalf of this email
 
 > NEWSLETTER_PREFERENCES_URL: "http://your- domain/users/alarm_preferences" 
 
-The address of the user management
+The address of the user management.
 
 > NEWSLETTER_HOME_URL: "your- domain"
 
