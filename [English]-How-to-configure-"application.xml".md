@@ -62,9 +62,14 @@ the address of the user management
 
 > NEWSLETTER_HOME_URL: "your- domain"
 
-### 4 - Configure support alerts account
+### 4 - [Optional] Configure the email account of the errors
+When Airesis detects an error, a warning and will be automatically sent an email. The following fields concern respectively the sender and the receiver for the errors reception of Airesis.
 
-> ERROR_SENDER: "enter here the email for alerts"
+> ERROR_SENDER: "enter here the email sender"
+
+> ERROR_RECEIVER: "insert here the recipient's email"
+
+For the recipient's email, you can also add more than one email separated by a comma.
 
 ### 5 - Configure the administrator account
 
