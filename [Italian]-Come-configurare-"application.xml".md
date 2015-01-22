@@ -69,6 +69,7 @@ I seguenti campi riguardano rispettivamente il mittente ed il destinatario per l
 > ERROR_SENDER: "inserire qui l'email del mittente"
 
 > ERROR_RECEIVER: "inserire qui l'email del destinatario"
+
 Per l'email del destinatario, è possibile aggiungere anche più di una email separandole da una virgola.
 
 ### 5 - Configurare i dati per l'accesso in amministratore
