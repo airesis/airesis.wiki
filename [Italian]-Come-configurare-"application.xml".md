@@ -64,7 +64,7 @@ L'indirizzo della gestione degli utenti
 
 > NEWSLETTER_HOME_URL: "il-vostro-dominio"
 
-### 4 - Configurare l'account degli errori
+### 4 [Facoltativo] - Configurare l'account email degli errori
 Quando Airesis va incontro ad un errore, apparirà un avviso e verrà automaticamente inviata un email. 
 I seguenti campi riguardano rispettivamente il mittente ed il destinatario per la recezione degli errori di Airesis.
 
