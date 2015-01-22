@@ -49,6 +49,7 @@ Is used to geocode users when they first sign to Airesis. The service that is us
 These parameters are used to manage information about events and news of the platform. You can omit the social networks that will not be used.
 
 > NEWSLETTER_FROM_ADDRESS: "email address" 
+
 The newsletter is sent on behalf of this email
 
 > NEWSLETTER_TWITTER_URL: "twitter url account"
@@ -58,7 +59,8 @@ The newsletter is sent on behalf of this email
 > NEWSLETTER_GOOGLEPLUS_URL: "googleplus url account"
 
 > NEWSLETTER_PREFERENCES_URL: "http://your- domain/users/alarm_preferences" 
-the address of the user management
+
+The address of the user management
 
 > NEWSLETTER_HOME_URL: "your- domain"
 
