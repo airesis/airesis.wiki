@@ -32,12 +32,6 @@ Potete consultare anche questa guida dettagliata: [Come configurare "application
 Qui puoi aggiungere i dati per il servizio PayPal.
 
 **Facoltativi:**
-* `production.rb`
-impostare la url del sito
-
-* `config/initializer/resque.rb`
-per la connessione con Redis.IO
-
 * `config/initializer/constants.rb`
 l'indirizzo del vostro dominio (viene utilizzato per generare i codici di conferma registrazione)
 
