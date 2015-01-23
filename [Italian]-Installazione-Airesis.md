@@ -31,10 +31,9 @@ Potete consultare anche questa guida dettagliata: [Come configurare "application
 
 Qui puoi aggiungere i dati per il servizio PayPal.
 
-**Facoltativi:**
-* `config/initializer/constants.rb`
+* configurare `config/initializer/constants.rb`
 
-L'indirizzo del vostro dominio (viene utilizzato per generare i codici di conferma registrazione)
+In questo file viene riportato il sito web utilizzato per la conferma email durante il processo di registrazione ad Airesis. Inoltre è possibile modificare alcune costanti principali.
 
 ##3. Installazione e primo avvio di Airesis in Sviluppo
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
