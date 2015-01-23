@@ -12,8 +12,6 @@ _This guide is based on **Airesis v. 4.0.13** and will refer to **Ubuntu 14.04 6
 > git clone git://github.com/coorasse/Airesis.git
 
 ##2. Configure the application
-Configure the application by changing the following files:
-
 * rename the file `database.example.yml` in `database.yml`
 
 In this file you can change the username and password of the database Airesis.
