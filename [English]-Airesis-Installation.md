@@ -16,19 +16,17 @@ Configure the application by changing the following files:
 
 * rename the file `database.example.yml` in `database.yml`
 
-Here you can edit user and password database of Airesis.
-
+In this file you can change the username and password of the database Airesis.
 **Warning:** database passwords of Airesis must match the password of PostgreSQL installed previously.
 
 * rename the file `application.example.yml` in `application.yml`
 
-Here you can fill in the necessary constants for the various services IdentityProvider (if used), and GoogleMaps Recaptcha.
-
+In this file are inserted constants needed to run Airesis.
 You can also refer to this detailed guide: [How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-%22application.xml%22)
 
 * rename the file `paypal.example.yml` in `paypal.yml`
 
-Here you can add data for the PayPal service.
+In this file you can add the data for donations through PayPal.
 
 * configure `config/initializer/constants.rb`
 
