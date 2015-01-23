@@ -39,7 +39,7 @@ In questo file viene riportato il sito web utilizzato per la conferma email dura
 
 > gem install bundler
 
-* Installare i pacchetti _libpq-dev_, _libqt4-dev_ e _imagemagick_ necessari per le gemme con il comando
+* Installare i pacchetti _libpq-dev_, _libqt4-dev_ e _imagemagick_
 
 > sudo apt-get install libpq-dev libqt4-dev imagemagick
 
