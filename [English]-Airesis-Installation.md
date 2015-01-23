@@ -34,9 +34,6 @@ Here you can add data for the PayPal service.
 * `production.rb`
 set the url of the site
 
-* `config/initializer/resque.rb`
-for the connection with Redis.IO
-
 * `config/initializer/constants.rb`
 website name and contact email addresses
 
