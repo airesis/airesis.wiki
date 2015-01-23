@@ -30,10 +30,9 @@ You can also refer to this detailed guide: [How to configure "application.xml"](
 
 Here you can add data for the PayPal service.
 
-**Optional:**
-* `config/initializer/constants.rb`
+* configure `config/initializer/constants.rb`
 
-Website name and contact email addresses
+This file shows the website used for the confirmation email during the registration process to Airesis. Also you can change some principal constants.
 
 ##3. Installation and first start of Airesis in Development mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
