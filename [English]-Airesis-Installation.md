@@ -31,9 +31,6 @@ You can also refer to this detailed guide: [How to configure "application.xml"](
 Here you can add data for the PayPal service.
 
 **Optional:**
-* `production.rb`
-set the url of the site
-
 * `config/initializer/constants.rb`
 website name and contact email addresses
 
