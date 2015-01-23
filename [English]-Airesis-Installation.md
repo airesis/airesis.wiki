@@ -38,7 +38,7 @@ This file shows the website used for the confirmation email during the registrat
 
 > gem install bundler
 
-* Install the packages _libpq-dev_ and _libqt4-dev_ _imagemagick_ necessary for gems with the command
+* Install the packages _libpq-dev_ and _libqt4-dev_ _imagemagick_ with the command
 
 > sudo apt-get install libpq-dev libqt4-dev imagemagick
 
