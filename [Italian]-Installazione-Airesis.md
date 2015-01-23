@@ -13,8 +13,6 @@ Scaricare coorasse/Airesis dal repository pubblico ufficiale:
 > git clone git://github.com/coorasse/Airesis.git
 
 ##2. Configurare l’applicazione
-Configurare l’applicazione modificando i seguenti file:
-
 * rinominare il file `database.example.yml` in `database.yml` 
 
 In questo file è possibile modificare il nome utente e la password dei database di Airesis.
