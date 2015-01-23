@@ -32,7 +32,8 @@ Here you can add data for the PayPal service.
 
 **Optional:**
 * `config/initializer/constants.rb`
-website name and contact email addresses
+
+Website name and contact email addresses
 
 ##3. Installation and first start of Airesis in Development mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
