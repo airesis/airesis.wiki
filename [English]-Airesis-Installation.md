@@ -17,6 +17,7 @@ Configure the application by changing the following files:
 * rename the file `database.example.yml` in `database.yml`
 
 In this file you can change the username and password of the database Airesis.
+
 **Warning:** database passwords of Airesis must match the password of PostgreSQL installed previously.
 
 * rename the file `application.example.yml` in `application.yml`
