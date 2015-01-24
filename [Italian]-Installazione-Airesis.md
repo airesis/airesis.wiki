@@ -86,6 +86,10 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 ##4. Avviare Airesis in Produzione
 Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione, necessaria per l'utilizzo di Airesis su un proprio server.
 
+* Installare il database _airesis_production_
+
+> rake db:setup RAILS_ENV=production
+
 * Compilare gli assets necessari per la modalità produzione
 
 > rake assets:precompile RAILS_ENV=production
@@ -93,10 +97,6 @@ Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla m
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
 Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli vecchi usando il comando `rake assets:clobber`.
-
-* Installare il database _airesis_production_
-
-> rake db:setup RAILS_ENV=production
 
 * Aprire il file Airesis/config/environments/production.rb e modificare così
 
