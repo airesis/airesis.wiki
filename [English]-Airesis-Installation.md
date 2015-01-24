@@ -105,8 +105,6 @@ Warning: To recompile them a second time, you must first delete the old ones usi
 
 > rails s -e production
 
-* Open the file Airesis/config/sunspot.yml and change the path of the section _production_ from `path: /solr/production` to `path: /solr/default`
-
 * The commands to start SORL in production mode are
 
 To start:
