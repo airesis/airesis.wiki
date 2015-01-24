@@ -106,8 +106,6 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 > rails s -e production
 
-* Aprire il file Airesis/config/sunspot.yml e modificare la path della sezione _production_ da `path: /solr/production` a `path: /solr/default`
-
 * I comandi per avviare SORL in modalità produzione sono
 
 Per avviarlo: 
