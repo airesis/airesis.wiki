@@ -4,6 +4,6 @@ Il servizio GEOSPATIAL_NAME viene utilizzato per geolocalizzare gli utenti nel m
 
 2. Riceverai una mail con un link di conferma e dopo aver confermato l'e-mail è necessario abilitare l'account per il webservice tramite questo indirizzo: [http://www.geonames.org/manageaccount](http://www.geonames.org/manageaccount)
 
-3. A questo punto, bisogna inserire l'username del vostro account Geonames nel parametro GEOSPATIAL_NAME del file application.yml di Airesis in questo modo
+3. A questo punto, bisogna inserire l'username dell'account Geonames nel parametro GEOSPATIAL_NAME del file application.yml di Airesis in questo modo
 
 > GEOSPATIAL_NAME: "inserisci qui l'username"
