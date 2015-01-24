@@ -37,11 +37,7 @@ You can create your Google Maps Key from [this](https://developers.google.com/ma
 
 You can generate the Google Recaptcha keys from [this](https://www.google.com/recaptcha/intro/index.html) page.
 
-##### 1.6 Configure the Geocoding service
-
-> GEOSPATIAL_NAME: "_insert here the username_"
-
-Is used to geocode users when they first sign to Airesis. The service that is used is [http://www.geonames.org/](http://www.geonames.org/). It is used by [https://github.com/panthomakos/timezone](https://github.com/panthomakos/timezone) to get the timezone of the users based on the latitude and longitude.
+##### 1.6 [Configure the Geocoding service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
 
 ### 2 - [Configure the email server](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
