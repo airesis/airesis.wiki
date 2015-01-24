@@ -12,9 +12,13 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration)
 
+* [[English] Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Airesis-Installation)
+
 ### Italian
 
 * [[Italian] Configurazione ambiente](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurazione-ambiente)
+
+* [[Italian] Installazione Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
 
 # 3. Additional Guides
 
