@@ -85,6 +85,10 @@ Warning: SOLR requires Java to start , if it is not installed, you can do it wit
 ##4. Start Airesis in Production
 After configuring Airesis in Development mode, you can switch to production, necessary for the use of Airesis on its own server.
 
+* Install the database _airesis_production_
+
+> rake db:setup RAILS_ENV=production
+
 * Precompile the assets necessary for the production mode
 
 > rake assets:precompile RAILS_ENV=production
@@ -92,10 +96,6 @@ After configuring Airesis in Development mode, you can switch to production, nec
 the operation will take a bit 'of time. Be patient.
 
 Warning: To recompile them a second time, you must first delete the old ones using the command `rake assets:clobber`.
-
-* Install the database _airesis_production_
-
-> rake db:setup RAILS_ENV=production
 
 * Open the file Airesis/config/environments/production.rb and change this line in this way
 
