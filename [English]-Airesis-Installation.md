@@ -103,7 +103,7 @@ Warning: To recompile them a second time, you must first delete the old ones usi
 
 * Start Airesis in Production Mode
 
-> rails s -e production
+> rails s -d -e production
 
 * The commands to start SORL in production mode are
 
