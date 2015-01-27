@@ -41,7 +41,7 @@ Aggiornare l’ambiente tramite il comando
 
 > \q
 
-* installare nano con il comando
+* installare il pacchetto _nano_ con il comando
 
 > sudo apt-get install nano
 
