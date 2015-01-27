@@ -41,6 +41,10 @@ Aggiornare l’ambiente tramite il comando
 
 > \q
 
+* installare nano con il comando
+
+> sudo apt-get install nano
+
 * aprire il file "pg_hba.conf" con il comando
 
 > sudo nano /etc/postgresql/9.3/main/pg_hba.conf
