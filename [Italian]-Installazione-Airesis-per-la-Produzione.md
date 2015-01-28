@@ -41,7 +41,9 @@ session type: lxde
 
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
-## 1. Installare Ruby
+# 2. Configurare i requisiti di Airesis
+
+### 2.1 Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
 > sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
@@ -58,7 +60,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > ruby -v
 
-## 2. Installare PostgreSQL 9.3
+### 2.2 Installare PostgreSQL 9.3
 
 > sudo apt-get install postgresql postgresql-contrib
 
@@ -92,12 +94,12 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > sudo service postgresql restart
 
-## 3. Installare Redis IO
+### 2.3 Installare Redis IO
 * E' indispensabile installare anche Redis IO. Il comando è il seguente:
 
 > sudo apt-get install redis-server
 
-## 4. Facoltativo: pgAdmin
+### 2.4 Facoltativo: pgAdmin
 È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
 
 * Per installare pgAdmin
@@ -114,6 +116,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
  Password: _la password che avete inserito in PostgreSQL_
 
+# 3 Installare Airesis in Produzione
 ##5. Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
