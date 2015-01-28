@@ -16,7 +16,7 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 ### Italian
 
-* [[Italian] Configurazione ambiente](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurazione-ambiente)
+* [[Italian] Installazione Airesis per lo Sviluppo](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis-per-lo-Sviluppo)
 
 * [[Italian] Installazione Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
 
