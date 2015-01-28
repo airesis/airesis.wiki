@@ -1,6 +1,8 @@
-**Attenzione:** Assicuratevi di aver completato la guida [Configurazione ambiente](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurazione-ambiente) prima di procedere con l'installazione di Airesis.
+_La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** basata **Ubuntu Server 14.04 64-bit**  (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-_La guida è basata su **Airesis v. 4.0.13** e farà riferimento ad **Ubuntu 14.04 64-bit** (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
+## 1. Configurare la VPS
+* Creare un nuovo utente con il comando
+> 
 
 Aggiornare l’ambiente tramite il comando
 
