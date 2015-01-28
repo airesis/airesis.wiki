@@ -1,12 +1,45 @@
 _La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** basata **Ubuntu Server 14.04 64-bit**  (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-## 1. Configurare la VPS
+# 1. Configurare la VPS
+### 1.1 Creare un nuovo utente
 * Creare un nuovo utente con il comando
-> 
 
-Aggiornare l’ambiente tramite il comando
+> adduser _nomeutente_
+
+* Concedere i permessi sudo all'utente creato
+
+> sudo adduser _nomeutente_ sudo
+
+### 1.2 Creare un nuovo utente
+
+* Aggiornare Ubuntu Server
 
 > sudo apt-get update && sudo apt-get upgrade
+
+* Installare interfaccia grafica
+
+> sudo apt-get install lxde xinit lxdm xorg
+
+* Installare x2go
+
+> sudo apt-get install software-properties-common
+
+> sudo apt-add-repository ppa:x2go/stable
+
+> sudo apt-get update 
+
+> sudo apt-get install x2goserver x2golxdebindings
+
+Terminata questa serie di installazioni, il server VPS è accessibile da interfaccia grafica.
+
+* Configurare x2go
+Una volta scaricato il client x2go sul computer da cui si vuole accedere, nella configurazione della sessione, inserire nella finestra "session"
+
+host: indirizzo del server
+login: nome utente
+session type: lxde
+
+A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 ## 1. Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
