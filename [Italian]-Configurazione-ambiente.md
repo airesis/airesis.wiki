@@ -9,7 +9,7 @@ Aggiornare l’ambiente tramite il comando
 ## 1. Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
-> sudo apt-get install curl && sudo ln -sf /proc/self/fd dev/fd && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
+> sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
 
 * installare Ruby 2.1.0
 
