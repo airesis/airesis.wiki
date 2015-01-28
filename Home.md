@@ -18,7 +18,7 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[Italian] Installazione Airesis per lo Sviluppo](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis-per-lo-Sviluppo)
 
-* [[Italian] Installazione Airesis](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis)
+* [[Italian] Installazione Airesis per la Produzione](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-Airesis-per-la-Produzione)
 
 # 3. Additional Guides
 
