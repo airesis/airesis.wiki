@@ -63,10 +63,6 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > \curl -sSL https://get.rvm.io | bash -s stable
 
-> source ~/.rvm/scripts/rvm
-
-oppure 
-
 > source "/usr/local/rvm/scripts/rvm"
 
 * installare Ruby 2.1.0
