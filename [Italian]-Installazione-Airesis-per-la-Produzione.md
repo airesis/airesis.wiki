@@ -59,7 +59,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > sudo apt-get install curl 
 
-> \curl -L https://get.rvm.io | bash 
+> \curl -sSL https://get.rvm.io | bash -s stable
 
 > source ~/.rvm/scripts/rvm
 
