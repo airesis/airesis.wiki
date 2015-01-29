@@ -36,6 +36,7 @@ Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi perme
 Terminata questa serie di installazioni, il server VPS è accessibile da interfaccia grafica.
 
 * Configurare x2go
+
 Una volta scaricato il client x2go sul computer da cui si vuole accedere, nella configurazione della sessione, inserire nella finestra "session"
 
 host: indirizzo del server
