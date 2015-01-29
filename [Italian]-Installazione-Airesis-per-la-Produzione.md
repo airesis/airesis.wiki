@@ -173,7 +173,7 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 * Avviare Airesis in modalità Produzione
 
-> rails s -e production
+> rvmsudo rails s -p 80 -e production
 
 * I comandi per avviare SORL in modalità produzione sono
 
