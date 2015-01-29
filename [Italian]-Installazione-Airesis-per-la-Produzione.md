@@ -16,7 +16,7 @@ _La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** 
 
 > sudo apt-get update && sudo apt-get upgrade
 
-* Installare interfaccia grafica
+* Installare interfaccia grafica minimale
 
 > sudo apt-get install lxde xinit lxdm xorg
 
