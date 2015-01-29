@@ -42,7 +42,6 @@ session type: lxde
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 # 2. Configurare i requisiti di Airesis
-
 ### 2.1 Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
