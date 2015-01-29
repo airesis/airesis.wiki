@@ -1,6 +1,6 @@
 Questa guida spiega come installare Airesis in locale. Nella fase di sviluppo è possibile apportare modifiche (grafiche o altro...) alla propria folk prima dell'utilizzo nella modalità produzione, oppure, supportare il team nello sviluppo del software.
  
-_Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu 14.04 64-bit** (una distribuzione Debian Based) installata in **locale**. Alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
+_Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu Desktop 14.04 64-bit** (una distribuzione Debian Based). Alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
 ## 1. Configurare i requisiti di Airesis
 ### 1.1 Aggiornare l’ambiente tramite il comando
