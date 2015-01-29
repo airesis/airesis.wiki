@@ -47,7 +47,7 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 
 `login: nome utente`
 
-`Porta SSH: 22`
+`porta SSH: 22`
 
 `session type: XFCE`
 
