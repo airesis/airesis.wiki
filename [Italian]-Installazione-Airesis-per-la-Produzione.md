@@ -31,7 +31,7 @@ Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi perme
 
 > sudo apt-get update 
 
-> sudo apt-get install x2goserver x2golxdebindings
+> sudo apt-get install x2goserver x2goserver-xsession
 
 Terminata questa serie di installazioni, il server VPS è accessibile da interfaccia grafica.
 
