@@ -10,7 +10,7 @@ _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu
 ### 1.2 Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
-> sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
+> sudo apt-get install curl && \curl -sSL https://get.rvm.io | bash -s stable && source ~/.rvm/scripts/rvm
 
 * installare Ruby 2.1.0
 
