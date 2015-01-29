@@ -77,7 +77,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > ruby -v
 
-### 2.2 Installare PostgreSQL 9.4
+### 2.2 Installare PostgreSQL 9.3
 
 > sudo apt-get install postgresql postgresql-contrib
 
@@ -101,7 +101,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * aprire il file "pg_hba.conf" con il comando
 
-> sudo nano /etc/postgresql/9.4/main/pg_hba.conf
+> sudo nano /etc/postgresql/9.3/main/pg_hba.conf
 
  e modificare la riga _**local all postgres peer**_ con _**local all postgres md5**_
 
