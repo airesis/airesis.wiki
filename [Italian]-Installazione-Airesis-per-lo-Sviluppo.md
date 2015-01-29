@@ -2,11 +2,12 @@ Questa guida spiega come installare Airesis in locale. Nella fase di sviluppo è
  
 _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu 14.04 64-bit** (una distribuzione Debian Based) installata in **locale**. Alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-Aggiornare l’ambiente tramite il comando
+# 1. Configurare i requisiti di Airesis
+### 1.1 Aggiornare l’ambiente tramite il comando
 
 > sudo apt-get update && sudo apt-get upgrade
 
-## 1. Installare Ruby
+### 1.2 Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
 > sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
@@ -23,7 +24,7 @@ Aggiornare l’ambiente tramite il comando
 
 > ruby -v
 
-## 2. Installare PostgreSQL 9.3
+### 1.3 Installare PostgreSQL 9.3
 
 > sudo apt-get install postgresql postgresql-contrib
 
@@ -57,12 +58,12 @@ Aggiornare l’ambiente tramite il comando
 
 > sudo service postgresql restart
 
-## 3. Installare Redis IO
+### 1.4 Installare Redis IO
 * E' indispensabile installare anche Redis IO. Il comando è il seguente:
 
 > sudo apt-get install redis-server
 
-## 4. Facoltativo: pgAdmin
+### 1.5 Facoltativo: pgAdmin
 È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
 
 * Per installare pgAdmin
@@ -79,7 +80,8 @@ Aggiornare l’ambiente tramite il comando
 
  Password: _la password che avete inserito in PostgreSQL_
 
-##5. Scaricare coorasse/Airesis da Git
+# 2. Installare Airesis in Sviluppo
+### 2.1 Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
 
@@ -89,7 +91,7 @@ Scaricare coorasse/Airesis dal repository pubblico ufficiale:
 
 > git clone git://github.com/coorasse/Airesis.git
 
-##6. Configurare l’applicazione
+### 2.2 Configurare l’applicazione
 * rinominare il file `database.example.yml` in `database.yml` 
 
 In questo file è possibile modificare il nome utente e la password dei database di Airesis.
@@ -107,9 +109,9 @@ In questo file è possibile aggiungere i dati per le donazioni attraverso il ser
 
 * configurare `config/initializer/constants.rb`
 
-In questo file viene riportato il sito web utilizzato per la conferma email durante il processo di registrazione ad Airesis. Inoltre è possibile modificare alcune costanti principali.
+È possibile modificare alcune costanti principali.
 
-##7. Installazione e primo avvio di Airesis in Sviluppo
+### 2.3 Installazione e primo avvio
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
 
 * Installare il Bundler con il comando
