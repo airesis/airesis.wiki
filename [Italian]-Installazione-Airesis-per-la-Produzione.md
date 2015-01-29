@@ -13,17 +13,13 @@ _La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** 
 > sudo adduser _nomeutente_ sudo
 
 ### 1.2 Installare interfaccia grafica minimale
-Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi permette di poter facilmente installare GNOME per poter gestire il database PostgresSQL da PgAdmin, o gestire più facilmente i file di Airesis.
+Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi permette di poterla facilmente installare per poter gestire il database PostgresSQL da PgAdmin, o gestire più facilmente i file di Airesis.
 
 * Aggiornare Ubuntu Server
 
 > sudo apt-get update && sudo apt-get upgrade
 
-* Installare interfaccia grafica minimale
-
-> sudo apt-get install lxde xinit lxdm xorg
-
-* Installare x2go
+* Installare x2go server
 
 > sudo apt-get install software-properties-common
 
@@ -33,11 +29,19 @@ Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi perme
 
 > sudo apt-get install x2goserver x2goserver-xsession
 
-Terminata questa serie di installazioni, il server VPS è accessibile da interfaccia grafica.
+* Installare interfaccia grafica minimale
 
-* Configurare x2go
+> apt-get install xfce4
 
-Una volta scaricato il client x2go sul computer da cui si vuole accedere, nella configurazione della sessione, inserire nella finestra "session"
+* Riavviare il server
+
+> reboot
+
+A questo punto, il server VPS è accessibile da interfaccia grafica.
+
+* Configurare x2go client
+
+Una volta scaricato e aperto il client x2go sul computer da cui si vuole accedere al server, creare una nuova sessione e configurare in questo modo
 
 `host: indirizzo del server`
 
