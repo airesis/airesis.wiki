@@ -171,7 +171,7 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 `config.serve_static_assets = true`
 
-* Avviare Airesis in modalità Produzione
+* Avviare Airesis in modalità Produzione sulla porta 80
 
 > rvmsudo rails s -p 80 -e production
 
