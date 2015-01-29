@@ -124,7 +124,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > sudo apt-get install git
 
-Scaricare coorasse/Airesis dal repository pubblico ufficiale:
+Scaricare Airesis dal repository pubblico, oppure dal proprio repository
 
 > git clone git://github.com/coorasse/Airesis.git
 
