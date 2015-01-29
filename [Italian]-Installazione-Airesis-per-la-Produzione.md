@@ -101,7 +101,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 > sudo apt-get install redis-server
 
 ### 2.4 Facoltativo: pgAdmin
-È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis.
+È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis tramite l'interfaccia grafica.
 
 * Per installare pgAdmin
 
@@ -118,7 +118,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
  Password: _la password che avete inserito in PostgreSQL_
 
 # 3 Installare Airesis in Produzione
-##5. Scaricare coorasse/Airesis da Git
+### 3.1 Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
 
@@ -128,7 +128,7 @@ Scaricare coorasse/Airesis dal repository pubblico ufficiale:
 
 > git clone git://github.com/coorasse/Airesis.git
 
-##6. Configurare l’applicazione
+### 3.2 Configurare l’applicazione
 * rinominare il file `database.example.yml` in `database.yml` 
 
 In questo file è possibile modificare il nome utente e la password dei database di Airesis.
@@ -148,7 +148,7 @@ In questo file è possibile aggiungere i dati per le donazioni attraverso il ser
 
 In questo file viene riportato il sito web utilizzato per la conferma email durante il processo di registrazione ad Airesis. Inoltre è possibile modificare alcune costanti principali.
 
-##7. Avviare Airesis in Produzione
+### 3.3 Avviare Airesis in Produzione
 Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione, necessaria per l'utilizzo di Airesis su un proprio server.
 
 * Installare il database _airesis_production_
