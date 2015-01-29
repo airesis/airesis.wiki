@@ -63,8 +63,8 @@ _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu
 
 > sudo apt-get install redis-server
 
-### 1.5 Facoltativo: pgAdmin
-È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis tramite l'interfaccia grafica.
+### 1.5 pgAdmin
+Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica.
 
 * Per installare pgAdmin
 
