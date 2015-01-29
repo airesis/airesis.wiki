@@ -65,6 +65,10 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > source ~/.rvm/scripts/rvm
 
+oppure 
+
+> source "/usr/local/rvm/scripts/rvm"
+
 * installare Ruby 2.1.0
 
 > rvm install 2.1.0
