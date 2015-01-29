@@ -9,7 +9,7 @@ Updating the environment with the command
 ## 1. Install Ruby
 * To install Ruby must use rvm and must be typed the following command
 
-> sudo apt-get install curl && \curl -L https://get.rvm.io | bash && source ~/.rvm/scripts/rvm
+> sudo apt-get install curl && \curl -sSL https://get.rvm.io | bash -s stable && source ~/.rvm/scripts/rvm
 
 * install Ruby 2.1.0
 
