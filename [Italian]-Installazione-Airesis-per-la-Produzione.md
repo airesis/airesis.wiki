@@ -116,8 +116,8 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > sudo apt-get install redis-server
 
-### 2.4 Facoltativo: pgAdmin
-È consigliato utilizzare pgAdmin per la gestione dei database PostgreSQL di Airesis tramite l'interfaccia grafica.
+### 2.4 pgAdmin
+Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica.
 
 * Per installare pgAdmin
 
