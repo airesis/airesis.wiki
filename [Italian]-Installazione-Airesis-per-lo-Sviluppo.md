@@ -2,7 +2,7 @@ Questa guida spiega come installare Airesis in locale. Nella fase di sviluppo è
  
 _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu 14.04 64-bit** (una distribuzione Debian Based) installata in **locale**. Alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-# 1. Configurare i requisiti di Airesis
+## 1. Configurare i requisiti di Airesis
 ### 1.1 Aggiornare l’ambiente tramite il comando
 
 > sudo apt-get update && sudo apt-get upgrade
@@ -80,7 +80,7 @@ _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu
 
  Password: _la password che avete inserito in PostgreSQL_
 
-# 2. Installare Airesis in Sviluppo
+## 2. Installare Airesis in Sviluppo
 ### 2.1 Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
