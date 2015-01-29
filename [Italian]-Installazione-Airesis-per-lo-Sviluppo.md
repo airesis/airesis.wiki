@@ -87,7 +87,7 @@ _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu
 
 > sudo apt-get install git
 
-Scaricare coorasse/Airesis dal repository pubblico ufficiale:
+Scaricare Airesis dal repository pubblico
 
 > git clone git://github.com/coorasse/Airesis.git
 
