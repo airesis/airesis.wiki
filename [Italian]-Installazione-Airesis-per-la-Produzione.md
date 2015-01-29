@@ -47,7 +47,9 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 
 `login: nome utente`
 
-`session type: lxde`
+`Porta SSH: 22`
+
+`session type: XFCE`
 
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
