@@ -2,7 +2,7 @@ Questa guida spiega come configurare e installare Airesis su un proprio server.
 
 _La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** basata **Ubuntu Server 14.04 64-bit**  (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
-# 1. Configurare la VPS
+## 1. Configurare la VPS
 ### 1.1 Creare un nuovo utente
 * Creare un nuovo utente con il comando
 
@@ -53,7 +53,7 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
-# 2. Configurare i requisiti di Airesis
+## 2. Configurare i requisiti di Airesis
 ### 2.1 Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
@@ -133,7 +133,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
  Password: _la password che avete inserito in PostgreSQL_
 
-# 3 Installare Airesis in Produzione
+## 3 Installare Airesis in Produzione
 ### 3.1 Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
