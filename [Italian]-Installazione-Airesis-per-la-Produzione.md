@@ -169,7 +169,7 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 * Avviare Airesis in modalità Produzione
 
-> rails s -d -e production
+> rails s -e production
 
 * I comandi per avviare SORL in modalità produzione sono
 
@@ -183,4 +183,4 @@ Per fermarlo:
 
 * Avviare Sidekiq con il comando
 
-> sidekiq
+> sidekiq -e production
