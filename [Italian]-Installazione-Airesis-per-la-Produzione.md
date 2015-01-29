@@ -31,7 +31,7 @@ Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi perme
 
 * Installare interfaccia grafica minimale
 
-> apt-get install xfce4
+> sudo apt-get install xfce4
 
 * Riavviare il server
 
