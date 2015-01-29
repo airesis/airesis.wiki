@@ -59,6 +59,8 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 > sudo apt-get install curl 
 
+> gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3
+
 > \curl -sSL https://get.rvm.io | bash -s stable
 
 > source ~/.rvm/scripts/rvm
