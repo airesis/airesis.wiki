@@ -35,7 +35,7 @@ Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi perme
 
 * Riavviare il server
 
-> reboot
+> sudo reboot
 
 A questo punto, il server VPS è accessibile da interfaccia grafica.
 
