@@ -39,9 +39,11 @@ Terminata questa serie di installazioni, il server VPS è accessibile da interfa
 
 Una volta scaricato il client x2go sul computer da cui si vuole accedere, nella configurazione della sessione, inserire nella finestra "session"
 
-host: indirizzo del server
-login: nome utente
-session type: lxde
+`host: indirizzo del server`
+
+`login: nome utente`
+
+`session type: lxde`
 
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
