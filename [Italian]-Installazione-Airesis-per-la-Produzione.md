@@ -226,4 +226,4 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 
 * Avviare Sidekiq con il comando
 
-> sidekiq -e production
+> rvmsudo sidekiq -e production
