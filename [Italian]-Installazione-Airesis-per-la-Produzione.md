@@ -53,6 +53,12 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
+### 1.3 [Facoltativo] Installare il terminale Tilda
+Il terminale di base di XFCE non vi permette di eseguire alcune funzioni (come copia e incolla).
+* Installare il terminale Tilda
+
+> sudo apt-get install tilda
+
 ## 2. Configurare i requisiti di Airesis
 ### 2.1 Installare Ruby
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
