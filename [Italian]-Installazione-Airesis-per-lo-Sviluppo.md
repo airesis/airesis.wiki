@@ -7,11 +7,18 @@ _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu
 
 > sudo apt-get update && sudo apt-get upgrade
 
-### 1.2 Installare Ruby
-* Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
+### 1.2 Installare RVM
+* RVM, può essere installato/richiamato con i seguenti comandi
 
-> sudo apt-get install curl && \curl -sSL https://get.rvm.io | bash -s stable && source ~/.rvm/scripts/rvm
+> sudo apt-get install curl 
 
+> gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3
+
+> \curl -sSL https://get.rvm.io | bash -s stable 
+
+> source ~/.rvm/scripts/rvm
+
+### 1.3 Installare Ruby
 * installare Ruby 2.1.0
 
 > rvm install 2.1.0
