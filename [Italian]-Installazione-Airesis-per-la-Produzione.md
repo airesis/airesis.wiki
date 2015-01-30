@@ -169,7 +169,7 @@ In questo file è possibile aggiungere i dati per le donazioni attraverso il ser
 
 * configurare `config/initializer/constants.rb`
 
-In questo file viene riportato il sito web utilizzato per la conferma email durante il processo di registrazione ad Airesis. Inoltre è possibile modificare alcune costanti principali.
+È possibile modificare alcune costanti principali.
 
 ### 3.3 Avviare Airesis in Produzione
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
