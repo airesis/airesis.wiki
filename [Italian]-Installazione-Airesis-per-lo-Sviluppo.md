@@ -143,7 +143,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 > mkdir -p private/elfinder
 
-* Inizializzare l’applicazione con il comando
+* Avviare Airesis in modalità Sviluppo (development) sulla porta 3000
 
 > rails s
 
