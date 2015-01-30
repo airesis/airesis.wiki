@@ -60,7 +60,7 @@ Il terminale di base di XFCE non vi permette di eseguire alcune funzioni (come c
 > sudo apt-get install tilda
 
 ## 2. Configurare i requisiti di Airesis
-### 2.1 Installare Ruby
+### 2.1 Installare RVM
 * Per installare Ruby si utilizza rvm, che può essere installato/richiamato con il seguente comando
 
 > sudo apt-get install curl 
@@ -71,6 +71,7 @@ Il terminale di base di XFCE non vi permette di eseguire alcune funzioni (come c
 
 > source "/usr/local/rvm/scripts/rvm"
 
+### 2.2 Installare Ruby
 * installare Ruby 2.1.0
 
 > rvm install 2.1.0
