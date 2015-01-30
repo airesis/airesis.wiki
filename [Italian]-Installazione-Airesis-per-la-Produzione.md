@@ -165,7 +165,25 @@ In questo file è possibile aggiungere i dati per le donazioni attraverso il ser
 In questo file viene riportato il sito web utilizzato per la conferma email durante il processo di registrazione ad Airesis. Inoltre è possibile modificare alcune costanti principali.
 
 ### 3.3 Avviare Airesis in Produzione
-Dopo aver configurato Airesis in modalità Sviluppo, è possibile passare alla modalità Produzione, necessaria per l'utilizzo di Airesis su un proprio server.
+* Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
+
+* Ottenere i permessi di scrittura nella cartella di ruby con il comando
+
+> sudo chmod -R 777 /usr/local/rvm/gems/ruby-2.1.0
+
+* Installare il Bundler con il comando
+
+> gem install bundler
+
+* Installare i pacchetti _libpq-dev_, _libqt4-dev_ e _imagemagick_ con il comando
+
+> sudo apt-get install libpq-dev libqt4-dev imagemagick
+
+* Installare le gemme necessarie con il comando
+
+> DEBUG=1 bundle install
+
+l'operazione impiegherà un po’ di tempo. Pazientare.
 
 * Installare il database _airesis_production_
 
