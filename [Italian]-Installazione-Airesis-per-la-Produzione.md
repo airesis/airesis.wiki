@@ -31,6 +31,8 @@ Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi perme
 
 > sudo apt-add-repository ppa:x2go/stable
 
+Premete Invio per aggiungere la repository.
+
 > sudo apt-get update 
 
 > sudo apt-get install x2goserver x2goserver-xsession
