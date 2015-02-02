@@ -116,9 +116,9 @@ Thunar è un file manager che vi permetterà di poter comprimere ed estrarre arc
 
 > \q
 
-* installare il pacchetto _nano_ con il comando
+* installare il pacchetto _nano_ ed il pacchetto _gedit_
 
-> sudo apt-get install nano
+> sudo apt-get install nano gedit
 
 * aprire il file "pg_hba.conf" con il comando
 
