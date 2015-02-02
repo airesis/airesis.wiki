@@ -83,7 +83,7 @@ Thunar è un file manager che vi permetterà di poter comprimere ed estrarre arc
 
 > \curl -sSL https://get.rvm.io | bash -s stable
 
-> source "/usr/local/rvm/scripts/rvm"
+> source ~/.rvm/scripts/rvm
 
 ### 2.2 Installare Ruby
 * installare Ruby 2.1.0
