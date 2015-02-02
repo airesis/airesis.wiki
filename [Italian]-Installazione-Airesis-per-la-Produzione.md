@@ -12,6 +12,12 @@ _La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** 
 
 > sudo adduser _nomeutente_ sudo
 
+* Riavviare la VPS 
+
+> sudo reboot
+
+* Accedere con l'utente appena creato
+
 ### 1.2 Installare interfaccia grafica minimale
 Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi permette di poterla facilmente installare per poter gestire il database PostgresSQL da PgAdmin, o gestire più facilmente i file di Airesis.
 
