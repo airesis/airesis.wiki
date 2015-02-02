@@ -163,7 +163,7 @@ Per fermarlo:
 
 > rake sunspot:solr:stop
   
-Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
+Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-get install openjdk-7-jdk`
 
 * Avviare Sidekiq con il comando 
 
