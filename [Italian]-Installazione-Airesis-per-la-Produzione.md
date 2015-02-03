@@ -12,9 +12,9 @@ _La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** 
 
 > sudo adduser _nomeutente_ sudo
 
-* Riavviare la VPS 
+* Disconnettere root
 
-> sudo reboot
+> logout
 
 * Accedere con l'utente appena creato
 
