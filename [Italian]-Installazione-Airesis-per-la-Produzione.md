@@ -188,10 +188,6 @@ In questo file è possibile aggiungere i dati per le donazioni attraverso il ser
 ### 3.3 Avviare Airesis in Produzione
 * Impostate il terminale nella locazione della cartella del vostro Airesis (Esempio. `cd Airesis`)
 
-* Ottenere i permessi di scrittura nella cartella di ruby con il comando
-
-> sudo chmod -R 777 /usr/local/rvm/gems/ruby-2.1.0
-
 * Installare il Bundler con il comando
 
 > gem install bundler
