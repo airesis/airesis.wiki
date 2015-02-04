@@ -165,3 +165,13 @@ Warning: SOLR requires Java to start , if it is not installed, you can do it wit
 * Start Sidekiq with the command 
 
 > sidekiq
+
+-------------------------------------------------------------------------------------
+**Caution:** if while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
+
+1.) Turn off momentarily Sidekiq with `Ctrl+C`
+
+2.) In a new terminal, from the Airesis folder run the command `rake sunspot:solr:reindex`
+
+3.) Reactivate Sidekiq
+
