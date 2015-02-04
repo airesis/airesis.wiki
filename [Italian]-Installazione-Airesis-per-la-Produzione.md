@@ -226,11 +226,11 @@ Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli 
 
 Per avviarlo: 
 
-> rake sunspot:solr:start RAILS_ENV=production
+> rvmsudo rake sunspot:solr:start RAILS_ENV=production
 
 Per fermarlo: 
 
-> rake sunspot:solr:stop RAILS_ENV=production
+> rvmsudo rake sunspot:solr:stop RAILS_ENV=production
 
 Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-get install openjdk-7-jdk`
 
