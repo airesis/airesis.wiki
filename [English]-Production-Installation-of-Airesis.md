@@ -212,28 +212,33 @@ the operation will take a bit 'of time. Be patient.
 
 * Compile the assets necessary for the production mode
 
-> > rvmsudo rake assets:precompile RAILS_ENV=production
+> rvmsudo rake assets:precompile RAILS_ENV=production
 
+the operation will take a bit'of time. Be patient.
 
-* Initialize the application with the command
+Warning: To recompile them a second time, you must first delete the old ones using the command `rake assets:clobber`.
 
-> rails s
+* Open the file Airesis/config/environments/production.rb and change so
 
-The application will now be launched and accessed at [http://localhost:3000](http://localhost:3000)
+`config.serve_static_assets = true`
+
+* Start Airesis in production mode on port 80
+
+> rvmsudo rails s -p 80 -e production
+
+The application will now be launched and accessed at [http://localhost](http://localhost)
 
 To close Airesis just press simultaneously in the terminal `Ctrl+C`.
 
-Open a second terminal and run the following services:
-
-* SOLR (indexer content) with the command 
+* The commands to start SORL in production mode are
 
 To start:
 
-> rake sunspot:solr:start
+> rvmsudo rake sunspot:solr:start RAILS_ENV=production
 
 To turn it off:
 
-> rake sunspot:solr:stop
+> rvmsudo rake sunspot:solr:stop RAILS_ENV=production
 
 Warning: SOLR requires Java to start , if it is not installed, you can do it with the commands `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
 
