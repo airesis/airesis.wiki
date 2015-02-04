@@ -206,6 +206,10 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 > rake db:setup RAILS_ENV=production
 
+* Creare la cartella Airesis/private/elfinder con il comando
+
+> mkdir -p private/elfinder
+
 * Compilare gli assets necessari per la modalità produzione
 
 > rvmsudo rake assets:precompile RAILS_ENV=production
