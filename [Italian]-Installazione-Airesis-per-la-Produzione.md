@@ -236,7 +236,7 @@ Per fermarlo:
 
 > rvmsudo rake sunspot:solr:stop RAILS_ENV=production
 
-Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-get install openjdk-7-jdk`
+Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con il comando `sudo apt-get install openjdk-7-jdk`
 
 * Avviare Sidekiq con il comando
 
