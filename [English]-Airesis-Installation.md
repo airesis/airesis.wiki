@@ -1,6 +1,69 @@
 This guide explains how to configure and install Airesis on its own server .
 
-_This guide is based on **Airesis v. 4.0.13** and will refer to **Ubuntu 14.04 64-bit** (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
+_This guide is based on **Airesis v. 4.0.15** and will refer to an **VPS** based on **Ubuntu Server 14.04 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
+
+## 1. Configure your VPS
+### 1.1 Create a new user
+* Create a new user with the command
+
+> adduser _username_
+
+* Grant sudo permissions to the user created
+
+> sudo adduser _username_ sudo
+
+* Disconnect root
+
+> logout
+
+ Access with the newly created user
+
+### 1.2 Install minimal GUI
+Some VPS does not have a graphical interface installed. This step allows you to be able to easily install a GUI. You can manage the PostgreSQL database from PgAdmin, or easily manage files Airesis.
+
+* Upgrade Ubuntu Server
+
+> sudo apt-get update && sudo apt-get upgrade
+
+* Install server x2go
+
+> sudo apt-get install software-properties-common
+
+> sudo apt-add-repository ppa:x2go/stable
+
+Press `Enter` to add the repository.
+
+> sudo apt-get update 
+
+> sudo apt-get install x2goserver x2goserver-xsession
+
+* Install minimal GUI
+
+> sudo apt-get install xfce4
+
+* Restart the server
+
+> sudo reboot
+
+At this point, the server VPS is accessible from the graphical interface.
+
+* Configure x2go client on your computer
+
+Once downloaded, open the x2go client on the computer from you want to access the server, create a new session and configure in this way:
+
+`host: address server`
+
+
+
+
+
+
+
+
+
+
+
+
 
 ## 1. Install Ruby
 * To install Ruby must use rvm and must be typed the following command
