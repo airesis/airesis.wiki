@@ -1,4 +1,4 @@
-**Caution:** Make sure you have completed the guide [Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration) before proceeding with the installation of Airesis.
+This guide explains how to configure and install Airesis on its own server .
 
 _This guide is based on **Airesis v. 4.0.13** and will refer to **Ubuntu 14.04 64-bit** (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
 
