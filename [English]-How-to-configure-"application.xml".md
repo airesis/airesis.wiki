@@ -21,7 +21,7 @@ The procedure is the same one used to create the Facebook application. You can c
 
 > GOOGLE_APP_SECRET: "_insert secret here_"
 
-The procedure is the same used for the creation of the application for the other social. You can create a Google application from [this](https://developers.google.com/google-apps/) page.
+The procedure is the same used for the creation of the application for the other social. You can create a Google application from [this](https://console.developers.google.com/project) page.
 
 ##### 1.4 Configure Google Maps
 
