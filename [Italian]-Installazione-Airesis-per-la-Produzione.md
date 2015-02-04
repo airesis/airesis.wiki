@@ -208,7 +208,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 * Compilare gli assets necessari per la modalità produzione
 
-> rake assets:precompile RAILS_ENV=production
+> rvmsudo rake assets:precompile RAILS_ENV=production
 
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
