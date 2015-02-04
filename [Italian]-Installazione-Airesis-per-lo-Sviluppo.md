@@ -32,6 +32,7 @@ _Questa guida è basata su **Airesis v. 4.0.15** e farà riferimento ad **Ubuntu
 > ruby -v
 
 ### 1.3 Installare PostgreSQL 9.3
+* installarlo con il comando
 
 > sudo apt-get install postgresql postgresql-contrib
 
@@ -163,7 +164,7 @@ Per fermarlo:
 
 > rake sunspot:solr:stop
   
-Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con i comandi `sudo apt-get install openjdk-7-jdk`
+Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con il comando `sudo apt-get install openjdk-7-jdk`
 
 * Avviare Sidekiq con il comando 
 
