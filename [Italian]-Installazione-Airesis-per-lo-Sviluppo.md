@@ -169,3 +169,14 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 * Avviare Sidekiq con il comando 
 
 > sidekiq
+
+Per chiudere Sidekiq basta premere contemporaneamente `Ctrl+C` nel terminale.
+
+-------------------------------------------------------------------------------------
+**Attenzione:** se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
+
+1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
+
+2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando `rake sunspot:solr:reindex`
+
+3.) Riattivate Sidekiq
