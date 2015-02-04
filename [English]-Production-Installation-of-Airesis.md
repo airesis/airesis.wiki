@@ -72,13 +72,12 @@ Thunar is a file manager that will allow you to compress and extract archives on
 
 > sudo apt-get install thunar-archive-plugin
 
-
-## 1. Configure Airesis requirements
-### 1.1 Updating the environment with the command
+## 2. Configure Airesis requirements
+### 2.1 Updating the environment with the command
 
 > sudo apt-get update && sudo apt-get upgrade
 
-### 1.2 Install RVM
+### 2.2 Install RVM
 * RVM, can be installed / called with the following commands
 
 > sudo apt-get install curl 
@@ -89,7 +88,7 @@ Thunar is a file manager that will allow you to compress and extract archives on
 
 > source ~/.rvm/scripts/rvm
 
-### 1.3 Install Ruby
+### 2.3 Install Ruby
 * install Ruby 2.1.0
 
 > rvm install 2.1.0
@@ -104,7 +103,7 @@ Thunar is a file manager that will allow you to compress and extract archives on
 
 to verify the correct installation.
 
-### 1.4 Install PostgreSQL 9.3
+### 2.4 Install PostgreSQL 9.3
 * install it with the command
 
 > sudo apt-get install postgresql postgresql-contrib
@@ -133,12 +132,12 @@ to verify the correct installation.
 
 > sudo service postgresql restart
 
-### 1.5 Install Redis IO
+### 2.5 Install Redis IO
 * You must also install Redis IO. The command is the following:
 
 > sudo apt-get install redis-server
 
-### 1.6 Recommended: pgAdmin
+### 2.6 Recommended: pgAdmin
 It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
 * To install pgAdmin
@@ -155,89 +154,9 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
  Password: _ the password you entered in PostgreSQL_
 
+## 3 Production Installation of Airesis
+### 3.1 Download coorasse/Airesis from Git
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-## 1. Install Ruby
-* To install Ruby must use rvm and must be typed the following command
-
-> sudo apt-get install curl && \curl -sSL https://get.rvm.io | bash -s stable && source ~/.rvm/scripts/rvm
-
-* install Ruby 2.1.0
-
-> rvm install 2.1.0
-
-* define Ruby 2.1.0 version system default
-
-> rvm use 2.1.0 --default
-
-* at the end give the command
-> ruby -v
-to verify the correct installation.
-
-## 2. Install PostgreSQL 9.3
-* install postgreSQL with command
-
-> sudo apt-get install postgresql postgresql-contrib
-
-* enter in template1 with command
-
-> sudo -u postgres psql template1
-
-* change the password of the user postgres with the following command
- 
-> ALTER USER postgres with password 'your_password';
-
- (change **_your_password_** with the password that you want to insert)
-
-> \q
-
-* open the file "pg_hba.conf" with the command
-
-> sudo nano /etc/postgresql/9.3/main/pg_hba.conf
-
- and change the line _**local all postgres peer**_ with _**local all postgres md5**_
-
- saved the change with `Ctrl+O` and then `Enter`. Finally outputs with `Ctrl+X`
-
-* restart PostgreSQL
-
-> sudo service postgresql restart
-
-## 3. Install Redis IO
-* You must also install Redis IO. The command is the following:
-
-> sudo apt-get install redis-server
-
-## 5. Recommended: pgAdmin
-It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
-
-* To install pgAdmin
-
-> sudo apt-get install pgadmin3
-
-* To connect to the database:
-
- Name: _Airesis_
-
- Host: _localhost_
-
- Username: _postgres_
-
- Password: _ the password you entered in PostgreSQL_
-
-##1. Download coorasse/Airesis from Git
 * Install Git with the command 
 
 > sudo apt-get install git
@@ -246,7 +165,7 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
 > git clone git://github.com/coorasse/Airesis.git
 
-##2. Configure the application
+### 3.2 Configure the application
 * rename the file `database.example.yml` in `database.yml`
 
 In this file you can change the username and password of the database Airesis.
@@ -264,9 +183,9 @@ In this file you can add the data for donations through PayPal.
 
 * configure `config/initializer/constants.rb`
 
-This file shows the website used for the confirmation email during the registration process to Airesis. Also you can change some principal constants.
+You can change some principal constants.
 
-##3. Installation and first start of Airesis in Development mode
+### 3.3 Start Airesis in Production mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
 
 * Install the Bundler with the command
@@ -283,13 +202,18 @@ This file shows the website used for the confirmation email during the registrat
 
 the operation will take a bit 'of time. Be patient.
 
-* Launch the installation of Airesis through the command (will populate the database)
+* Install the _airesis_production_ database
 
-> rake db:setup
+> rake db:setup RAILS_ENV=production
 
 * Create folder _Airesis/private/elfinder_ with the command
 
 > mkdir -p private/elfinder
+
+* Compile the assets necessary for the production mode
+
+> > rvmsudo rake assets:precompile RAILS_ENV=production
+
 
 * Initialize the application with the command
 
