@@ -60,16 +60,23 @@ The address of the user management.
 
 > NEWSLETTER_HOME_URL: "your- domain"
 
-### 4 - [Optional] Configure the email account of the errors
-When Airesis detects an error, a warning and will be automatically sent an email. The following fields concern respectively the sender and the receiver for the errors reception of Airesis.
+### 4 - Configure the email account for feedbacks (Send Feedbacks)
+Set these values ​​to send and receive feedback from the users
 
-> ERROR_SENDER: "enter here the email sender"
+> FEEDBACK_SENDER: "Feedback <email for sending feedback to users>"
 
-> ERROR_RECEIVER: "insert here the recipient's email"
+> FEEDBACK_RECEIVER: "email on which receive reports from users"
 
-For the recipient's email, you can also add more than one email separated by a comma.
+### 5 - Configure the email account used by services
+The email address used by all email services
 
-### 5 - Configure the administrator account
+> DEFAULT_FROM: "App <the sender email>"
+
+> NOREPLY_EMAIL: "No Reply <the recipient of the email>"
+
+When Airesis crashes, or the background processes of Airesis send a message, they will be received through the email quoted above.
+
+### 6 - Configure the administrator account
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -85,11 +92,11 @@ For the recipient's email, you can also add more than one email separated by a c
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-### 6 - Configure DEVISE SECRET KEY
+### 7 - Configure DEVISE SECRET KEY
 Place the terminal in the root of Airesis and run the following command
 
 > rake secret
 
 Add the secret key generated in the parameter `DEVISE_SECRET_KEY: "here"`
 
-### 7 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
+### 8 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
