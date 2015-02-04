@@ -1,16 +1,24 @@
-Install any version of Linux on your machine.
+_This guide explains how to install Airesis locally. In the development mode you can make changes (graphic or otherwise ...) to your folk before use it in production mode, or support the team in software development._ 
 
-_This guide is based on **Airesis v. 4.0.13** and will refer to **Ubuntu 14.04 64-bit** (a Debian Based) and then some commands may be different or not be present in other distributions non-Debian._
+_This guide is based on **Airesis v. 4.0.15** and will refer to **Ubuntu Desktop 14.04 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
 
-Updating the environment with the command
+## 1. Configure Airesis requirements
+### 1.1 Updating the environment with the command
 
 > sudo apt-get update && sudo apt-get upgrade
 
-## 1. Install Ruby
-* To install Ruby must use rvm and must be typed the following command
+### 1.2 Install RVM
+* RVM, can be installed / called with the following commands
 
-> sudo apt-get install curl && \curl -sSL https://get.rvm.io | bash -s stable && source ~/.rvm/scripts/rvm
+> sudo apt-get install curl 
 
+> gpg --keyserver hkp://keys.gnupg.net --recv-keys D39DC0E3
+
+> \curl -sSL https://get.rvm.io | bash -s stable 
+
+> source ~/.rvm/scripts/rvm
+
+### 1.3 Install Ruby
 * install Ruby 2.1.0
 
 > rvm install 2.1.0
@@ -20,11 +28,13 @@ Updating the environment with the command
 > rvm use 2.1.0 --default
 
 * at the end give the command
+
 > ruby -v
+
 to verify the correct installation.
 
-## 2. Install PostgreSQL 9.3
-* install postgreSQL with command
+### 1.4 Install PostgreSQL 9.3
+* install it with the command
 
 > sudo apt-get install postgresql postgresql-contrib
 
@@ -52,12 +62,12 @@ to verify the correct installation.
 
 > sudo service postgresql restart
 
-## 3. Install Redis IO
+### 1.5 Install Redis IO
 * You must also install Redis IO. The command is the following:
 
 > sudo apt-get install redis-server
 
-## 5. Recommended: pgAdmin
+### 1.6 Recommended: pgAdmin
 It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
 * To install pgAdmin
@@ -74,7 +84,9 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
  Password: _ the password you entered in PostgreSQL_
 
-##1. Download coorasse/Airesis from Git
+## 2. Install Airesis in Development mode
+### 2.1 Download coorasse/Airesis from Git
+
 * Install Git with the command 
 
 > sudo apt-get install git
@@ -83,7 +95,7 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
 > git clone git://github.com/coorasse/Airesis.git
 
-##2. Configure the application
+### 2.2 Configure the application
 * rename the file `database.example.yml` in `database.yml`
 
 In this file you can change the username and password of the database Airesis.
