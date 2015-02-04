@@ -74,7 +74,7 @@ L'indirizzo email su cui si basano tutti i servizi di posta elettronica
 
 > NOREPLY_EMAIL: "No Reply <il destinatario delle email>"
 
-Quando Airesis va incontro ad un errore, oppure i processi in background di Airesis inviano una segnalazione, sarà ricevuta o inviata attraverso l'email sopra citata.
+Quando Airesis va incontro ad un errore, oppure i processi in background di Airesis inviano una segnalazione, saranno ricevute attraverso l'email sopra citata.
 
 ### 6 - Configurare i dati per l'accesso in amministratore
 
