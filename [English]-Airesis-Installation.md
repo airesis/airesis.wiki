@@ -53,6 +53,28 @@ Once downloaded, open the x2go client on the computer from you want to access th
 
 `host: address server`
 
+`login: username`
+
+`SSH port: 22`
+
+`session type: XFCE`
+
+Now start and enter the password of your user to access the GUI.
+
+### 1.3 [Optional] Additional Tools
+* Install the Tilda terminal
+The base terminal of XFCE does not allow you to perform some functions (such as copy and paste).
+
+> sudo apt-get install tilda
+
+* Install Thunar
+Thunar is a file manager that will allow you to compress and extract archives on XFCE easily.
+
+> sudo apt-get install thunar-archive-plugin
+
+
+
+
 
 
 
