@@ -21,7 +21,7 @@ Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per F
 
 > GOOGLE_APP_SECRET: "_inserisci qui il secret_"
 
-Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un'applicazione google da [questa](https://developers.google.com/google-apps/) pagina.
+Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per gli altri social. Potete creare un'applicazione google da [questa](https://console.developers.google.com/project) pagina.
 
 #####1.4 Configurare Google Maps
 
