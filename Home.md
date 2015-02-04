@@ -12,7 +12,7 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] Development Installation of Airesis](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Development-Installation-of-Airesis)
 
-* [[English] Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Airesis-Installation)
+* [[English] Production Installation of Airesis](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Production-Installation-of-Airesis)
 
 ### Italian
 
