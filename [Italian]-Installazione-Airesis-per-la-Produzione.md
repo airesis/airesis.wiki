@@ -237,6 +237,6 @@ Per fermarlo:
 
 Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con il comando `sudo apt-get install openjdk-7-jdk`
 
-* Avviare Sidekiq con il comando
+* Avviare Sidekiq in modalità produzione con il comando
 
 > rvmsudo sidekiq -e production
