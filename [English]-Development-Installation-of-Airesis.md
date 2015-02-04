@@ -113,9 +113,9 @@ In this file you can add the data for donations through PayPal.
 
 * configure `config/initializer/constants.rb`
 
-This file shows the website used for the confirmation email during the registration process to Airesis. Also you can change some principal constants.
+You can change some principal constants.
 
-##3. Installation and first start of Airesis in Development mode
+### 2.3 Installation and first start of Airesis in Development mode
 * Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
 
 * Install the Bundler with the command
@@ -160,7 +160,7 @@ To turn it off:
 
 > rake sunspot:solr:stop
 
-Warning: SOLR requires Java to start , if it is not installed, you can do it with the commands `sudo apt-add-repository ppa:webupd8team/java` `sudo apt-get update` `sudo apt-get install oracle-java8-installer`
+Warning: SOLR requires Java to start , if it is not installed, you can do it with the command `sudo apt-get install openjdk-7-jdk`
 
 * Start Sidekiq with the command 
 
