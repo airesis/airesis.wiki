@@ -1,6 +1,6 @@
 Questa guida spiega come configurare e installare Airesis su un proprio server.
 
-_La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** basata **Ubuntu Server 14.04 64-bit**  (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
+_La guida è basata su **Airesis v. 4.0.15** e farà riferimento ad una **VPS** basata su **Ubuntu Server 14.04 64-bit**  (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
 
 ## 1. Configurare la VPS
 ### 1.1 Creare un nuovo utente
