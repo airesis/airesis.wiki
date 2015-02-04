@@ -10,7 +10,7 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 ### English
 
-* [[English] Environment configuration](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Environment-configuration)
+* [[English] Development Installation of Airesis](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Development-Installation-of-Airesis)
 
 * [[English] Airesis Installation](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Airesis-Installation)
 
