@@ -60,17 +60,23 @@ L'indirizzo della gestione degli utenti.
 
 > NEWSLETTER_HOME_URL: "il-vostro-dominio"
 
-### 4 - [Facoltativo] Configurare l'account email degli errori
-Quando Airesis va incontro ad un errore, apparirà un avviso e verrà automaticamente inviata un email. 
-I seguenti campi riguardano rispettivamente il mittente ed il destinatario per la recezione degli errori di Airesis.
+### 4 - Configurare l'account email dei feedbacks (Invio segnalazioni)
+Impostare questi valori per inviare e ricevere feedback da parte degli utenti
 
-> ERROR_SENDER: "inserire qui l'email del mittente"
+> FEEDBACK_SENDER: "Feedback <email di invio feedback agli utenti>"
 
-> ERROR_RECEIVER: "inserire qui l'email del destinatario"
+> FEEDBACK_RECEIVER: "email su cui ricevere le segnalazioni da parte degli utenti"
 
-Per l'email del destinatario, è possibile aggiungere anche più di una email separandole da una virgola.
+### 5 - Configurare l'account email utilizzato dai servizi
+L'indirizzo email su cui si basano tutti i servizi di posta elettronica
 
-### 5 - Configurare i dati per l'accesso in amministratore
+> DEFAULT_FROM: "App <il mittente email>"
+
+> NOREPLY_EMAIL: "No Reply <il destinatario delle email>"
+
+Quando Airesis va incontro ad un errore, oppure i processi in background di Airesis inviano una segnalazione, sarà ricevuta o inviata attraverso l'email sopra citata.
+
+### 6 - Configurare i dati per l'accesso in amministratore
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -86,11 +92,11 @@ Per l'email del destinatario, è possibile aggiungere anche più di una email se
 
 > ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
 
-### 6 - Configurare DEVISE SECRET KEY
+### 7 - Configurare DEVISE SECRET KEY
 Posizionare il terminale nella root di Airesis e lanciare il seguente comando
 
 > rake secret
 
 Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"` 
 
-### 7 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
+### 8 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
