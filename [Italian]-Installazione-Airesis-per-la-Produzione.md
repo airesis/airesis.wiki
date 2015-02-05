@@ -242,10 +242,18 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 > rvmsudo sidekiq -e production
 
 -------------------------------------------------------------------------------------
-**Attenzione:** se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
+## 4 Suggerimenti
+### 4.1 Problema di indicizzazione contenuti
+Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
 
 2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando `rake sunspot:solr:reindex`
 
 3.) Riattivate Sidekiq
+
+### 4.2 Problema di apertura del database in PgAdmin
+Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
+
+### 4.3 Problema di avvio Sideqik in Redis
+Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
