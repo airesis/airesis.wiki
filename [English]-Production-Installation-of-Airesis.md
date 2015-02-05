@@ -154,7 +154,7 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
 
  Password: _ the password you entered in PostgreSQL_
 
-## 3 Production Installation of Airesis
+## 3. Production Installation of Airesis
 ### 3.1 Download coorasse/Airesis from Git
 
 * Install Git with the command 
@@ -247,10 +247,18 @@ Warning: SOLR requires Java to start , if it is not installed, you can do it wit
 > rvmsudo sidekiq -e production
 
 -------------------------------------------------------------------------------------
-**Caution:** if while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
+## 4. Tips
+### 4.1 Problem of Indexing content
+If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
 
-1.) Turn off momentarily Sidekiq with `Ctrl+C`
+1.) Temporarily disable Sidekiq with `Ctrl+C`
 
-2.) In a new terminal, from the Airesis folder run the command `rake sunspot:solr:reindex`
+2.) In a new terminal from the Airesis issue folder use the command `rake sunspot:solr:reindex`
 
-3.) Reactivate Sidekiq
+3.) Reactivated Sidekiq
+
+### 4.2 Problem opening the database in PgAdmin
+If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command `sudo service postgresql restart` 
+
+### 4.3 Startup problem Sidekiq in Redis
+If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command `sudo service redis-server restart`
