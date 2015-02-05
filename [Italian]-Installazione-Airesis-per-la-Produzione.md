@@ -255,5 +255,5 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 ### 4.2 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
 
-### 4.3 Problema di avvio Sideqik in Redis
+### 4.3 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
