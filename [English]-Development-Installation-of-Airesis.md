@@ -167,11 +167,18 @@ Warning: SOLR requires Java to start , if it is not installed, you can do it wit
 > sidekiq
 
 -------------------------------------------------------------------------------------
-**Caution:** if while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
+## 3. Tips
+### 3.1 Problem of Indexing content
+If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
 
-1.) Turn off momentarily Sidekiq with `Ctrl+C`
+1.) Temporarily disable Sidekiq with `Ctrl+C`
 
-2.) In a new terminal, from the Airesis folder run the command `rake sunspot:solr:reindex`
+2.) In a new terminal from the Airesis issue folder use the command `rake sunspot:solr:reindex`
 
-3.) Reactivate Sidekiq
+3.) Reactivated Sidekiq
 
+### 3.2 Problem opening the database in PgAdmin
+If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command `sudo service postgresql restart` 
+
+### 3.3 Startup problem Sidekiq in Redis
+If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command `sudo service redis-server restart`
