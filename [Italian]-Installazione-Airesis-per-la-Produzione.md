@@ -153,7 +153,7 @@ Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tra
 
  Password: _la password che avete inserito in PostgreSQL_
 
-## 3 Installare Airesis in Produzione
+## 3. Installare Airesis in Produzione
 ### 3.1 Scaricare coorasse/Airesis da Git
 
 * Installare Git con il comando 
@@ -242,7 +242,7 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 > rvmsudo sidekiq -e production
 
 -------------------------------------------------------------------------------------
-## 4 Suggerimenti
+## 4. Suggerimenti
 ### 4.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
