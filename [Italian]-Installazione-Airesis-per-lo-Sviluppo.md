@@ -173,18 +173,18 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 Per chiudere Sidekiq basta premere contemporaneamente `Ctrl+C` nel terminale.
 
 -------------------------------------------------------------------------------------
-## 3. Tips
-### 3.1 Problem of Indexing content
-If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
+## 3. Suggerimenti
+### 3.1 Problema di indicizzazione contenuti
+Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
-1.) Temporarily disable Sidekiq with `Ctrl+C`
+1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
 
-2.) In a new terminal from the Airesis issue folder use the command `rake sunspot:solr:reindex`
+2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando `rake sunspot:solr:reindex`
 
-3.) Reactivated Sidekiq
+3.) Riattivate Sidekiq
 
-### 3.2 Problem opening the database in PgAdmin
-If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command `sudo service postgresql restart` 
+### 3.2 Problema di apertura del database in PgAdmin
+Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
 
-### 3.3 Startup problem Sidekiq in Redis
-If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command `sudo service redis-server restart`
+### 3.3 Problema di avvio Sidekiq in Redis
+Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
