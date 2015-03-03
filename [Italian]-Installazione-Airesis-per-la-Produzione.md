@@ -248,7 +248,7 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
 
-2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando `rake sunspot:solr:reindex`
+2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando `rvmsudo rake sunspot:solr:reindex RAILS_ENV=production`
 
 3.) Riattivate Sidekiq
 
