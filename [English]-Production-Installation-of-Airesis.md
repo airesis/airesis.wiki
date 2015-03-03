@@ -253,7 +253,7 @@ If while using Airesis, you notice that your proposals, blogs, groups, are not p
 
 1.) Temporarily disable Sidekiq with `Ctrl+C`
 
-2.) In a new terminal from the Airesis issue folder use the command `rake sunspot:solr:reindex`
+2.) In a new terminal from the Airesis issue folder use the command `rvmsudo rake sunspot:solr:reindex RAILS_ENV=production`
 
 3.) Reactivated Sidekiq
 
