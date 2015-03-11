@@ -69,6 +69,7 @@ Il terminale di base di XFCE non vi permette di eseguire alcune funzioni (come c
 > sudo apt-get install tilda
 
 * Installare Thunar
+
 Thunar è un file manager che vi permetterà di poter comprimere ed estrarre archivi su XFCE facilmente.
 
 > sudo apt-get install thunar-archive-plugin
