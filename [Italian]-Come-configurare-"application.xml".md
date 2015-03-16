@@ -105,7 +105,11 @@ Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"`
 > ACTIVE_USERS_PERCENTAGE: "100"
 
 Questa variabile rappresenta la percentuale di utenti attivi dell'intera piattaforma necessaria per calcolare i quorum SOLO nello Spazio Comune. Questa variabile è utile per fornire quorum accessibili nello spazio aperto.
+
 Il calcolo è **quorum.percentage * (users * ACTIVE_USER_PERCENTAGE)**
+
 Primo esempio se si dispone di 100 utenti registrati e un quorum del 50 %, il numero di valutazioni e voti necessari sarà 50 **(0.5 * (100 * 1))**.
+
 Secondo esempio se si modifica ACTIVE_USERS_PERCENTAGE: "30", allora il numero di valutazioni e voti necessari saranno 15 **(0.5 * (100 * 0.3))**.
+
 Terzo esempio se si modifica ACTIVE_USERS_PERCENTAGE: "10", allora il numero di valutazioni e voti necessari saranno 5 **(0.5 * (100 * 0.1))**.
