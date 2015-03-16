@@ -1,6 +1,6 @@
 _This guide explains how to install Airesis locally. In the development mode you can make changes (graphic or otherwise ...) to your folk before use it in production mode, or support the team in software development._ 
 
-_This guide is based on **Airesis v. 4.0.16** and will refer to **Ubuntu Desktop 14.04 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
+_This guide is based on **Airesis v. 4.0.16** and will refer to **Ubuntu Desktop 14.10 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
 
 ## 1. Configure Airesis requirements
 ### 1.1 Updating the environment with the command
