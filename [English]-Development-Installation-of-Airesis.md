@@ -33,46 +33,13 @@ _This guide is based on **Airesis v. 4.0.16** and will refer to **Ubuntu Desktop
 
 to verify the correct installation.
 
-### 1.4 Install PostgreSQL 9.3
-* install it with the command
+### 1.4 Install PostgreSQL 9.4 & pgAdmin
+Download the package needed from [this](http://www.enterprisedb.com/products-services-training/pgdownload) address. The installation will include automatically also pgAdmin.
 
-> sudo apt-get install postgresql postgresql-contrib
+To install it, open terminal in the location of the file, grant permissions with the command `chmod +x file-name.run` and then open it with the command `sudo ./file-name.run`.
 
-* enter in template1 with command
-
-> sudo -u postgres psql template1
-
-* change the password of the user postgres with the following command
- 
-> ALTER USER postgres with password 'your_password';
-
- (change **_your_password_** with the password that you want to insert)
-
-> \q
-
-* open the file "pg_hba.conf" with the command
-
-> sudo nano /etc/postgresql/9.3/main/pg_hba.conf
-
- and change the line _**local all postgres peer**_ with _**local all postgres md5**_
-
- saved the change with `Ctrl+O` and then `Enter`. Finally outputs with `Ctrl+X`
-
-* restart PostgreSQL
-
-> sudo service postgresql restart
-
-### 1.5 Install Redis IO
-* You must also install Redis IO. The command is the following:
-
-> sudo apt-get install redis-server
-
-### 1.6 Recommended: pgAdmin
-It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
-
-* To install pgAdmin
-
-> sudo apt-get install pgadmin3
+### 1.5 Recommended: pgAdmin
+With pgAdmin you can easily manage the PostgreSQL database of Airesis through the graphical interface .
 
 * To connect to the database:
 
@@ -83,6 +50,11 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
  Username: _postgres_
 
  Password: _ the password you entered in PostgreSQL_
+
+### 1.6 Install Redis IO
+* You must also install Redis IO. The command is the following:
+
+> sudo apt-get install redis-server
 
 ## 2. Install Airesis in Development mode
 ### 2.1 Download coorasse/Airesis from Git
