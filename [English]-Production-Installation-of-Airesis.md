@@ -1,6 +1,6 @@
 This guide explains how to configure and install Airesis on its own server .
 
-_This guide is based on **Airesis v. 4.0.16** and will refer to an **VPS** based on **Ubuntu Server 14.04 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
+_This guide is based on **Airesis v. 4.0.16** and will refer to an **VPS** based on **Ubuntu Server 14.10 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
 
 ## 1. Configure your VPS
 ### 1.1 Create a new user
@@ -103,46 +103,13 @@ Thunar is a file manager that will allow you to compress and extract archives on
 
 to verify the correct installation.
 
-### 2.4 Install PostgreSQL 9.3
-* install it with the command
+### 2.4 Install PostgreSQL 9.4 & pgAdmin
+Download the package needed from [this](http://www.enterprisedb.com/products-services-training/pgdownload) address. The installation will include automatically also pgAdmin.
 
-> sudo apt-get install postgresql postgresql-contrib
+To install it, open terminal in the location of the file, grant permissions with the command `chmod +x file-name.run` and then open it with the command `sudo ./file-name.run`.
 
-* enter in template1 with command
-
-> sudo -u postgres psql template1
-
-* change the password of the user postgres with the following command
- 
-> ALTER USER postgres with password 'your_password';
-
- (change **_your_password_** with the password that you want to insert)
-
-> \q
-
-* open the file "pg_hba.conf" with the command
-
-> sudo nano /etc/postgresql/9.3/main/pg_hba.conf
-
- and change the line _**local all postgres peer**_ with _**local all postgres md5**_
-
- saved the change with `Ctrl+O` and then `Enter`. Finally outputs with `Ctrl+X`
-
-* restart PostgreSQL
-
-> sudo service postgresql restart
-
-### 2.5 Install Redis IO
-* You must also install Redis IO. The command is the following:
-
-> sudo apt-get install redis-server
-
-### 2.6 Recommended: pgAdmin
-It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
-
-* To install pgAdmin
-
-> sudo apt-get install pgadmin3
+### 2.5 Recommended: pgAdmin
+With pgAdmin you can easily manage the PostgreSQL database of Airesis through the graphical interface .
 
 * To connect to the database:
 
@@ -153,6 +120,11 @@ It is recommended to use pgAdmin for managing PostgreSQL databases of Airesis.
  Username: _postgres_
 
  Password: _ the password you entered in PostgreSQL_
+
+### 2.6 Install Redis IO
+* You must also install Redis IO. The command is the following:
+
+> sudo apt-get install redis-server
 
 ## 3. Production Installation of Airesis
 ### 3.1 Download coorasse/Airesis from Git
