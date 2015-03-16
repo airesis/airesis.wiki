@@ -31,52 +31,13 @@ _Questa guida è basata su **Airesis v. 4.0.16** e farà riferimento ad **Ubuntu
 
 > ruby -v
 
-### 1.3 Installare PostgreSQL 9.3
-* installarlo con il comando
+### 1.4 Installare PostgreSQL 9.4 & pgAdmin
+Scaricare il pacchetto necessario da [questo](http://www.enterprisedb.com/products-services-training/pgdownload) indirizzo. L'installazione includerà automaticamente anche pgAdmin.
 
-> sudo apt-get install postgresql postgresql-contrib
+Per installarlo recarsi con il terminale nella locazione del file concedere i permessi con il comando `chmod +x nome-file.run` ed in seguito aprirlo con il comando `sudo ./nome-file.run`.
 
-* entrare in template1 con il comando
-
-> sudo -u postgres psql template1
-
-* modificare la password dell’utente postgres con il seguente comando
- 
-> ALTER USER postgres with password 'your_password';
- 
- (cambiare **_your_password_** con la password che volete inserire)
-
-* salvare la modifica con il comando
-
-> \q
-
-* installare il pacchetto _nano_ con il comando
-
-> sudo apt-get install nano
-
-* aprire il file "pg_hba.conf" con il comando
-
-> sudo nano /etc/postgresql/9.3/main/pg_hba.conf
-
- e modificare la riga _**local all postgres peer**_ con _**local all postgres md5**_
-
- salvate la modifica con `Ctrl+O` e poi `Invio`. Infine uscite con `Ctrl+X`
-
-* riavviare PostgreSQL
-
-> sudo service postgresql restart
-
-### 1.4 Installare Redis IO
-* E' indispensabile installare anche Redis IO. Il comando è il seguente:
-
-> sudo apt-get install redis-server
-
-### 1.5 pgAdmin
+### 1.5 Configurazione pgAdmin
 Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica.
-
-* Per installare pgAdmin
-
-> sudo apt-get install pgadmin3
 
 * Per la connessione ai database:
 
@@ -87,6 +48,11 @@ Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tra
  Username: _postgres_
 
  Password: _la password che avete inserito in PostgreSQL_
+
+### 1.6 Installare Redis IO
+* E' indispensabile installare anche Redis IO. Il comando è il seguente:
+
+> sudo apt-get install redis-server
 
 ## 2. Installare Airesis in Sviluppo
 ### 2.1 Scaricare coorasse/Airesis da Git
