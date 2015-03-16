@@ -140,7 +140,7 @@ Questa variabile rappresenta il numero massimo di argomenti per pagina.
 
 > LIMIT_COMMENTS: "false"
 
-Questa variabile se attivata permette di inserire un limite temporale dei contribuiti e commenti per ogni utente. Per attivare cambiare "false" in "true".
+Questa variabile se attivata permette di inserire un limite temporale dei contribuiti e commenti per ogni utente. Per attivare cambiare "false" in "true"o viceversa per disattivare.
 
 > COMMENTS_TIME_LIMIT: "30"
 
@@ -149,7 +149,7 @@ Se contribuiti e commenti sono limitati (attraverso la variabile precedente) que
 > LIMIT_PROPOSALS: "false"
 
 Questa variabile se attivata permette di inserire un limite temporale delle proposte per ogni utente.
-Per attivare cambiare "false" in "true".
+Per attivare cambiare "false" in "true"o viceversa per disattivare.
 
 > PROPOSALS_TIME_LIMIT: "60"
 
@@ -157,8 +157,10 @@ Se le proposte sono limitate (attraverso la variabile precedente) questa è la q
 
 > LIMIT_GROUPS: "true"
 
-Questa variabile se attivata permette di inserire un limite temporale alla creazione di gruppi da parte di un utente.
+Questa variabile se attivata permette di inserire un limite temporale alla creazione di gruppi da parte di un utente. Per attivare cambiare "false" in "true"o viceversa per disattivare.
 
 > GROUPS_TIME_LIMIT: "24"
 
-se i gruppi creazione è limitata questa è la quantità minima di tempo tra due successive creazioni dallo stesso utente
+Se la creazioni di gruppi è limitata (attraverso la variabile precedente) questa è la quantità minima di tempo tra due creazioni dello stesso utente. Deve essere specificato in ore.
+
+> ROTP_DRIFT: "20"
