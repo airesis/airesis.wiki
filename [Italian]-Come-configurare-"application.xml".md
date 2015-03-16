@@ -140,7 +140,7 @@ Questa variabile rappresenta il numero massimo di argomenti per pagina.
 
 > LIMIT_COMMENTS: "false"
 
-Questa variabile se attivata permette di inserire un limite temporale dei contribuiti e commenti per ogni utente. Per attivare cambiare "false" in "true"o viceversa per disattivare.
+Questa variabile se attivata permette di inserire un limite temporale dei contribuiti e commenti per ogni utente. Per attivare cambiare "false" in "true" o viceversa per disattivare.
 
 > COMMENTS_TIME_LIMIT: "30"
 
@@ -149,7 +149,7 @@ Se contribuiti e commenti sono limitati (attraverso la variabile precedente) que
 > LIMIT_PROPOSALS: "false"
 
 Questa variabile se attivata permette di inserire un limite temporale delle proposte per ogni utente.
-Per attivare cambiare "false" in "true"o viceversa per disattivare.
+Per attivare cambiare "false" in "true" o viceversa per disattivare.
 
 > PROPOSALS_TIME_LIMIT: "60"
 
@@ -157,7 +157,7 @@ Se le proposte sono limitate (attraverso la variabile precedente) questa è la q
 
 > LIMIT_GROUPS: "true"
 
-Questa variabile se attivata permette di inserire un limite temporale alla creazione di gruppi da parte di un utente. Per attivare cambiare "false" in "true"o viceversa per disattivare.
+Questa variabile se attivata permette di inserire un limite temporale alla creazione di gruppi da parte di un utente. Per attivare cambiare "false" in "true" o viceversa per disattivare.
 
 > GROUPS_TIME_LIMIT: "24"
 
@@ -167,4 +167,17 @@ Se la creazioni di gruppi è limitata (attraverso la variabile precedente) quest
 
 Se si utilizza il token per il voto su base annua potrebbe essere necessario impostare un drift per la creazione di token. Deve essere specificato in secondi.
 
-> 
+> DEFAULT_CHANGE_ADVANCED_OPTIONS: "false"
+
+Questa variabile se attivata concede agli utenti di un gruppo la possibilità di modificare le impostazioni di una proposta quando questa viene creata. Per attivare cambiare "false" in "true" o viceversa per disattivare.
+
+È impostata di predefinito su falso: ciò significa che le impostazioni delle proposte saranno selezionate dall'amministratore del gruppo.
+
+> DEFAULT_ANONIMA: "true"
+
+Questa variabile se attivata concede agli utenti la possibilità di affrontare la fase di dibattito anonimamente.
+
+È impostata di predefinito su vero: vuol dire che la discussione della proposta sarà anonima.
+
+Per attivare cambiare "false" in "true" o viceversa per disattivare.
+
