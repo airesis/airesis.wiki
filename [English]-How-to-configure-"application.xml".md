@@ -163,38 +163,38 @@ To activate change " false " to " true".
 
 > GROUPS_TIME_LIMIT: "24"
 
-Se la creazioni di gruppi è limitata (attraverso la variabile precedente) questa è la quantità minima di tempo tra due creazioni dello stesso utente. Deve essere specificato in ore.
+If groups creation is limited (through the above variable) this is the minimum amount of time between two subsequent creations from the same user. Must be specified in hours.
 
 > ROTP_DRIFT: "20"
 
-Se si utilizza il token per il voto su base annua potrebbe essere necessario impostare un drift per la creazione di token. Deve essere specificato in secondi.
+If you are using tokens for voting yoy may need to set a drift for token creation.
 
 > DEFAULT_CHANGE_ADVANCED_OPTIONS: "false"
 
-Questa variabile se attivata concede agli utenti di un gruppo la possibilità di modificare le impostazioni di una proposta quando questa viene creata. Per attivare cambiare "false" in "true" o viceversa per disattivare.
+This variable when activated allows users to group the ability to modify the settings of a proposal when it is created. To activate change " false " to " true".
 
-È impostata di predefinito su falso: ciò significa che le impostazioni delle proposte saranno selezionate dall'amministratore del gruppo.
+Default is false: it means that the proposals settings will be selected by the group administrator
 
 > DEFAULT_ANONIMA: "true"
 
-Questa variabile se attivata concede agli utenti la possibilità di affrontare la fase di dibattito anonimamente.
+This variable when activated gives users the chance to face the phase of debate anonymously.
 
-È impostata di predefinito su vero: vuol dire che la discussione della proposta sarà anonima.
+Default is true: it means that the proposal's discussion will be anonimous
 
-Per attivare cambiare "false" in "true" o viceversa per disattivare.
+To activate change " false " to " true".
 
 > DEFAULT_GROUP_ACTIONS: "1, 2, 6, 7, 8, 9, 11, 12"
 
-Questa variabile indica le azioni predefinite attivate per gli utenti quando si uniscono un gruppo. Guardate il modello GroupAction per conoscere i valori disponibili.
+This variable indicates the default actions activated for users when they join a group. Look at GroupAction model to see available values.
 
-Attenzione queste sono variabili per un esperto, non modificare se non si sa che cosa si ha intenzione di fare.
+Warning this is an expert variable, don't touch it if you don't know what are you going to do.
 
 > DEFAULT_AREA_ACTIONS: "6, 7, 8, 11, 12"
 
-Questa variabile indica le azioni predefinite attivate per gli utenti quando si uniscono in un area di gruppo. Guardate il modello GroupAction per conoscere i valori disponibili.
+This variable indicates the default actions activated for users when they join in a group area. Look at GroupAction model to see available values
 
-Attenzione queste sono variabili per un esperto, non modificare se non si sa che cosa si ha intenzione di fare.
+Warning this is an expert variable, don't touch it if you don't know what are you going to do.
 
 > OTHERS_CHOOSE_VOTE_DATE_DAYS: "5"
 
-Questa variabile indica il numero di giorni dopo il quale se l'autore non ha scelto una data di votazione, gli utenti che hanno il diritto di scegliere un giorno per la votazione, possono farlo.
+This variable indicates the number of days after which if the author has not chose a voting date, the users which have the right to choose a vote day, can do it.
