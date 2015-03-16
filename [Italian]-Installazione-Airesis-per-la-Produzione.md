@@ -104,7 +104,7 @@ Scaricare il pacchetto necessario da [questo](http://www.enterprisedb.com/produc
 
 Per installarlo recarsi con il terminale nella locazione del file concedere i permessi con il comando `chmod +x nome-file.run` ed in seguito aprirlo con il comando `sudo ./nome-file.run`.
 
-### 2.4 Configurazione pgAdmin
+### 2.3 Configurazione pgAdmin
 Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica.
 
 * Per la connessione ai database:
@@ -117,12 +117,10 @@ Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tra
 
  Password: _la password che avete inserito in PostgreSQL_
 
-### 2.3 Installare Redis IO
+### 2.4 Installare Redis IO
 * E' indispensabile installare anche Redis IO. Il comando è il seguente:
 
 > sudo apt-get install redis-server
-
-
 
 ## 3. Installare Airesis in Produzione
 ### 3.1 Scaricare coorasse/Airesis da Git
