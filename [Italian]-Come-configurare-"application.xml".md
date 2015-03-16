@@ -164,3 +164,7 @@ Questa variabile se attivata permette di inserire un limite temporale alla creaz
 Se la creazioni di gruppi è limitata (attraverso la variabile precedente) questa è la quantità minima di tempo tra due creazioni dello stesso utente. Deve essere specificato in ore.
 
 > ROTP_DRIFT: "20"
+
+Se si utilizza il token per il voto su base annua potrebbe essere necessario impostare un drift per la creazione di token. Deve essere specificato in secondi.
+
+> 
