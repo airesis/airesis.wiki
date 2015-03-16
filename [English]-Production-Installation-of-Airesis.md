@@ -212,7 +212,7 @@ To turn it off:
 
 > rvmsudo rake sunspot:solr:stop RAILS_ENV=production
 
-Warning: SOLR requires Java to start , if it is not installed, you can do it with the command `sudo apt-get install openjdk-7-jdk`
+Warning: SOLR requires Java to start , if it is not installed, you can do it with the command `sudo apt-get install openjdk-8-jdk`
 
 * Start Sidekiq in production mode with the command 
 
