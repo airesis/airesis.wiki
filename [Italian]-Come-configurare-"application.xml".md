@@ -195,3 +195,4 @@ Attenzione queste sono variabili per un esperto, non modificare se non si sa che
 
 > OTHERS_CHOOSE_VOTE_DATE_DAYS: "5"
 
+Questa variabile indica il numero di giorni dopo il quale se l'autore non ha scelto una data di votazione, gli utenti che hanno il diritto di scegliere un giorno per la votazione, possono farlo.
