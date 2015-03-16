@@ -115,6 +115,36 @@ Secondo esempio se si modifica ACTIVE_USERS_PERCENTAGE: "30", allora il numero d
 Terzo esempio se si modifica ACTIVE_USERS_PERCENTAGE: "10", allora il numero di valutazioni e voti necessari saranno 5 **(0.5 * (100 * 0.1))**.
 
 > CONTRIBUTE_MAX_LENGTH: "2200"
+
 Questa variabile rappresenta la lunghezza massima di un contributo o un commento nelle proposte o nei blog.
 
 > CONTRIBUTE_MARKS: "3"
+
+Questa variabile rappresenta l'importo minimo di marchi per un contributo per essere ammissibili per l'eliminazione.
+
+> DEBATE_VOTE_DIFFERENCE: "10"
+
+Questa variabile rappresenta la quantità minima di tempo tra la fine della discussione e l'inizio della votazione. Si prega di non impostarla al di sotto di 10 minuti.
+
+> COMMENTS_PER_PAGE: "5"
+
+Questa variabile rappresenta il numero massimo di commenti per pagina.
+
+> PROPOSALS_PER_PAGE: "10"
+
+Questa variabile rappresenta il numero massimo di proposte per pagina.
+
+> TOPICS_PER_PAGE: "10"
+
+Questa variabile rappresenta il numero massimo di argomenti per pagina.
+
+> LIMIT_COMMENTS: "false"
+
+Questa variabile se attivata permette di limitare contribuiti e commenti per ogni utente.
+
+> COMMENTS_TIME_LIMIT: "30"
+
+Se contribuiti e commenti sono limitati (attraverso la variabile precedente) questa è la quantità minima di tempo tra due commenti inseriti dello stesso utente.
+
+> LIMIT_PROPOSALS: "false"
+
