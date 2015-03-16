@@ -181,3 +181,17 @@ Questa variabile se attivata concede agli utenti la possibilità di affrontare l
 
 Per attivare cambiare "false" in "true" o viceversa per disattivare.
 
+> DEFAULT_GROUP_ACTIONS: "1, 2, 6, 7, 8, 9, 11, 12"
+
+Questa variabile indica le azioni predefinite attivate per gli utenti quando si uniscono un gruppo. Guardate il modello GroupAction per conoscere i valori disponibili.
+
+Attenzione queste sono variabili per un esperto, non modificare se non si sa che cosa si ha intenzione di fare.
+
+> DEFAULT_AREA_ACTIONS: "6, 7, 8, 11, 12"
+
+Questa variabile indica le azioni predefinite attivate per gli utenti quando si uniscono in un area di gruppo. Guardate il modello GroupAction per conoscere i valori disponibili.
+
+Attenzione queste sono variabili per un esperto, non modificare se non si sa che cosa si ha intenzione di fare.
+
+> OTHERS_CHOOSE_VOTE_DATE_DAYS: "5"
+
