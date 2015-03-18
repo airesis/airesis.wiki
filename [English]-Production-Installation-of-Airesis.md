@@ -188,7 +188,7 @@ the operation will take a bit 'of time. Be patient.
 
 the operation will take a bit'of time. Be patient.
 
-Warning: To recompile them a second time, you must first delete the old ones using the command `rake assets:clobber`.
+Warning: To recompile them a second time, you must first delete the old ones using the command `rvmsudo rake assets:clobber`.
 
 * Open the file Airesis/config/environments/production.rb and change so
 
