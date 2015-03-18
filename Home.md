@@ -46,6 +46,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[Italian] Come configurare il server email usando Gmail](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
 
+* [[Italian] Come impostare un account amministratore o moderatore](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-un-account-amministratore-o-moderatore)
+
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
