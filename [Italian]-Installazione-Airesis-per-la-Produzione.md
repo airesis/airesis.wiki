@@ -211,8 +211,10 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 > rvmsudo sidekiq -e production
 
 -------------------------------------------------------------------------------------
-## 4. Suggerimenti
-### 4.1 Problema di indicizzazione contenuti
+## 4. [Avviare Airesis in HTTPS con SSL](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-avviare-Airesis-con-SSL-e-HTTPS)
+-------------------------------------------------------------------------------------
+## 5. Suggerimenti
+### 5.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
@@ -221,8 +223,8 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
-### 4.2 Problema di apertura del database in PgAdmin
+### 5.2 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
 
-### 4.3 Problema di avvio Sidekiq in Redis
+### 5.3 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
