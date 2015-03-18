@@ -1,4 +1,5 @@
-_Questa guida è riferita ad **Airesis v. 4.1.0.1** e superiori_
+**Attenzione:** _Questa guida è riferita ad **Airesis v. 4.1.0.1** e superiori_
+
 
 1.) Creare una cartella "ssl" nella directory di Airesis.
 
