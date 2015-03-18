@@ -34,6 +34,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to configure the email server using Gmail](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
+* [[English] How to set up an administrator or moderator account](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-up-an-administrator-or-moderator-account)
+
 ### Italian
 
 * [[Italian] Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
