@@ -211,7 +211,7 @@ Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibi
 > rvmsudo sidekiq -e production
 
 -------------------------------------------------------------------------------------
-## 4. [Avviare Airesis in HTTPS con SSL](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-avviare-Airesis-con-SSL-e-HTTPS)
+## 4. [Avviare Airesis in HTTPS con SSL](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-avviare-Airesis-in-HTTPS-con-SSL)
 -------------------------------------------------------------------------------------
 ## 5. Suggerimenti
 ### 5.1 Problema di indicizzazione contenuti
