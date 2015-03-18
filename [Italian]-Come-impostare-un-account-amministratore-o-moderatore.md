@@ -8,4 +8,4 @@
 * Impostare `2` per rendere l'account moderatore
 * Impostare `3` per rendere l'account utente
 
-4.) Salvare e successivamente riavviare Airesis
+4.) Salvare e successivamente riavviare Airesis.
