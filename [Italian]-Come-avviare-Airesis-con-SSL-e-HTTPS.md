@@ -10,6 +10,6 @@ Questa impostazione servirà per forzare il reindirizzamento di tutte le conness
 
 4.) Aprire il terminale e lanciare Airesis con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
-Attenzione: sostituire /Airesis/ssl/ con la locazione corretta della vostra key ed il vostro certificato.
+**Attenzione:** sostituire _/Airesis/ssl/_ con la locazione corretta della vostra key ed il vostro certificato.
 
 5.) In una seconda istanza del terminale lanciare SOLR e successivamente Sidekiq utilizzando i comandi tradizionali per la modalità produzione descritti nella guida base all'installazione di Airesis.
