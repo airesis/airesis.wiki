@@ -2,7 +2,7 @@
 
 1.) Create a folder "ssl" in the directory of Airesis.
 
-2.) Create your public key and your Web Server SSL certificate for your domain. You can get one free through [StartSSL](https://www.startssl.com/) 
+2.) Create your public key and your Web Server SSL certificate for your domain. You can get one free through [StartSSL](https://www.startssl.com/).
 
 3.) In the file _config/environments/production.rb_ change `config.force_ssl = false` to `config.force_ssl = true`.
 This setting will be used to force the redirection of all connections http to https.
