@@ -1,4 +1,4 @@
-1.) Aprire il database PostgreSQL utilizzando pgAdmin
+1.) Aprire PostgreSQL utilizzando pgAdmin
 
 2.) Connettersi al database di Airesis e recarsi nella tabella `Users` nella quale è possibile visualizzare tutti gli utenti registrati.
 
