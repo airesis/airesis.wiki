@@ -184,7 +184,7 @@ l'operazione impiegherà un po’ di tempo. Pazientare.
 
 l'operazione impiegherà un po’ di tempo. Pazientare.
 
-Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli vecchi usando il comando `rake assets:clobber`.
+Attenzione: Per ricompilarli una seconda volta, bisogna prima cancellare quelli vecchi usando il comando `rvmsudo rake assets:clobber`.
 
 * Aprire il file Airesis/config/environments/production.rb e modificare così
 
