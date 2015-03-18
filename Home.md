@@ -50,6 +50,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[Italian] Come impostare un account amministratore o moderatore](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-un-account-amministratore-o-moderatore)
 
+* [[Italian] Come avviare Airesis in HTTPS con SSL](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-avviare-Airesis-in-HTTPS-con-SSL)
+
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
