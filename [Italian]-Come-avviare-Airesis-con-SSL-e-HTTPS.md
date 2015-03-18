@@ -1,3 +1,5 @@
+_Questa guida è riferita ad **Airesis v. 4.1.0.1** e superiori_
+
 1.) Creare una cartella "ssl" nella directory di Airesis.
 
 2.) Create la vostra key pubblica ed il vostro certificato Web Server SSL per il vostro dominio. Potete ottenerne uno gratis attraverso [StartSSL](https://www.startssl.com/) 
