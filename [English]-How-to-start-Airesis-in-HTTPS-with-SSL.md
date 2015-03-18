@@ -1,4 +1,4 @@
-**Warning:** _Questa guide is related to Airesis **v . 4.1.0.1** and higher_
+**Warning:** _Questa guide is related to Airesis **v. 4.1.0.1** and higher_
 
 1.) Create a folder "ssl" in the directory of Airesis.
 
