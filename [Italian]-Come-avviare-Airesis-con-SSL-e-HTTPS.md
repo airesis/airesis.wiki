@@ -5,7 +5,7 @@
 3.) Nel file _config/environments/production.rb_ modificare `config.force_ssl = false` in `config.force_ssl = true`.
 Questa impostazione servirà per forzare il reindirizzamento di tutte le connessioni http su https.
 
-4.) Aprire un secondo terminale e lanciare Airesis con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
+4.) Aprire il terminale e lanciare Airesis con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
 Attenzione: sostituire /Airesis/ssl/ con la locazione corretta della vostra key ed il vostro certificato.
 
