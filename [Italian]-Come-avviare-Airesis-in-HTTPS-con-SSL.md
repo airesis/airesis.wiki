@@ -12,4 +12,4 @@ Questa impostazione servirà per forzare il reindirizzamento di tutte le conness
 
 **Attenzione:** sostituire _/Airesis/ssl/_ con la locazione corretta della vostra key ed il vostro certificato.
 
-5.) In una seconda istanza del terminale lanciare SOLR e successivamente Sidekiq utilizzando i comandi tradizionali per la modalità produzione descritti nella guida base all'installazione di Airesis.
+5.) Lanciare SOLR e successivamente Sidekiq utilizzando i comandi tradizionali per la modalità produzione descritti nella guida base all'installazione di Airesis.
