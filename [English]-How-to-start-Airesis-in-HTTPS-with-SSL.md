@@ -11,4 +11,4 @@ This setting will be used to force the redirection of all connections http to ht
 
 **Warning:** replace _/Airesis/ssl/_ with the correct location of your key and your certificate.
 
-5.) Start SOLR in a second instance of the terminal and then start Sidekiq using traditional commands for production described in the base guide of Airesis installation.
+5.) Start SOLR and then start Sidekiq using traditional commands for production described in the base guide of Airesis installation.
