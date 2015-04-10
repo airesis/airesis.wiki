@@ -10,7 +10,7 @@ Questa impostazione servirà per forzare il reindirizzamento di tutte le conness
 
 4.) Aprire la prima istanza del terminale e lanciare Airesis sulla porta 80 con il comando `rvmsudo thin start -p 80`
 
-Ciò affinché tutte le connessioni ad http vengano reindirizzate su https
+Ciò affinché tutte le connessioni ad http vengano effettivamente reindirizzate su https.
 
 5.) Aprire la seconda istanza del terminale e lanciare Airesis sulla porta 443 con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
