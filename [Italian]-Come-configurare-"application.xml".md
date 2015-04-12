@@ -27,7 +27,7 @@ Per creare un'applicazione Google, recarsi in [questa](https://console.developer
 
 > MAPS_API_KEY: "_inserire qui la vostra chiave per utilizzare il servizio maps di google in Airesis_"
 
-Per generare la vostra MAPS_API_KEY, recarsi in [questa](https://console.developers.google.com/project) pagina e successivamente recarsi nel menù `APIs & auth`, quindi nel sottomenù `Credentials`. Cliccare su `Create new Key` e nella finestra che si apre selezionare `Browser key`, ed inserire il vostro dominio. Utilizzare `API key` per il campo `MAPS_API_KEY`.
+Per generare la vostra MAPS_API_KEY, recarsi in [questa](https://console.developers.google.com/project) pagina e successivamente recarsi nel menù `APIs & auth`, quindi nel sottomenù `Credentials`. Cliccare su `Create new Key` e nella finestra che si apre selezionare `Browser key` ed inserire il vostro dominio. Utilizzare `API key` per il campo `MAPS_API_KEY`.
 
 #####1.5 Configurare il Google Recaptcha
 
