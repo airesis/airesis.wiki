@@ -11,6 +11,6 @@
 
 **Attenzione:** la porta standard per `https` è `443`.
 
-4.) A questo punto bisogna impostare l'URL redirect del vostro sito `http` in `https, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
+4.) A questo punto bisogna impostare l'URL redirect del vostro sito da `http` in `https`, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
 
 5.) Infine lanciare SOLR e successivamente Sidekiq utilizzando i comandi tradizionali per la modalità produzione descritti nella guida base all'installazione di Airesis.
