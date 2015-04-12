@@ -21,7 +21,7 @@ The procedure is the same one used to create the Facebook application. You can c
 
 > GOOGLE_APP_SECRET: "_insert secret here_"
 
-The procedure is the same used for the creation of the application for the other social. You can create a Google application from [this](https://console.developers.google.com/project) page.
+To create a Google application, go to [this](https://console.developers.google.com/project) page and create a new project. Next go to the `APIs & auth` menu, then go to `Credentials` submenu. Click on `Create new Client ID` and then select `Web application`, fill in all necessary fields. In the next window select `Web application` and insert `JavaScript origins` and `redirect URIs` of your domain respecting the example. Use `Client ID` for GOOGLE_APP_ID` ​​and `Client secret` for `GOOGLE_APP_SECRET`.
 
 ##### 1.4 Configure Google Maps
 
