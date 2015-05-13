@@ -22,6 +22,7 @@ Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o
 
 > source ~/.rvm/scripts/rvm
 
+### 3. Comandi
 * Comandi Airesis:
 Per avviarlo
 
