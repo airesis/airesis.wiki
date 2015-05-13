@@ -62,7 +62,15 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 ## 2. Installazione
-* Installare il terminale Tilda
+* Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-veloce-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
+
+* * Scaricare lo script di installazione in modalità sviluppo da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWTBnakx0c0VjaDQ/view?usp=sharing) indirizzo.
+
+* Concedere i permessi di esecuzione con il comando `chmod +x setup-dev_airesis4-IT.sh`
+
+* Avviare lo script con il comando `sudo ./setup-dev_airesis4-IT.sh`.
+
+* Pazientare l'installazione durerà circa 30 minuti ed installarà tutti i requisiti necessari.
 
 
 
