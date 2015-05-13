@@ -1,6 +1,6 @@
 Installare Airesis non è mai stato più facile! Nella fase di sviluppo è possibile apportare modifiche (grafiche o altro...) alla propria folk prima dell'utilizzo nella modalità produzione, oppure, supportare il team nello sviluppo del software.
  
-_Questa guida è testata su **Ubuntu Desktop 14.04 64-bit** e **Ubuntu Desktop 15.04 64-bit** basata su **Airesis v. 4.2.0**._
+_Questa guida è testata su **Ubuntu Desktop 14.04 64-bit** e **Ubuntu Desktop 15.04 64-bit**, ed è basata su **Airesis v. 4.2.0**._
 
 ### 1. Installazione
 * Scaricare lo script di installazione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWTBnakx0c0VjaDQ/view?usp=sharing) indirizzo.
