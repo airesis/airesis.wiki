@@ -85,7 +85,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * A questo punto bisogna impostare l'URL redirect del vostro sito da `http` in `https`, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
 
-## 3. Comandi
+## 3. Comandi dei processi
 * Comandi SOLR (indicizzatore contenuti):
 
 Per avviarlo: 
