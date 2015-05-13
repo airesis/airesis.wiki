@@ -32,6 +32,7 @@ Per avviarlo
 Per chiudere Airesis utilizzare la macro `Ctrl+C` nel terminale in esecuzione.
 
 * Comandi SOLR (indicizzatore contenuti):
+
 Per avviarlo: 
 
 > rake sunspot:solr:start
@@ -40,7 +41,9 @@ Per fermarlo:
 
 > rake sunspot:solr:stop
 
-* Avviare Sidekiq con il comando 
+* Comandi Sidekiq
+
+Per avviarlo: 
 
 > sidekiq
 
