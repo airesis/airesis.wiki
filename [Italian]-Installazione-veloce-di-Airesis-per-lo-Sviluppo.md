@@ -64,10 +64,11 @@ Per cambiare la password di PostgreSQL si può utilizzare il comando:
 
 * Nel file `Airesis/config/paypal.yml` è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
 
-### 3. Strumenti
+### 3. Strumento pgAdmin
+Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica. 
+pgAdmin è già stato installato precedentemente con Airesis.
 
-Configurazione pgAdmin
-Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica
+Dopo averlo aperto utilizzare i seguenti dati per configurare la connessione
 
 * Per la connessione ai database:
 
@@ -79,15 +80,7 @@ Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tra
 
  Password: _la password che avete inserito in PostgreSQL_
 
-
------------
-
-
-
-
-
--------------------------------------------------------------------------------------
-## 3. Suggerimenti
+## 4. Suggerimenti
 ### 3.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
