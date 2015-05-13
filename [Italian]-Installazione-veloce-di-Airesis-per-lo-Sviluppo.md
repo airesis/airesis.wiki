@@ -1,4 +1,4 @@
-Installare Airesis non è mai stato più facile. Nella fase di sviluppo è possibile apportare modifiche (grafiche o altro...) alla propria folk prima dell'utilizzo nella modalità produzione, oppure, supportare il team nello sviluppo del software.
+Installare Airesis non è mai stato più facile! Nella fase di sviluppo è possibile apportare modifiche (grafiche o altro...) alla propria folk prima dell'utilizzo nella modalità produzione, oppure, supportare il team nello sviluppo del software.
  
 _Questa guida è testata su **Ubuntu Desktop 14.04 64-bit** e **Ubuntu Desktop 15.04 64-bit** basata su **Airesis v. 4.2.0**._
 
@@ -49,6 +49,21 @@ Per avviarlo:
 
 Per chiudere Sidekiq utilizzare la macro `Ctrl+C` nel terminale in esecuzione.
 
+### 4. Configurare Airesis
+* Nel file `application.yml` sono inserite tutte le costanti di Airesis.
+Potete consultare questa guida dettagliata: [Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22) per configurarlo al meglio.
+
+* Nel file `database.yml è possibile modificare il nome utente e la password dei database di Airesis.
+
+**Attenzione:** le password dei database di Airesis devono coincidere con la password di PostgreSQL. 
+La password di default di PostgreSQL è `postgres`.
+
+Per cambiare la password di PostgreSQL si può utilizzare il comando:
+
+> sudo -u postgres psql -c "ALTER USER postgres with password 'postgres';"
+
+* Nel file `paypal.yml` è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
+
 ### 3. Strumenti
 
 Configurazione pgAdmin
@@ -64,32 +79,6 @@ Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tra
 
  Password: _la password che avete inserito in PostgreSQL_
 
-### 1.6 Installare Redis IO
-* E' indispensabile installare anche Redis IO. Il comando è il seguente:
-
-> sudo apt-get install redis-server
-
-
-
-### 2.2 Configurare l’applicazione
-* rinominare il file `database.example.yml` in `database.yml` 
-
-In questo file è possibile modificare il nome utente e la password dei database di Airesis.
-
-**Attenzione:** le password dei database di Airesis devono coincidere con le password di PostgreSQL installato precedentemente.
-
-* rinominare il file `application.example.yml` in `application.yml` 
-
-In questo file sono inserite le costanti necessarie per il funzionamento di Airesis.
-Potete consultare anche questa guida dettagliata: [Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
-
-* rinominare il file `paypal.example.yml` in `paypal.yml` 
-
-In questo file è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
-
-* configurare `config/initializer/constants.rb`
-
-È possibile modificare alcune costanti principali.
 
 -----------
 
