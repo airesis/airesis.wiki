@@ -1,11 +1,6 @@
-Questa guida spiega come configurare e installare Airesis su un proprio server.
-
-_La guida è basata su **Airesis v. 4.1.0.1** e farà riferimento ad una **VPS** basata su **Ubuntu Server 14.10 64-bit**  (una distribuzione Debian Based) e quindi alcuni comandi potrebbero essere diversi o non essere presenti in distribuzioni non derivate da debian._
-
-Installare Airesis non è mai stato più facile! Nella fase di sviluppo è possibile apportare modifiche (grafiche o altro...) alla propria folk prima dell'utilizzo nella modalità produzione, oppure, supportare il team nello sviluppo del software.
+Installare Airesis non è mai stato più facile! Con la modalità produzione il vostro Airesis è pronto per andare Online ed essere aperto al pubblico!
  
-_Questa guida è testata su **Ubuntu Server 14.10 64-bit** e basata su **Airesis v. 4.2.0**._
-
+_Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basata su **Airesis v. 4.2.0**._
 
 ## 1. Configurare la VPS
 ### 1.1 Creare un nuovo utente
@@ -66,7 +61,7 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
-### 1.3 [Facoltativo] Strumenti aggiuntivi
+## 2. 
 * Installare il terminale Tilda
 
 Il terminale di base di XFCE non vi permette di eseguire alcune funzioni (come copia e incolla).
