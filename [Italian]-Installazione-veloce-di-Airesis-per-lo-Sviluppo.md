@@ -15,9 +15,12 @@ _Questa guida è testata su **Ubuntu Desktop 14.04 64-bit** e **Ubuntu Desktop 1
 
 * L'ultimo passo è avviare i processi SOLR e Sidekiq attraverso una nuova istanza del terminale posizionato nella locazione di Airesis. Di seguito i comandi
 
+> \curl -sSL https://get.rvm.io | bash -s stable 
+
+> source ~/.rvm/scripts/rvm
+
 ### 2. Richiamare RVM
 Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi eseguire prima i due seguenti comandi
-
 
 * Comandi Airesis:
 Per avviarlo
@@ -39,11 +42,12 @@ Per fermarlo:
 
 > sidekiq
 
-Per chiudere Sidekiq basta premere contemporaneamente `Ctrl+C` nel terminale.
+Per chiudere Sidekiq utilizzare la macro `Ctrl+C` nel terminale in esecuzione.
 
+### 3. Strumenti
 
-### 1.5 Configurazione pgAdmin
-Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica.
+Configurazione pgAdmin
+Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica
 
 * Per la connessione ai database:
 
