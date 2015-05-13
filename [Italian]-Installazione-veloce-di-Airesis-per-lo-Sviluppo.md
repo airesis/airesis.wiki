@@ -50,10 +50,10 @@ Per avviarlo:
 Per chiudere Sidekiq utilizzare la macro `Ctrl+C` nel terminale in esecuzione.
 
 ### 4. Configurare Airesis
-* Nel file `application.yml` sono inserite tutte le costanti di Airesis.
+* Nel file `Airesis/config/application.yml` sono inserite tutte le costanti di Airesis.
 Potete consultare questa guida dettagliata: [Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22) per configurarlo al meglio.
 
-* Nel file `database.yml è possibile modificare il nome utente e la password dei database di Airesis.
+* Nel file `Airesis/config/database.yml è possibile modificare il nome utente e la password dei database di Airesis.
 
 **Attenzione:** le password dei database di Airesis devono coincidere con la password di PostgreSQL. 
 La password di default di PostgreSQL è `postgres`.
@@ -62,7 +62,7 @@ Per cambiare la password di PostgreSQL si può utilizzare il comando:
 
 > sudo -u postgres psql -c "ALTER USER postgres with password 'postgres';"
 
-* Nel file `paypal.yml` è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
+* Nel file `Airesis/config/paypal.yml` è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
 
 ### 3. Strumenti
 
