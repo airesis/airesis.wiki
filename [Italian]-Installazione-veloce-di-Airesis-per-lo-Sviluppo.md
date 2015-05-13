@@ -3,7 +3,7 @@ Installare Airesis non è mai stato più facile! Nella fase di sviluppo è possi
 _Questa guida è testata su **Ubuntu Desktop 14.04 64-bit** e **Ubuntu Desktop 15.04 64-bit** basata su **Airesis v. 4.2.0**._
 
 ### 1. Installazione
-* Scaricare lo script di installazione da [questo](http://www.enterprisedb.com/products-services-training/pgdownload) indirizzo.
+* Scaricare lo script di installazione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWTBnakx0c0VjaDQ/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando `chmod +x setup-dev_airesis4-IT.sh`
 
