@@ -9,7 +9,7 @@ _Questa guida è testata su **Ubuntu Desktop 14.04 64-bit** e **Ubuntu Desktop 1
 
 * Avviare lo script con il comando `sudo ./setup-dev_airesis4-IT.sh`.
 
-* Pazientare l'installazione durerà circa 30 minuti ed installarà tutti i requisiti necessari.
+* Pazientare l'installazione durerà circa 30 minuti ed installerà tutti i requisiti necessari.
 
 * Una volta che l'installazione sarà terminata l’applicazione sarà avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
