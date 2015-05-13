@@ -64,21 +64,29 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 ## 2. Installazione
 * Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-veloce-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
 
-* * Scaricare lo script di installazione in modalità sviluppo da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWTBnakx0c0VjaDQ/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità produzione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IUk9BRjNVT3NPWVk/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando `chmod +x setup-dev_airesis4-IT.sh`
 
 * Avviare lo script con il comando `sudo ./setup-dev_airesis4-IT.sh`.
 
-* Pazientare l'installazione durerà circa 30 minuti ed installarà tutti i requisiti necessari.
+* Pazientare l'installazione durerà circa 15 minuti ed installerà tutti i requisiti necessari.
 
+* Una volta che l'installazione sarà terminata, sarà necessario configurare i vostri certificati ssl, poiché Airesis utilizza il protocollo https.
 
+* Creare la vostra key pubblica ed il vostro certificato Web Server SSL per il vostro dominio. Potete ottenerne uno gratis attraverso [StartSSL](https://www.startssl.com/) 
 
-* Avviare Airesis in modalità Produzione sulla porta 80
+* Inserire tutti i file necessari nella cartella `Airesis/ssl`
 
-> rvmsudo rails s -p 80 -e production
+* Aprire il terminale ed avviare Airesis sulla porta 443 con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
-* I comandi per avviare SORL in modalità produzione sono
+**Attenzione:** sostituire `ssl.key` ed `ssl.crt` con con i nomi corretti della vostra key ed il vostro certificato.
+**Attenzione:** la porta standard per `https` è `443`.
+
+* A questo punto bisogna impostare l'URL redirect del vostro sito da `http` in `https`, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
+
+## 3. Comandi
+* Comandi SOLR (indicizzatore contenuti):
 
 Per avviarlo: 
 
@@ -88,15 +96,12 @@ Per fermarlo:
 
 > rvmsudo rake sunspot:solr:stop RAILS_ENV=production
 
-Attenzione: SOLR necessita di Java per avviarsi, se non è installato è possibile farlo con il comando `sudo apt-get install openjdk-8-jdk`
+* Comandi Sidekiq
 
-* Avviare Sidekiq in modalità produzione con il comando
+Per avviarlo: 
 
 > rvmsudo sidekiq -e production
 
--------------------------------------------------------------------------------------
-## 4. [Avviare Airesis in HTTPS con SSL](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-avviare-Airesis-in-HTTPS-con-SSL)
--------------------------------------------------------------------------------------
 ## 5. Suggerimenti
 ### 5.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
