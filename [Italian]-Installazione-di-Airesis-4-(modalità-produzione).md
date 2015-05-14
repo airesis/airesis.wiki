@@ -64,11 +64,11 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 ## 2. Installazione
 * Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-veloce-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
 
-* Scaricare lo script di installazione in modalità produzione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IUk9BRjNVT3NPWVk/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità produzione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IdlNtMllYRDRlN28/view?usp=sharing) indirizzo.
 
-* Concedere i permessi di esecuzione con il comando `chmod +x setup-prd_airesis4-IT.sh`
+* Concedere i permessi di esecuzione con il comando `chmod +x setup-prd_airesis4IT.sh`
 
-* Avviare lo script con il comando `sudo ./setup-prd_airesis4-IT.sh`.
+* Avviare lo script con il comando `sudo ./setup-prd_airesis4IT.sh`.
 
 * Pazientare l'installazione durerà circa 15 minuti ed installerà tutti i requisiti necessari.
 
