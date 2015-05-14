@@ -20,7 +20,7 @@ Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o
 
 > \curl -sSL https://get.rvm.io | bash -s stable 
 
-> source ~/.rvm/scripts/rvm
+> source $HOME/.rvm/scripts/rvm
 
 ### 3. Comandi
 * Comandi Airesis:
