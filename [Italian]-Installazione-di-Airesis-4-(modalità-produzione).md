@@ -85,7 +85,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * A questo punto bisogna impostare l'URL redirect del vostro sito da `http` in `https`, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
 
-### 3. Richiamare RVM
+## 3. Richiamare RVM
 Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi eseguire prima i due seguenti comandi
 
 > \curl -sSL https://get.rvm.io | bash -s stable 
