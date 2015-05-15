@@ -2,7 +2,22 @@ _Install Airesis has never been easier! In the development mode you can make cha
 
 _This guide is tested on **Ubuntu Desktop 14.10 64-bit** and **Ubuntu Desktop 15.04 64-bit**, and it is based on **Airesis v. 4.2.0.**._
 
-## 1. Configure Airesis requirements
+### 1. Installation
+* Download the installation script for development mode from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5ILVZfdld0eVk1djA/view?usp=sharing) address.
+
+* Grant execute permissions with command `chmod +x setup-dev_airesis4EN.sh`
+
+* Start the script with command `sudo ./setup-dev_airesis4EN.sh`
+
+* Be patient, the installation will last about 30 minutes and will install all the necessary requirements.
+
+* Once the installation is completed the application will be started and accessible at [http://localhost:3000](http://localhost:3000)
+
+* The last step is to start SOLR and Sidekiq processes through a new instance of the terminal positioned at the location of Airesis . The following commands:
+
+
+
+
 ### 1.1 Updating the environment with the command
 
 > sudo apt-get update && sudo apt-get upgrade
