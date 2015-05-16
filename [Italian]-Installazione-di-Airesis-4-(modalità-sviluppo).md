@@ -53,7 +53,7 @@ Per chiudere Sidekiq utilizzare la macro `Ctrl+C` nel terminale in esecuzione.
 * Nel file `Airesis/config/application.yml` sono inserite tutte le costanti di Airesis.
 Potete consultare questa guida dettagliata: [Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22) per configurarlo al meglio.
 
-* Nel file `Airesis/config/database.yml è possibile modificare il nome utente e la password dei database di Airesis.
+* Nel file `Airesis/config/database.yml` è possibile modificare il nome utente e la password dei database di Airesis.
 
 **Attenzione:** le password dei database di Airesis devono coincidere con la password di PostgreSQL. 
 La password di default di PostgreSQL è `postgres`.
