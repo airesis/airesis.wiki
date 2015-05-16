@@ -25,7 +25,7 @@ Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o
 ### 3. Comandi
 * Comandi Airesis:
 
-Per avviarlo
+Per avviarlo:
 
 > rails s
 
