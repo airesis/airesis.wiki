@@ -68,7 +68,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * Concedere i permessi di esecuzione con il comando `chmod +x setup-prd_airesis4IT.sh`
 
-* Avviare lo script con il comando `sudo ./setup-prd_airesis4IT.sh`.
+* Avviare lo script con il comando `sudo ./setup-prd_airesis4IT.sh`
 
 * Pazientare l'installazione durerà circa 15 minuti ed installerà tutti i requisiti necessari.
 
