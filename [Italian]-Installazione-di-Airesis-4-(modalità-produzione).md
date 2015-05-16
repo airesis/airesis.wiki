@@ -97,6 +97,9 @@ Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o
 ### 4. Comandi
 * Comandi Airesis:
 
+Per avviarlo:
+
+
 
 
 * Comandi SOLR (indicizzatore contenuti):
