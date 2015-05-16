@@ -3,7 +3,20 @@ Installare Airesis non è mai stato più facile! Con la modalità produzione il 
 _Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basata su **Airesis v. 4.2.0**._
 
 ## 1. Configurare la VPS
-**Attenzione** UTILIZZARE L'UTENTE ROOT DELLA VOSTA VPS
+###1.1 Creare un nuovo utente
+* Creare un nuovo utente con il comando
+
+> adduser nomeutente
+
+* Concedere i permessi sudo all'utente creato
+
+> sudo adduser nomeutente sudo
+
+* Disconnettere root
+
+> logout
+
+* Accedere con l'utente appena creato
 
 ### 1.2 Installare interfaccia grafica minimale
 Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi permette di poterla facilmente installare per poter gestire il database PostgresSQL da PgAdmin, o gestire più facilmente i file di Airesis.
