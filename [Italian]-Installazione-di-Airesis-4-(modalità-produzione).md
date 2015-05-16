@@ -62,7 +62,7 @@ Una volta scaricato e aperto il client x2go sul computer da cui si vuole acceder
 A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 ## 2. Installazione
-* Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-veloce-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
+* Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
 
 * Scaricare lo script di installazione in modalità produzione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IOWtmUlNpT2llbm8/view?usp=sharing) indirizzo.
 
