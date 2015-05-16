@@ -1,6 +1,6 @@
 Install Airesis has never been easier! With the production mode you are ready to go online and open to the public!
 
-_This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS **Airesis v. 4.1.0.1**, and will refer to **Airesis v. 4.1.0.1**._
+_This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS **Airesis v. 4.1.0.1**, and will refer to **Airesis v. 4.2.0**._
 
 ## 1. Configure your VPS
 ### 1.1 Create a new user
