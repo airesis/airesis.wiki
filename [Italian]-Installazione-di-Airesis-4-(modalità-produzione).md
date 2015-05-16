@@ -111,6 +111,7 @@ Per avviarlo:
 
 > rvmsudo sidekiq -e production
 
+-------------------------------------------------------------------------------------
 ## 5. Suggerimenti
 ### 5.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
