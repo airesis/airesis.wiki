@@ -81,7 +81,7 @@ Dopo averlo aperto utilizzare i seguenti dati per configurare la connessione
  Password: _la password che avete inserito in PostgreSQL_
 
 ## 6. Suggerimenti
-### 6.1 Ottenere permessi scrittura cartella Airesis
+### 6.1 Ottenere permessi di scrittura per Airesis
 Per poter ottenere i permessi di scrittura, e poter modificare le cartelle ed i file di Airesis utilizzare il seguente comando
 
 > sudo chmod -R 777 Airesis
