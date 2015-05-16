@@ -80,7 +80,7 @@ Now start and enter the password of your user to access the GUI.
 
 * Open terminal and start Airesis on port 443 with the command `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
-** Warning:** replace `ssl.key` and `ssl.crt` with the correct names of your ssl key and your ssl certificate.
+**Warning:** replace `ssl.key` and `ssl.crt` with the correct names of your ssl key and your ssl certificate.
 
 **Warning:** the standard port for `https` is `443`.
 
