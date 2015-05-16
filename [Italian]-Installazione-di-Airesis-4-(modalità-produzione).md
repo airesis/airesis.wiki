@@ -94,14 +94,7 @@ Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o
 
 > source $HOME/.rvm/scripts/rvm
 
-### 4. Comandi
-* Comandi Airesis:
-
-Per avviarlo:
-
-
-
-
+### 4. Comandi dei processi
 * Comandi SOLR (indicizzatore contenuti):
 
 Per avviarlo: 
