@@ -68,6 +68,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 * Aprire il terminale ed avviare Airesis sulla porta 443 con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
 **Attenzione:** sostituire `ssl.key` ed `ssl.crt` con con i nomi corretti della vostra key ed il vostro certificato.
+
 **Attenzione:** la porta standard per `https` è `443`.
 
 * A questo punto bisogna impostare l'URL redirect del vostro sito da `http` in `https`, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
