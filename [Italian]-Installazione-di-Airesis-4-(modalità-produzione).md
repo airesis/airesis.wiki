@@ -66,9 +66,13 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * Scaricare lo script di installazione in modalità produzione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IemtOejAwWm8tTVE/view?usp=sharing) indirizzo.
 
-* Concedere i permessi di esecuzione con il comando `chmod +x setup-prd_airesis4IT.sh`
+* Concedere i permessi di esecuzione con il comando
 
-* Avviare lo script con il comando `sudo ./setup-prd_airesis4IT.sh`
+> chmod +x setup-prd_airesis4IT.sh
+
+* Avviare lo script con il comando
+
+> sudo ./setup-prd_airesis4IT.sh
 
 * Pazientare l'installazione durerà circa 15 minuti ed installerà tutti i requisiti necessari.
 
