@@ -112,7 +112,12 @@ To start it:
 
 -------------------------------------------------------------------------------------
 ## 5. Tips
-### 5.1 Problem of Indexing content
+### 5.1 Cancel public assets
+To clear the public assets, use the following command
+
+> rvm rake assets:clobber
+
+### 5.2 Problem of Indexing content
 If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
 
 1.) Temporarily disable Sidekiq with `Ctrl+C`
@@ -121,8 +126,8 @@ If while using Airesis, you notice that your proposals, blogs, groups, are not p
 
 3.) Reactivated Sidekiq
 
-### 5.2 Problem opening the database in PgAdmin
+### 5.3 Problem opening the database in PgAdmin
 If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command `sudo service postgresql restart` 
 
-### 5.3 Startup problem Sidekiq in Redis
+### 5.4 Startup problem Sidekiq in Redis
 If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command `sudo service redis-server restart`
