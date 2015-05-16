@@ -89,12 +89,9 @@ Now start and enter the password of your user to access the GUI.
 * Finally start the sub-processes of Airesis using the same mode commands used in development mode.
 
 ### 2. Recall RVM
-Every time you use a new instance of terminal to start Airesis or its processes, run this two commands
+Every time you use a new instance of terminal to start Airesis or its processes, run this command
 
-> \curl -sSL https://get.rvm.io | bash -s stable 
-
-> source $HOME/.rvm/scripts/rvm
-
+> source /etc/profile.d/rvm.sh
 
 ### 4. Processes commands
 * SOLR Commands (indexer content):
