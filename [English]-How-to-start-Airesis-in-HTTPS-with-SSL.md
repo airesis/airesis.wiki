@@ -10,6 +10,9 @@
 
 **Warning:** the standard port for `https` is `443`.
 
-4.) Start SOLR and then start Sidekiq using traditional commands for production described in the base guide of Airesis installation.
+* Start SOLR and then start Sidekiq using traditional commands for production described in the base guide of Airesis installation.
 
-5.) At this point you have to set the URL redirect of your site from `http` to `https`, this can be done through the DNS of your domain. Or you can use the service [Cloudflare](https://www.cloudflare.com/) to use the URL Forwarding.
+* At this point you have to set the URL redirect of your site from `http` to `https`, this can be done through the DNS of your domain. Or you can use the service [Cloudflare](https://www.cloudflare.com/) to use the URL Forwarding.
+
+* Finally start the sub-processes of Airesis using the same mode commands used in development mode.
+
