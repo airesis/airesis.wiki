@@ -81,7 +81,12 @@ Dopo averlo aperto utilizzare i seguenti dati per configurare la connessione
  Password: _la password che avete inserito in PostgreSQL_
 
 ## 6. Suggerimenti
-### 6.1 Problema di indicizzazione contenuti
+### 6.1 Ottenere permessi scrittura cartella Airesis
+Per poter ottenere i permessi di scrittura, e poter modificare le cartelle ed i file di Airesis utilizzare il seguente comando
+
+> sudo chmod -R 777 Airesis
+
+### 6.2 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
@@ -90,8 +95,8 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
-### 6.2 Problema di apertura del database in PgAdmin
+### 6.3 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
 
-### 6.3 Problema di avvio Sidekiq in Redis
+### 6.4 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
