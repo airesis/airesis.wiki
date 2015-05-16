@@ -66,9 +66,13 @@ Now start and enter the password of your user to access the GUI.
 
 * Download the production installation script from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWkRUY1FJYzBfaVU/view?usp=sharing) address.
 
-* Grant execute permissions with command `chmod +x setup-prd_airesis4EN.sh`
+* Grant execute permissions with command
 
-* Start the script with command `sudo ./setup-prd_airesis4EN.sh`
+> chmod +x setup-prd_airesis4EN.sh
+
+* Start the script with command
+
+> sudo ./setup-prd_airesis4EN.sh
 
 * Be patient, the installation will last about 15 minutes and will install all the necessary requirements.
 
