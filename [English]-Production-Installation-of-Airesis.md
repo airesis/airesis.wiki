@@ -1,6 +1,6 @@
-This guide explains how to configure and install Airesis on its own server .
+Install Airesis has never been easier! With the production mode you are ready to go online and open to the public!
 
-_This guide is based on **Airesis v. 4.1.0.1** and will refer to an **VPS** based on **Ubuntu Server 14.10 64-bit** (a Debian Based distribution) and then some commands may be different or not be present in other distributions non-Debian._
+_This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS **Airesis v. 4.1.0.1**, and will refer to **Airesis v. 4.1.0.1**._
 
 ## 1. Configure your VPS
 ### 1.1 Create a new user
@@ -61,7 +61,36 @@ Once downloaded, open the x2go client on the computer from you want to access th
 
 Now start and enter the password of your user to access the GUI.
 
-### 1.3 [Optional] Additional Tools
+### 2 Installation
+* First of all you need to install and run Airesis in development mode. To do so follow [this](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Installation-of-Airesis-(development-mode)) guide.
+
+* Download the installation script of production mode from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5IdFdZQWk5cFBmWkE/view?usp=sharing) address.
+
+* Grant execute permissions with command `chmod +x setup-prd_airesis4EN.sh`
+
+* Start the script with command `sudo ./setup-prd_airesis4EN.sh`
+
+* Be patient, the installation will last about 15 minutes and will install all the necessary requirements.
+
+* Once the installation is finished, you will need to configure your ssl certificates, because Airesis using https.
+
+* Create your public key and your Web Server SSL certificate for your domain. You can get one free through [StartSSL](https://www.startssl.com/)
+
+* Enter all the necessary files in `Airesis/ssl` folder.
+
+* Open terminal and start Airesis on port 443 with the command `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
+
+**Warning:** replace _/Airesis/ssl/_ with the correct location of your key and your certificate.
+**Warning:** the standard port for `https` is `443`.
+
+* At this point you have to set the URL redirect of your site from `http` to `https`, this can be done through the DNS of your domain. Or you can use the service [Cloudflare](https://www.cloudflare.com/) to use the URL Forwarding.
+
+* Finally start the sub-processes of Airesis using the same mode commands used in development mode.
+
+
+
+
+
 * Install the Tilda terminal
 The base terminal of XFCE does not allow you to perform some functions (such as copy and paste).
 
