@@ -95,109 +95,23 @@ Every time you use a new instance of terminal to start Airesis or its processes,
 > source $HOME/.rvm/scripts/rvm
 
 
+### 4. Processes commands
+* SOLR Commands (indexer content):
 
-
-
-
-
-### 2.5 Recommended: pgAdmin
-With pgAdmin you can easily manage the PostgreSQL database of Airesis through the graphical interface .
-
-* To connect to the database:
-
- Name: _Airesis_
-
- Host: _localhost_
-
- Username: _postgres_
-
- Password: _ the password you entered in PostgreSQL_
-
-
-
-### 3.2 Configure the application
-* rename the file `database.example.yml` in `database.yml`
-
-In this file you can change the username and password of the database Airesis.
-
-**Warning:** database passwords of Airesis must match the password of PostgreSQL installed previously.
-
-* rename the file `application.example.yml` in `application.yml`
-
-In this file are inserted constants needed to run Airesis.
-You can also refer to this detailed guide: [How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-%22application.xml%22)
-
-* rename the file `paypal.example.yml` in `paypal.yml`
-
-In this file you can add the data for donations through PayPal.
-
-* configure `config/initializer/constants.rb`
-
-You can change some principal constants.
-
-### 3.3 Start Airesis in Production mode
-* Set the terminal in the location of the folder of your Airesis (Example. `cd Airesis`)
-
-* Install the Bundler with the command
-
-> gem install bundler
-
-* Install the packages _libpq-dev_ and _libqt4-dev_ _imagemagick_ with the command
-
-> sudo apt-get install libpq-dev libqt4-dev imagemagick
-
-* Install the gems you need with the command
-
-> DEBUG=1 bundle install 
-
-the operation will take a bit 'of time. Be patient.
-
-* Install the _airesis_production_ database
-
-> rake db:setup RAILS_ENV=production
-
-* Create folder _Airesis/private/elfinder_ with the command
-
-> mkdir -p private/elfinder
-
-* Compile the assets necessary for the production mode
-
-> rvmsudo rake assets:precompile RAILS_ENV=production
-
-the operation will take a bit'of time. Be patient.
-
-Warning: To recompile them a second time, you must first delete the old ones using the command `rvmsudo rake assets:clobber`.
-
-* Open the file Airesis/config/environments/production.rb and change so
-
-`config.serve_static_assets = true`
-
-* Start Airesis in production mode on port 80
-
-> rvmsudo rails s -p 80 -e production
-
-The application will now be launched and accessed at [http://localhost](http://localhost)
-
-To close Airesis just press simultaneously in the terminal `Ctrl+C`.
-
-* The commands to start SORL in production mode are
-
-To start:
+To start it:
 
 > rvmsudo rake sunspot:solr:start RAILS_ENV=production
 
-To turn it off:
+To stop it: 
 
 > rvmsudo rake sunspot:solr:stop RAILS_ENV=production
 
-Warning: SOLR requires Java to start , if it is not installed, you can do it with the command `sudo apt-get install openjdk-8-jdk`
+* Sidekiq Commands
 
-* Start Sidekiq in production mode with the command 
+To start it:
 
 > rvmsudo sidekiq -e production
 
--------------------------------------------------------------------------------------
-## 4. [Start Airesis in HTTPS with SSL](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-start-Airesis-in-HTTPS-with-SSL)
 -------------------------------------------------------------------------------------
 ## 5. Tips
 ### 5.1 Problem of Indexing content
