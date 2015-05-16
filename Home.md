@@ -36,8 +36,6 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to set up an administrator or moderator account](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-up-an-administrator-or-moderator-account)
 
-* [[English] How to start Airesis in HTTPS with SSL](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-start-Airesis-in-HTTPS-with-SSL)
-
 ### Italian
 
 * [[Italian] Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
