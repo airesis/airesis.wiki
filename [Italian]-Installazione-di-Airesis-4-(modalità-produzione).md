@@ -85,6 +85,8 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * A questo punto bisogna impostare l'URL redirect del vostro sito da `http` in `https`, ciò è possibile farlo attraverso i DNS del vostro dominio. Oppure è possibile utilizzare il servizio [Cloudflare](https://www.cloudflare.com/) per poter utilizzare l'URL Forwarding.
 
+* Infine avvia i sotto-processi di Airesis usando gli stessi comandi della modalità sviluppo riportati anche qui sotto.
+
 ## 3. Richiamare RVM
 Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi eseguire prima i due seguenti comandi
 
@@ -92,7 +94,11 @@ Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o
 
 > source $HOME/.rvm/scripts/rvm
 
-## 4. Comandi dei processi
+### 4. Comandi
+* Comandi Airesis:
+
+
+
 * Comandi SOLR (indicizzatore contenuti):
 
 Per avviarlo: 
