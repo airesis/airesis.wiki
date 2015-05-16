@@ -5,9 +5,13 @@ _This guide is tested on **Ubuntu Desktop 14.10 64-bit** and **Ubuntu Desktop 15
 ### 1. Installation
 * Download the installation script for development mode from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5IZnY3MzRPOXhiOE0/view?usp=sharing) address.
 
-* Grant execute permissions with command `chmod +x setup-dev_airesis4EN.sh`
+* Grant execute permissions with command
 
-* Start the script with command `sudo ./setup-dev_airesis4EN.sh`
+> chmod +x setup-dev_airesis4EN.sh
+
+* Start the script with command
+
+> sudo ./setup-dev_airesis4EN.sh
 
 * Be patient, the installation will last about 30 minutes and will install all the necessary requirements.
 
