@@ -64,7 +64,7 @@ Per cambiare la password di PostgreSQL si può utilizzare il comando:
 
 * Nel file `Airesis/config/paypal.yml` è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
 
-### 3. Strumento pgAdmin
+### 5. Strumento pgAdmin
 Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica. 
 pgAdmin è già stato installato precedentemente con Airesis.
 
@@ -80,8 +80,8 @@ Dopo averlo aperto utilizzare i seguenti dati per configurare la connessione
 
  Password: _la password che avete inserito in PostgreSQL_
 
-## 4. Suggerimenti
-### 3.1 Problema di indicizzazione contenuti
+## 6. Suggerimenti
+### 6.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
@@ -90,8 +90,8 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
-### 3.2 Problema di apertura del database in PgAdmin
+### 6.2 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
 
-### 3.3 Problema di avvio Sidekiq in Redis
+### 6.3 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
