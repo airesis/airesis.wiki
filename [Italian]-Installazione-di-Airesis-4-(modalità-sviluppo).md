@@ -5,9 +5,13 @@ _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit** e **Ubuntu Desktop 1
 ### 1. Installazione
 * Scaricare lo script di installazione in modalità sviluppo da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IQXc1cDlHZHJKZHM/view?usp=sharing) indirizzo.
 
-* Concedere i permessi di esecuzione con il comando `chmod +x setup-dev_airesis4IT.sh`
+* Concedere i permessi di esecuzione con il comando
 
-* Avviare lo script con il comando `sudo ./setup-dev_airesis4IT.sh`
+> chmod +x setup-dev_airesis4IT.sh
+
+* Avviare lo script con il comando
+
+> sudo ./setup-dev_airesis4IT.sh
 
 * Pazientare l'installazione durerà circa 30 minuti ed installerà tutti i requisiti necessari.
 
