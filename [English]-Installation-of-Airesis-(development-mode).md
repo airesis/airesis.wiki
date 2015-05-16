@@ -3,7 +3,7 @@ _Install Airesis has never been easier! In the development mode you can make cha
 _This guide is tested on **Ubuntu Desktop 14.10 64-bit** and **Ubuntu Desktop 15.04 64-bit**, and it is based on **Airesis v. 4.2.0**._
 
 ### 1. Installation
-* Download the installation script for development mode from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5ILVZfdld0eVk1djA/view?usp=sharing) address.
+* Download the installation script for development mode from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5ITHVGMC1uNmpObDA/view?usp=sharing) address.
 
 * Grant execute permissions with command `chmod +x setup-dev_airesis4EN.sh`
 
