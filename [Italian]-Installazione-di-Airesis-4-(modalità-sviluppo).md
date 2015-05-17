@@ -3,7 +3,7 @@ Installare Airesis non è mai stato più facile! Nella modalità sviluppo è pos
 _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit** e **Ubuntu Desktop 15.04 64-bit**, ed è basata su **Airesis v. 4.2.0**._
 
 ### 1. Installazione
-* Scaricare lo script di installazione in modalità sviluppo da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IQzJOYnREMUd4eU0/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità sviluppo da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5Ic0Vfa3RySFB5WXM/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando
 
