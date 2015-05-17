@@ -131,12 +131,18 @@ If while using Airesis, you notice that your proposals, blogs, groups, are not p
 
 1.) Temporarily disable Sidekiq with `Ctrl+C`
 
-2.) In a new terminal from the Airesis issue folder use the command `rvmsudo rake sunspot:solr:reindex RAILS_ENV=production`
+2.) In a new terminal from the Airesis issue folder use the command
+
+> rvmsudo rake sunspot:solr:reindex RAILS_ENV=production
 
 3.) Reactivated Sidekiq
 
 ### 5.4 Problem opening the database in PgAdmin
-If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command `sudo service postgresql restart` 
+If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command
+
+> sudo service postgresql restart
 
 ### 5.5 Startup problem Sidekiq in Redis
-If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command `sudo service redis-server restart`
+If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command
+
+> sudo service redis-server restart
