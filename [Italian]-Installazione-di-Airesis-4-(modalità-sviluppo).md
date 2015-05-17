@@ -95,12 +95,18 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
 
-2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando `rake sunspot:solr:reindex`
+2.) In una nuovo terminale dalla cartella di Airesis lanciare il comando
+
+> rake sunspot:solr:reindex
 
 3.) Riattivate Sidekiq
 
 ### 6.3 Problema di apertura del database in PgAdmin
-Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando `sudo service postgresql restart` 
+Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando 
+
+> sudo service postgresql restart
 
 ### 6.4 Problema di avvio Sidekiq in Redis
-Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando `sudo service redis-server restart`
+Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando 
+
+> sudo service redis-server restart
