@@ -28,13 +28,13 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-%22application.xml%22)
 
-* [[English] Configure the Geocoding service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
-
 * [[English] How to set the default language](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-the-default-language)
 
 * [[English] How to configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
 
 * [[English] How to configure the email server using Gmail](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
+
+* [[English] Configure the Geocoding service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
 
 * [[English] How to block users](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-block-users)
 
@@ -45,13 +45,13 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[Italian] Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
 
-* [[Italian] Configurare il servizio di Geocoding](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurare-il-servizio-di-Geocoding)
-
 * [[Italian] Come impostare la lingua predefinita](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-la-lingua-predefinita)
 
 * [[Italian] Come configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
 
 * [[Italian] Come configurare il server email usando Gmail](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
+
+* [[Italian] Configurare il servizio di Geocoding](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurare-il-servizio-di-Geocoding)
 
 * [[Italian] Come bloccare gli utenti](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-bloccare-gli-utenti)
 
