@@ -4,7 +4,7 @@
 * [[Italian] Wiki di Airesis](http://wiki.airesis.eu/doku.php?id=it:start)
 
 # 2. Installation Instructions
-Here is the complete guide to install Airesis in the local environment. It is divided into sections so you can install modules when you need it.
+Here is the complete guide to install Airesis in local or on a VPS. It is divided into sections so you can install modules when you need it.
 
 This guide allows, if followed step by step, to completely install Airesis on a Linux system with Debian (example Ubuntu) without difficulty, but the steps are the same also in the Windows environment. Airesis is a standard RubyOnRails application.
 
