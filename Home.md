@@ -36,6 +36,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to configure the email server using Gmail](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
+* [[English] How to block users](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-block-users)
+
 
 ### Italian
 
