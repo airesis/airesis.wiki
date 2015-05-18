@@ -24,6 +24,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 ### English
 
+* [[English] How to set up an administrator or moderator account](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-up-an-administrator-or-moderator-account)
+
 * [[English] How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-%22application.xml%22)
 
 * [[English] Configure the Geocoding service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
@@ -34,9 +36,10 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to configure the email server using Gmail](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
-* [[English] How to set up an administrator or moderator account](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-set-up-an-administrator-or-moderator-account)
 
 ### Italian
+
+* [[Italian] Come impostare un account amministratore o moderatore](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-un-account-amministratore-o-moderatore)
 
 * [[Italian] Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
 
@@ -48,7 +51,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[Italian] Come configurare il server email usando Gmail](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
 
-* [[Italian] Come impostare un account amministratore o moderatore](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-un-account-amministratore-o-moderatore)
+* [[Italian] Come bloccare gli utenti](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-bloccare-gli-utenti)
+
 
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
