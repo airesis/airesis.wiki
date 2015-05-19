@@ -64,7 +64,7 @@ Now start and enter the password of your user to access the GUI.
 ### 2. Installation
 * First of all you need to install and run Airesis in development mode. To do so follow [this](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Installation-of-Airesis-(development-mode)) guide.
 
-* Download the production installation script from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5Ic2JUVS0tQ1BLdGM/view?usp=sharing) address.
+* Download the production installation script from [this](https://drive.google.com/file/d/0B9GQUJ2Qzr5IRUphNVRFd1IzMnc/view?usp=sharing) address.
 
 * Grant execute permissions with command
 
