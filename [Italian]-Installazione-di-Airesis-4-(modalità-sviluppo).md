@@ -20,11 +20,9 @@ _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit** e **Ubuntu Desktop 1
 * L'ultimo passo è avviare i processi SOLR e Sidekiq attraverso una nuova istanza del terminale posizionato nella locazione di Airesis. Di seguito i comandi:
 
 ### 2. Richiamare RVM
-Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi eseguire prima i due seguenti comandi
+Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi eseguire prima questo comando
 
-> \curl -sSL https://get.rvm.io | bash -s stable 
-
-> source $HOME/.rvm/scripts/rvm
+> source /etc/profile.d/rvm.sh
 
 ### 3. Comandi
 * Comandi Airesis:
