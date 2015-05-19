@@ -20,11 +20,9 @@ _This guide is tested on **Ubuntu Desktop 14.10 64-bit** and **Ubuntu Desktop 15
 * The last step is to start SOLR and Sidekiq processes through a new instance of the terminal positioned at the location of Airesis . The following commands:
 
 ### 2. Recall RVM
-Every time you use a new instance of terminal to start Airesis or its processes, run this two commands
+Every time you use a new instance of terminal to start Airesis or its processes, run this command
 
-> \curl -sSL https://get.rvm.io | bash -s stable 
-
-> source $HOME/.rvm/scripts/rvm
+> source /etc/profile.d/rvm.sh
 
 ### 3. Commands
 * Airesis commands:
