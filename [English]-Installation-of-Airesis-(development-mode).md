@@ -84,12 +84,7 @@ After opening it, use the following information to set up the connection
 
 -------------------------------------------------------------------------------------
 ## 6. Tips
-### 6.1 Obtain permission of Airesis folder
-In order to get write permissions to edit Airesis folders and files, use the following command
-
-> sudo chmod -R 777 Airesis
-
-### 6.2 Problem of Indexing content
+### 6.1 Problem of Indexing content
 If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
 
 1.) Temporarily disable Sidekiq with `Ctrl+C`
@@ -100,12 +95,12 @@ If while using Airesis, you notice that your proposals, blogs, groups, are not p
 
 3.) Reactivated Sidekiq
 
-### 6.3 Problem opening the database in PgAdmin
+### 6.2 Problem opening the database in PgAdmin
 If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command
 
 > sudo service postgresql restart
 
-### 6.4 Startup problem Sidekiq in Redis
+### 6.3 Startup problem Sidekiq in Redis
 If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command
 
 > sudo service redis-server restart
