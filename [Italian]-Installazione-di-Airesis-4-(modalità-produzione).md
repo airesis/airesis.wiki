@@ -64,7 +64,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 ## 2. Installazione
 * Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
 
-* Scaricare lo script di installazione in modalità produzione da [questo](https://drive.google.com/file/d/0B9GQUJ2Qzr5IeTVaYVdPR3g3R0U/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità produzione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWmpkM05EMS1CaXc/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando
 
