@@ -64,7 +64,7 @@ Now start and enter the password of your user to access the GUI.
 ### 2. Installation
 * First of all you need to install and run Airesis in development mode. To do so follow [this](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Installation-of-Airesis-(development-mode)) guide.
 
-* Download the production installation script from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IR3BaVlpaY2UzcU0/view?usp=sharing) address.
+* Download the production installation script from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5Ic2hNUjFjNGkzUUk/view?usp=sharing) address.
 
 * Grant execute permissions with command
 
@@ -116,17 +116,12 @@ To start it:
 
 -------------------------------------------------------------------------------------
 ## 5. Tips
-### 5.1 Obtain permission of Airesis folder
-In order to get write permissions to edit Airesis folders and files, use the following command
-
-> sudo chmod -R 777 Airesis
-
-### 5.2 Cancel public assets
+### 5.1 Cancel public assets
 To clear the public assets, use the following command
 
 > rvm rake assets:clobber
 
-### 5.3 Problem of Indexing content
+### 5.2 Problem of Indexing content
 If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
 
 1.) Temporarily disable Sidekiq with `Ctrl+C`
@@ -137,12 +132,12 @@ If while using Airesis, you notice that your proposals, blogs, groups, are not p
 
 3.) Reactivated Sidekiq
 
-### 5.4 Problem opening the database in PgAdmin
+### 5.3 Problem opening the database in PgAdmin
 If you can not access the Airesis database from PgAdmin, just restart PostgreSQL with the command
 
 > sudo service postgresql restart
 
-### 5.5 Startup problem Sidekiq in Redis
+### 5.4 Startup problem Sidekiq in Redis
 If you can not boot Sidekiq because the Redis server is already started, simply restart it with the command
 
 > sudo service redis-server restart
