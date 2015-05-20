@@ -64,7 +64,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 ## 2. Installazione
 * Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
 
-* Scaricare lo script di installazione in modalità produzione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IWmpkM05EMS1CaXc/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità produzione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IY0U3aGtrclppb0E/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando
 
@@ -116,17 +116,12 @@ Per avviarlo:
 
 -------------------------------------------------------------------------------------
 ## 5. Suggerimenti
-### 5.1 Ottenere permessi di scrittura per Airesis
-Per poter ottenere i permessi di scrittura, e poter modificare le cartelle ed i file di Airesis utilizzare il seguente comando
-
-> sudo chmod -R 777 Airesis
-
-### 5.2 Cancellare assets pubblici
+### 5.1 Cancellare assets pubblici
 Per cancellare gli assets pubblici, utilizzare il seguente comando
 
 > rvm rake assets:clobber
 
-### 5.3 Problema di indicizzazione contenuti
+### 5.2 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
@@ -137,12 +132,12 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
-### 5.4 Problema di apertura del database in PgAdmin
+### 5.3 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando 
 
 > sudo service postgresql restart
 
-### 5.5 Problema di avvio Sidekiq in Redis
+### 5.4 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando 
 
 > sudo service redis-server restart
