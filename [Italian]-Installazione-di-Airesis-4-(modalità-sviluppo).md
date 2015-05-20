@@ -3,7 +3,7 @@ Installare Airesis non è mai stato più facile! Nella modalità sviluppo è pos
 _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit** e **Ubuntu Desktop 15.04 64-bit**, ed è basata su **Airesis v. 4.2.0**._
 
 ### 1. Installazione
-* Scaricare lo script di installazione in modalità sviluppo da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IRC1kcWEtRHJ4dEU/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità sviluppo da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IR3NXN3E5Zk85RGc/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando
 
@@ -83,12 +83,7 @@ Dopo averlo aperto utilizzare i seguenti dati per configurare la connessione
  Password: _la password che avete inserito in PostgreSQL_
 
 ## 6. Suggerimenti
-### 6.1 Ottenere permessi di scrittura per Airesis
-Per poter ottenere i permessi di scrittura, e poter modificare le cartelle ed i file di Airesis utilizzare il seguente comando
-
-> sudo chmod -R 777 Airesis
-
-### 6.2 Problema di indicizzazione contenuti
+### 6.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
@@ -99,12 +94,12 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
-### 6.3 Problema di apertura del database in PgAdmin
+### 6.2 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando 
 
 > sudo service postgresql restart
 
-### 6.4 Problema di avvio Sidekiq in Redis
+### 6.3 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando 
 
 > sudo service redis-server restart
