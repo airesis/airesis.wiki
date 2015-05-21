@@ -119,7 +119,7 @@ Per avviarlo:
 ### 5.1 Cancellare assets pubblici
 Per cancellare gli assets pubblici, utilizzare il seguente comando
 
-> rvm rake assets:clobber
+> rvmsudo rake assets:clobber
 
 ### 5.2 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
