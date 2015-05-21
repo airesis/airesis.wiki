@@ -119,7 +119,7 @@ To start it:
 ### 5.1 Cancel public assets
 To clear the public assets, use the following command
 
-> rvm rake assets:clobber
+> rvmsudo rake assets:clobber
 
 ### 5.2 Problem of Indexing content
 If while using Airesis, you notice that your proposals, blogs, groups, are not properly indexed in their respective categories, proceed as follows
