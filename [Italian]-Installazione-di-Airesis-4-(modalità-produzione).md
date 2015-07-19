@@ -82,7 +82,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 
 * Inserire tutti i file necessari nella cartella `Airesis/ssl`
 
-* Aprire il terminale ed avviare Airesis sulla porta 443 con il comando `rvmsudo thin start -p 443 --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
+* Aprire il terminale ed avviare Airesis sulla porta 443 con il comando `rvmsudo thin -p 443 -P ~/Airesis/tmp/pids/thin.pid -l ~/Airesis/log/thin.log -d start --ssl --ssl-disable-verify --ssl-key-file ~/Airesis/ssl/ssl.key --ssl-cert-file ~/Airesis/ssl/ssl.crt -e production`
 
 **Attenzione:** sostituire `ssl.key` ed `ssl.crt` con con i nomi corretti della vostra key ed il vostro certificato.
 
