@@ -95,7 +95,7 @@ Now start and enter the password of your user to access the GUI.
 ### 2. Recall RVM
 Every time you use a new instance of terminal to start Airesis or its processes, run this command first
 
-> source /etc/profile.d/rvm.sh
+> source "$HOME/.rvm/scripts/rvm"
 
 ### 4. Processes commands
 * SOLR Commands (indexer content):
