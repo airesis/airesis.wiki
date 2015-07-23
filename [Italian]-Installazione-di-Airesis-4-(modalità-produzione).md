@@ -112,7 +112,7 @@ Per fermarlo:
 
 Per avviarlo: 
 
-> rvmsudo sidekiq -e production
+> rvmsudo bundle exec sidekiq -d -L log/sidekiq.log -C config/sidekiq.yml -e production
 
 -------------------------------------------------------------------------------------
 ## 5. Suggerimenti
