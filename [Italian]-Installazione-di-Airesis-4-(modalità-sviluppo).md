@@ -22,7 +22,7 @@ _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit** e **Ubuntu Desktop 1
 ### 2. Richiamare RVM
 Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi eseguire prima questo comando
 
-> source /etc/profile.d/rvm.sh
+> source "$HOME/.rvm/scripts/rvm"
 
 ### 3. Comandi
 * Comandi Airesis:
