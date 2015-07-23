@@ -95,7 +95,7 @@ A questo punto avviare ed inserire la password del vostro utente per accedere.
 ## 3. Richiamare RVM
 Ogni volta che si utilizza una nuova istanza del terminale per avviare Airesis o i suoi processi, eseguire prima il seguente comando
 
-> source /etc/profile.d/rvm.sh
+> source "$HOME/.rvm/scripts/rvm"
 
 ### 4. Comandi dei processi
 * Comandi SOLR (indicizzatore contenuti):
