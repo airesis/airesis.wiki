@@ -22,7 +22,7 @@ _This guide is tested on **Ubuntu Desktop 14.10 64-bit** and **Ubuntu Desktop 15
 ### 2. Recall RVM
 Every time you use a new instance of terminal to start Airesis or its processes, run this command first
 
-> source /etc/profile.d/rvm.sh
+> source "$HOME/.rvm/scripts/rvm"
 
 ### 3. Commands
 * Airesis commands:
