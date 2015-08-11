@@ -17,7 +17,7 @@ _This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to
 
 * Access with the newly created user
 
-### 2. Installation
+## 2. Installation
 * Download the production installation script from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IeUkwMks1R19sSWM/view?usp=sharing) address.
 
 * Grant execute permissions with command
@@ -46,12 +46,12 @@ _This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to
 
 * Finally start the sub-processes of Airesis using the same mode commands used in development mode.
 
-### 2. Recall RVM
+## 3. Recall RVM
 Every time you use a new instance of terminal to start Airesis or its processes, run this command first
 
 > source "$HOME/.rvm/scripts/rvm"
 
-### 4. Processes commands
+## 4. Processes commands
 * SOLR Commands (indexer content):
 
 To start it:
