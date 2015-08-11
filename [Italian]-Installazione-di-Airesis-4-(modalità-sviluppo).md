@@ -7,11 +7,11 @@ _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit**, ed è basata su **A
 
 * Concedere i permessi di esecuzione con il comando
 
-> chmod +x setup-dev_airesis4IT.sh
+> chmod +x install-dev_airesis.sh
 
 * Avviare lo script con il comando
 
-> sudo ./setup-dev_airesis4IT.sh
+> sudo ./install-dev_airesis.sh
 
 * Pazientare l'installazione durerà circa 30 minuti ed installerà tutti i requisiti necessari.
 
