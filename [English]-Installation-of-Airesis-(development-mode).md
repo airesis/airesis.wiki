@@ -7,11 +7,11 @@ _This guide is tested on **Ubuntu Desktop 14.10 64-bit**, and it is based on **A
 
 * Grant execute permissions with command
 
-> chmod +x setup-dev_airesis4EN.sh
+> chmod +x install-dev_airesis.sh
 
 * Start the script with command
 
-> sudo ./setup-dev_airesis4EN.sh
+> sudo ./install-dev_airesis.sh
 
 * Be patient, the installation will last about 30 minutes and will install all the necessary requirements.
 
@@ -63,8 +63,6 @@ The PostgreSQL default password is `postgres`.
 To change the PostgreSQL password you can use this command:
 
 > sudo -u postgres psql -c "ALTER USER postgres with password 'postgres';"
-
-In `Airesis/config/paypal.yml` file, you can add data for donations through the PayPal service.
 
 ### 5 Recommended: pgAdmin
 With pgAdmin you can easily manage the PostgreSQL database of Airesis through a graphical interface.
