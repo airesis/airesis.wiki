@@ -64,6 +64,7 @@ Per cambiare la password di PostgreSQL si può utilizzare il comando:
 
 > sudo -u postgres psql -c "ALTER USER postgres with password 'postgres';"
 
+-------------------------------------------------------------------------------------
 ## 5. Suggerimenti
 ### 5.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
@@ -76,7 +77,6 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
--------------------------------------------------------------------------------------
 ### 5.2 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando 
 
