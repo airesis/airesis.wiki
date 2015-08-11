@@ -1,9 +1,9 @@
 _Install Airesis has never been easier! In the development mode you can make changes (graphic or otherwise ...) to your folk before use it in production mode, or support the team in software development._ 
 
-_This guide is tested on **Ubuntu Desktop 14.10 64-bit** and **Ubuntu Desktop 15.04 64-bit**, and it is based on **Airesis v. 4.2.0**._
+_This guide is tested on **Ubuntu Desktop 14.10 64-bit**, and it is based on **Airesis v. 4.2.3**._
 
 ### 1. Installation
-* Download the installation script for development mode from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IRkVmMWQ2Vkc0a0k/view?usp=sharing) address.
+* Download the installation script for development mode from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IOUs3V2s4NDZRYWs/view?usp=sharing) address.
 
 * Grant execute permissions with command
 
