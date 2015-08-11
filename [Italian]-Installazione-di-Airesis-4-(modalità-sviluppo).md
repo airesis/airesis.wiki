@@ -76,6 +76,7 @@ Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, 
 
 3.) Riattivate Sidekiq
 
+-------------------------------------------------------------------------------------
 ### 6.2 Problema di apertura del database in PgAdmin
 Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riavviare PostgreSQL con il comando 
 
