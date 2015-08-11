@@ -64,8 +64,6 @@ Per cambiare la password di PostgreSQL si può utilizzare il comando:
 
 > sudo -u postgres psql -c "ALTER USER postgres with password 'postgres';"
 
-* Nel file `Airesis/config/paypal.yml` è possibile aggiungere i dati per le donazioni attraverso il servizio PayPal.
-
 ### 5. Strumento pgAdmin
 Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica. 
 pgAdmin è già stato installato precedentemente con Airesis.
