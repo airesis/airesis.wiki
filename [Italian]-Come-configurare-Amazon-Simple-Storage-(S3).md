@@ -1,4 +1,4 @@
-1. Recarsi alla pagina: [http://aws.amazon.com/s3/](http://aws.amazon.com/s3/) e registrare un nuovo account inserendo tutti i dati.
+1. Recarsi alla pagina: [http://aws.amazon.com/s3/](http://aws.amazon.com/s3/) e registrare un nuovo account inserendo tutti i dati oppure accedi se ne possiedi già uno.
 
 2. Dopo aver correttamente registrato l'account recarsi nella Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home)
 
