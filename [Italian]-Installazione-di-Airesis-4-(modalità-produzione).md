@@ -22,11 +22,11 @@ _Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basat
 
 * Concedere i permessi di esecuzione con il comando
 
-> chmod +x setup-prd_airesis4IT.sh
+> chmod +x install-prd_airesis.sh
 
 * Avviare lo script con il comando
 
-> sudo ./setup-prd_airesis4IT.sh
+> sudo ./install-prd_airesis.sh
 
 * Pazientare l'installazione durerà circa 15 minuti ed installerà tutti i requisiti necessari.
 
