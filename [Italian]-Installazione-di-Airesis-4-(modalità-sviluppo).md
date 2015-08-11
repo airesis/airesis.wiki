@@ -64,24 +64,8 @@ Per cambiare la password di PostgreSQL si può utilizzare il comando:
 
 > sudo -u postgres psql -c "ALTER USER postgres with password 'postgres';"
 
-### 5. Strumento pgAdmin
-Con pgAdmin è possibile gestire facilmente i database PostgreSQL di Airesis tramite l'interfaccia grafica. 
-pgAdmin è già stato installato precedentemente con Airesis.
-
-Dopo averlo aperto utilizzare i seguenti dati per configurare la connessione
-
-* Per la connessione ai database:
-
- Nome: _Airesis_
-
- Host: _localhost_
-
- Username: _postgres_
-
- Password: _la password che avete inserito in PostgreSQL_
-
-## 6. Suggerimenti
-### 6.1 Problema di indicizzazione contenuti
+## 5. Suggerimenti
+### 5.1 Problema di indicizzazione contenuti
 Se durante l'utilizzo di Airesis, notate che le vostre proposte, blogs, gruppi, non vengono correttamente indicizzati nelle rispettive categorie procedete in questo modo
 
 1.) Disattivare momentaneamente Sidekiq con `Ctrl+C`
@@ -97,7 +81,7 @@ Se non riuscite ad accedere ai database di Airesis tramite PgAdmin vi basta riav
 
 > sudo service postgresql restart
 
-### 6.3 Problema di avvio Sidekiq in Redis
+### 5.3 Problema di avvio Sidekiq in Redis
 Se non riuscite ad avviare Sidekiq poiché il server Redis risulta già avviato, vi basta riavviarlo con il comando 
 
 > sudo service redis-server restart
