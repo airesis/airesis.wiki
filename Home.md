@@ -51,6 +51,8 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[Italian] Come configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
 
+* [[Italian] Come configurare Amazon CloudFront](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-CloudFront)
+
 * [[Italian] Come configurare il server email usando Gmail](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
 
 * [[Italian] Configurare il servizio di Geocoding](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurare-il-servizio-di-Geocoding)
