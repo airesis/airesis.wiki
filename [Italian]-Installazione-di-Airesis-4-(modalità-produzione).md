@@ -1,9 +1,8 @@
 Installare Airesis non è mai stato più facile! Con la modalità produzione il vostro Airesis è pronto per andare Online ed essere aperto al pubblico!
  
-_Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basata su **Airesis v. 4.2.0**._
+_Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basata su **Airesis v. 4.2.3**._
 
 ## 1. Configurare la VPS
-###1.1 Creare un nuovo utente
 * Creare un nuovo utente con il comando
 
 > adduser nomeutente
@@ -18,52 +17,7 @@ _Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basat
 
 * Accedere con l'utente appena creato
 
-### 1.2 Installare interfaccia grafica minimale
-Alcune VPS non hanno l'interfaccia grafica installata. Questo passaggio vi permette di poterla facilmente installare per poter gestire il database PostgresSQL da PgAdmin, o gestire più facilmente i file di Airesis.
-
-* Aggiornare Ubuntu Server
-
-> sudo apt-get update && sudo apt-get upgrade
-
-* Installare x2go server
-
-> sudo apt-get install software-properties-common
-
-> sudo apt-add-repository ppa:x2go/stable
-
-Premete `Invio` per aggiungere la repository.
-
-> sudo apt-get update 
-
-> sudo apt-get install x2goserver x2goserver-xsession
-
-* Installare interfaccia grafica minimale
-
-> sudo apt-get install xfce4
-
-* Riavviare il server
-
-> sudo reboot
-
-A questo punto, il server VPS è accessibile da interfaccia grafica.
-
-* Configurare x2go client sul computer
-
-Una volta scaricato e aperto il client x2go sul computer da cui si vuole accedere al server, creare una nuova sessione e configurare in questo modo
-
-`host: indirizzo del server`
-
-`login: nome utente`
-
-`porta SSH: 22`
-
-`session type: XFCE`
-
-A questo punto avviare ed inserire la password del vostro utente per accedere.
-
 ## 2. Installazione
-* Prima di tutto è necessario installare ed eseguire un primo avvio di Airesis in modalità sviluppo. Per farlo seguire [questa](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Installazione-di-Airesis-4-(modalit%C3%A0-sviluppo)) guida.
-
 * Scaricare lo script di installazione in modalità produzione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IQ1FOT1BWNnA1OHM/view?usp=sharing) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando
