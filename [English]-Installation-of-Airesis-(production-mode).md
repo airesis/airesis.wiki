@@ -18,15 +18,15 @@ _This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to
 * Access with the newly created user
 
 ### 2. Installation
-* Download the production installation script from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IY0JQX2lwTHNqMEU/view?usp=sharing) address.
+* Download the production installation script from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IeUkwMks1R19sSWM/view?usp=sharing) address.
 
 * Grant execute permissions with command
 
-> chmod +x setup-prd_airesis4EN.sh
+> chmod +x install-prd_airesis.sh
 
 * Start the script with command
 
-> sudo ./setup-prd_airesis4EN.sh
+> sudo ./install-prd_airesis.sh
 
 * Be patient, the installation will last about 15 minutes and will install all the necessary requirements.
 
