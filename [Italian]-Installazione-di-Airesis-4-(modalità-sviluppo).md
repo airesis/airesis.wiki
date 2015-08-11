@@ -13,7 +13,7 @@ _Questa guida è testata su **Ubuntu Desktop 14.10 64-bit**, ed è basata su **A
 
 > sudo ./install-dev_airesis.sh
 
-* Pazientare l'installazione durerà circa 30 minuti ed installerà tutti i requisiti necessari.
+* Pazientare l'installazione durerà circa 15 minuti ed installerà tutti i requisiti necessari.
 
 * Una volta che l'installazione sarà terminata l’applicazione sarà avviata e raggiungibile all'indirizzo [http://localhost:3000/?l=it-IT](http://localhost:3000/?l=it-IT). 
 
