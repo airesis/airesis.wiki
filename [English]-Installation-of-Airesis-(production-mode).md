@@ -18,8 +18,6 @@ _This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to
 * Access with the newly created user
 
 ### 2. Installation
-* First of all you need to install and run Airesis in development mode. To do so follow [this](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Installation-of-Airesis-(development-mode)) guide.
-
 * Download the production installation script from [THIS](https://drive.google.com/file/d/0B9GQUJ2Qzr5IY0JQX2lwTHNqMEU/view?usp=sharing) address.
 
 * Grant execute permissions with command
