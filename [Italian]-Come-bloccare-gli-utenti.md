@@ -1,6 +1,6 @@
 Questa guida spiega come bloccare gli utenti che violano le Condizioni o la Privacy.
 
-1.) Accedere al `Pannello di Amministrazione`
+1.) Accedere al `Pannello di Amministrazione`.
 
 2.) In basso nella schermata `Lock users` inserire l'indirizzo email dell'account che volete bloccare e successivamente premere `Vai`. 
 
