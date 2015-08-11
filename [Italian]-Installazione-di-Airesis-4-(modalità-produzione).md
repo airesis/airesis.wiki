@@ -18,7 +18,7 @@ _Questa guida è testata su una VPS con **Ubuntu Server 14.10 64-bit**, ed basat
 * Accedere con l'utente appena creato
 
 ## 2. Installazione
-* Scaricare lo script di installazione in modalità produzione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IQ1FOT1BWNnA1OHM/view?usp=sharing) indirizzo.
+* Scaricare lo script di installazione in modalità produzione da [QUESTO](https://drive.google.com/file/d/0B9GQUJ2Qzr5IeUkwMks1R19sSWM/view) indirizzo.
 
 * Concedere i permessi di esecuzione con il comando
 
