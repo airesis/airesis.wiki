@@ -1,6 +1,6 @@
 This guide explains how to block users that violate Terms or Privacy Policy.
 
-1.) Access to `Administration Panel`.
+1.) Access to `Administration Panel` with an administrator account.
 
 2.) In the `Lock users` screen, enter the email address of the account that you want to block and then press `Go`.
 
