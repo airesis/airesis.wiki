@@ -1,7 +1,9 @@
 This guide explains how to block users that violate Terms or Privacy Policy.
 
-1.) Open PostgreSQL using pgAdmin
+1.) Access to `Administration Panel`.
 
-2.) Connect to the Airesis database and go to the `Users` table where you can view all registered users.
+2.) In the `Lock users` screen, enter the email address of the account that you want to block and then press `Go`.
 
-3.) 
+**Warning:** The email addresses of users can also be viewed in the users table in the database.
+
+3.) To unlock a blocked users, go back into the `Administration Panel` and press the corresponding `Unlock` button for user that you want to unlock in the `List blocked users` on the bottom .
