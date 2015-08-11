@@ -1,9 +1,8 @@
 Install Airesis has never been easier! With the production mode you are ready to go online and open to the public!
 
-_This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to **Airesis v. 4.2.0**._
+_This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to **Airesis v. 4.2.3**._
 
 ## 1. Configure your VPS
-###1.1 Create a new user
 * Create a new user with the command
 
 > adduser username
@@ -17,49 +16,6 @@ _This guide is tested on a **Ubuntu Server 14.10 64-bit** VPS, and will refer to
 > logout
 
 * Access with the newly created user
-
-### 1.2 Install minimal GUI
-Some VPS does not have a graphical interface installed. This step allows you to be able to easily install a GUI. You can manage the PostgreSQL database from PgAdmin, or easily manage files Airesis.
-
-* Upgrade Ubuntu Server
-
-> sudo apt-get update && sudo apt-get upgrade
-
-* Install server x2go
-
-> sudo apt-get install software-properties-common
-
-> sudo apt-add-repository ppa:x2go/stable
-
-Press `Enter` to add the repository.
-
-> sudo apt-get update 
-
-> sudo apt-get install x2goserver x2goserver-xsession
-
-* Install minimal GUI
-
-> sudo apt-get install xfce4
-
-* Restart the server
-
-> sudo reboot
-
-At this point, the server VPS is accessible from the graphical interface.
-
-* Configure x2go client on your computer
-
-Once downloaded, open the x2go client on the computer from you want to access the server, create a new session and configure in this way:
-
-`host: address server`
-
-`login: username`
-
-`SSH port: 22`
-
-`session type: XFCE`
-
-Now start and enter the password of your user to access the GUI.
 
 ### 2. Installation
 * First of all you need to install and run Airesis in development mode. To do so follow [this](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Installation-of-Airesis-(development-mode)) guide.
