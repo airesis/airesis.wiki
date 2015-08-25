@@ -12,4 +12,8 @@
 
 **Note :** `MAILER_DEFAULT_HOST: "www.airesis.eu"` can also be omitted (indicates localhost).
 
+> OVERRIDE_MAIL_RECIPIENT: "_your email address_"
+
+Set your email address to override email receiver in development and test.
+
 * Finally, go to the Settings of your Google Account: [https://myaccount.google.com/](https://myaccount.google.com/) and in the "Access" tab, change the setting "Access for app less safe " from "Blocked" to "Allowed".
