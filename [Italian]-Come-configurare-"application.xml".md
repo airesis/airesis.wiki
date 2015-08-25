@@ -4,9 +4,9 @@
 
 Questa opzione permette di forzare l'uso del protocollo SSL (https) sulla tua applicazione Airesis.
 
-Èpossibile impostare `true` se si intende forzare l'utilizzo dell'SSL, oppure si può impostare `false` se non si intende usarlo.
+È possibile impostare `true` se si intende forzare l'utilizzo dell'SSL, oppure si può impostare `false` se non si intende usarlo.
 
-### 2 - [Optional] Imposta la Secret Key
+### 2 - [Facoltativo] Imposta la Secret Key
 > SECRET_KEY_BASE: "_inserisci la tua secret key qui_"
 
 ### 3 - Configurare le applicazioni social
@@ -34,13 +34,35 @@ Il procedimento è lo stesso utilizzato per la creazione dell'applicazione per F
 
 Per creare un'applicazione Google, recarsi in [questa](https://console.developers.google.com/project) pagina e creare un nuovo progetto. Successivamente recarsi nel menù `APIs & auth`, quindi nel sottomenù `Credentials`. Cliccare su `Create new Client ID` e nella finestra che si apre selezionare `Web application`, compilare tutti i campi necessari. Nella finestra successiva selezionate `Web application` ed inserire il `JavaScript origins` e il `redirect URIs` del vostro dominio rispettando l'esempio. Utilizzare il `Client ID` per il `GOOGLE_APP_ID` ed il `Client Secret` per il campo `GOOGLE_APP_SECRET`.
 
-#####1.4 Configurare Google Maps
+##### 3.4 [Facoltativo] Configurare l'applicazione Meetup
+
+> MEETUP_APP_ID: "_inserisci qui l'id_"
+
+> MEETUP_APP_SECRET: "_inserisci qui il secret_"
+
+È possibile creare un'applicazione Meetup da [questa](http://www.meetup.com/meetup_api/auth/#keys) pagina.
+
+##### 3.5 [Facoltativo] Configurare l'applicazione Linkedin
+
+> LINKEDIN_APP_ID: "_inserisci qui l'id_"
+
+> LINKEDIN_APP_SECRET: "_inserisci qui il secret_"
+
+È possibile creare un'applicazione Meetup da Linkedin [questa](https://developer.linkedin.com/docs/oauth2) pagina.
+
+##### 3.6 Configurare Google Maps
 
 > MAPS_API_KEY: "_inserire qui la vostra chiave per utilizzare il servizio maps di google in Airesis_"
 
 Per generare la vostra MAPS_API_KEY, recarsi in [questa](https://console.developers.google.com/project) pagina e successivamente recarsi nel menù `APIs & auth`, quindi nel sottomenù `Credentials`. Cliccare su `Create new Key` e nella finestra che si apre selezionare `Browser key` ed inserire il vostro dominio. Utilizzare `API key` per il campo `MAPS_API_KEY`.
 
-#####1.5 Configurare il Google Recaptcha
+##### 3.7 [Facoltativo] Configurare Google Analytics
+
+> GOOGLE_ANALYTICS_ID: "_il tuo google analytics id_"
+
+Puoi creare un account Google Analytics (con id) da [questa](http://www.google.com/analytics/) pagina.
+
+#####3.8 Configurare il Google Recaptcha
 
 > RECAPTCHA_PUBLIC: "_inserire qui la chiave pubblica del recaptcha_"
 
@@ -48,9 +70,9 @@ Per generare la vostra MAPS_API_KEY, recarsi in [questa](https://console.develop
 
 Potete generare le chiavi Google Recaptcha da [questa](https://www.google.com/recaptcha/intro/index.html) pagina.
 
-#####1.6 [Configurare il servizio di Geocoding](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurare-il-servizio-di-Geocoding)
+##### 3.9 [Configurare il servizio Geospatial](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurare-il-servizio-di-Geocoding)
 
-### 2 - [Configurare il server email](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
+### 4 - [Configurare il server email](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
 
 ### 3 - Configurare i parametri newsletter
 Questi parametri permettono di gestire informazioni su eventi e novità della piattaforma. È possibile omettere i social networks che non si intende utilizzare.
