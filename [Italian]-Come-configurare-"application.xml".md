@@ -134,9 +134,9 @@ Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"`
 
 ### 10 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
 
-### 11 - [Come configurare Amazon CloudFront](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-CloudFront)
+### 11 - [Configurare Amazon CloudFront](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-CloudFront)
 
-### 9 - Configurare le Costanti
+### 12 - Configurare le Costanti
 > ACTIVE_USERS_PERCENTAGE: "100"
 
 Questa variabile rappresenta la percentuale di utenti attivi dell'intera piattaforma necessaria per calcolare i quorum SOLO nello Spazio Comune. Questa variabile è utile per fornire quorum accessibili nello spazio aperto.
