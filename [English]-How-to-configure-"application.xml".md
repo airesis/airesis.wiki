@@ -125,16 +125,16 @@ When Airesis crashes, or the background processes of Airesis send a message, the
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-### 9 - Configure DEVISE SECRET KEY
+### 9 - Configure Devise
 Place the terminal in the root of Airesis and run the following command
 
 > rake secret
 
 Add the secret key generated in the parameter `DEVISE_SECRET_KEY: "here"`
 
-### 8 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
+### 10 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
 
-### 9 - Configure Constants
+### 11 - Configure Constants
 > ACTIVE_USERS_PERCENTAGE: "100"
 
 This variable represents the percentage of active users of the entire platform necessary to calculate the quorum for Open Space ONLY. This variable is useful to provide quorum accessible open space.
