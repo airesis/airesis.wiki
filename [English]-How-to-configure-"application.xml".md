@@ -134,7 +134,9 @@ Add the secret key generated in the parameter `DEVISE_SECRET_KEY: "here"`
 
 ### 10 - [Configure Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-Simple-Storage-(S3))
 
-### 11 - Configure Constants
+### 11 - [Configure Amazon Cloudfront for assets and resources](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-CloudFront)
+
+### 12 - Configure Constants
 > ACTIVE_USERS_PERCENTAGE: "100"
 
 This variable represents the percentage of active users of the entire platform necessary to calculate the quorum for Open Space ONLY. This variable is useful to provide quorum accessible open space.
