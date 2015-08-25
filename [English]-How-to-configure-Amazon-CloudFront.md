@@ -8,7 +8,7 @@
 
 4. In the **Origin Domain Name** enter the URL of your website, next click on **Create Distribution** at the bottom of the page.
 
-5. Wait the **Deployed** Status, then copy the **Domain Name** (example abcdef.cloudfront.net) in the field `ASSETS_HOST: "domainname.cloudfront.net"` of config/applicazion.yml.
+5. Wait the **Deployed** Status, then copy the **Domain Name** (example: abcdef.cloudfront.net) in the field `ASSETS_HOST: "domainname.cloudfront.net"` of config/applicazion.yml.
 
 ### 2 - Cloudfront for resources
 
@@ -18,4 +18,4 @@
 
 3. Click in the **Origin Domain Name** field and set your Amazon S3 Bucket used for your Airesis, next click on **Create Distribution** at the bottom of the page.
 
-4. Wait the **Deployed** Status, then copy the **Domain Name** (example abcdef.cloudfront.net) in the field `AWS_ALIAS: "static.yourwebsite.com"` of config/applicazion.yml.
+4. Wait the **Deployed** Status, then copy the **Domain Name** (example: abcdef.cloudfront.net) in the field `AWS_ALIAS: "static.yourwebsite.com"` of config/applicazion.yml.
