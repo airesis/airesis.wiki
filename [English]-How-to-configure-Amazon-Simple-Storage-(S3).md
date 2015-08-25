@@ -2,7 +2,7 @@
 
 2. Once you have successfully registered an account go to the Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home)
 
-3. Click "Create Bucket", enter a name and set the desired location, finally click "Create".
+3. Click "S3" and next click "Create Bucket", enter a name and set the desired location, finally click "Create".
 
 4. Copy the name of the Bucket, newly created, in the field `AWS_BUCKET: "_namebucket_"` of application.xml file of Airesis.
 
