@@ -136,7 +136,7 @@ Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"`
 
 ### 11 - [Configurare Amazon CloudFront](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-CloudFront)
 
-### 12 - Configurare le Costanti
+### 12 - [Facoltativo] Configurare le Costanti
 > ACTIVE_USERS_PERCENTAGE: "100"
 
 Questa variabile rappresenta la percentuale di utenti attivi dell'intera piattaforma necessaria per calcolare i quorum SOLO nello Spazio Comune. Questa variabile è utile per fornire quorum accessibili nello spazio aperto.
@@ -231,3 +231,11 @@ Attenzione queste sono variabili per un esperto, non modificare se non si sa che
 > OTHERS_CHOOSE_VOTE_DATE_DAYS: "5"
 
 Questa variabile indica il numero di giorni dopo il quale se l'autore non ha scelto una data di votazione, gli utenti che hanno il diritto di scegliere un giorno per la votazione, possono farlo.
+
+### 13 - [Facoltativo] Configurare Paypal
+
+> PAYPAL_MERCHANT: ""
+
+> PAYPAL_URL: "https://www.sandbox.paypal.com/cgi-bin/webscr"
+
+È possibile sostituire le variabili del servizio Paypal come si preferisce, oppure cancellarle se non si intende usarlo.
