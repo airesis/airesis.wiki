@@ -4,4 +4,10 @@
 
 2. Once you have successfully registered an account go to the Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home)
 
-3. Click **Cloudfront** and next click **Create Distribution**, enter a name and set the desired location, finally click **Create**.
+3. Click **Cloudfront** and next **Create Distribution**, finally click **Get Started** for Web.
+
+4. In the **Origin Domain Name** enter the URL of your website, then at the bottom of the page click on **Create Distribution**.
+
+5. Wait the **Deployed** Status, then copy the **Domain Name** (example abcdef.cloudfront.net) in the field `ASSETS_HOST: "domainname.cloudfront.net"` of config/applicazion.yml.
+
+### 2 - Cloudfront for resources
