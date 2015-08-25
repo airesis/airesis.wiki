@@ -134,7 +134,7 @@ Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"`
 
 ### 10 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
 
-### 11 - [Configure Amazon Cloudfront for assets and resources](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-CloudFront)
+### 11 - [Come configurare Amazon CloudFront](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-CloudFront)
 
 ### 9 - Configurare le Costanti
 > ACTIVE_USERS_PERCENTAGE: "100"
