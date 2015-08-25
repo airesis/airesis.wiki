@@ -6,7 +6,7 @@ This option allow to force use of SSL protocol (https) on your Airesis applicati
 
 You can set `true` if you want force SSL, or you can set `false` if you don't want it.
 
-### 2 - Set the Secret Key
+### 2 - [Optional] Set the Secret Key
 > SECRET_KEY_BASE: "_insert your secret key here_"
 
 ### 3 - Configure social applications
@@ -93,14 +93,14 @@ The address of the user management.
 
 > NEWSLETTER_HOME_URL: "_your domain_"
 
-### 4 - Configure the email account for feedbacks (Send Feedbacks)
+### 6 - Configure the email account for feedbacks (Send Feedbacks)
 Set these values ​​to send and receive feedback from the users
 
 > FEEDBACK_SENDER: "Feedback <email for sending feedback to users>"
 
 > FEEDBACK_RECEIVER: "email on which receive reports from users"
 
-### 5 - Configure the email account used by services
+### 7 - Configure the email account used by services
 The email address used by all email services
 
 > DEFAULT_FROM: "App <the sender email>"
@@ -109,7 +109,7 @@ The email address used by all email services
 
 When Airesis crashes, or the background processes of Airesis send a message, they will be received through the email quoted above.
 
-### 6 - Configure the administrator account
+### 8 - Configure the administrator account
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -125,7 +125,7 @@ When Airesis crashes, or the background processes of Airesis send a message, the
 
 > ADMIN_PASSWORD: "_insert here the password for your administrator account_"
 
-### 7 - Configure DEVISE SECRET KEY
+### 9 - Configure DEVISE SECRET KEY
 Place the terminal in the root of Airesis and run the following command
 
 > rake secret
