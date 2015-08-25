@@ -74,33 +74,33 @@ Potete generare le chiavi Google Recaptcha da [questa](https://www.google.com/re
 
 ### 4 - [Configurare il server email](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
 
-### 3 - Configurare i parametri newsletter
+### 5 - Configurare i parametri newsletter
 Questi parametri permettono di gestire informazioni su eventi e novità della piattaforma. È possibile omettere i social networks che non si intende utilizzare.
 
-> NEWSLETTER_FROM_ADDRESS: "l'indirizzo email"
+> NEWSLETTER_FROM_ADDRESS: "_l'indirizzo email_"
 
 La newsletter viene inviata a nome di questa email.
 
-> NEWSLETTER_TWITTER_URL: "url dell'account twitter"
+> NEWSLETTER_TWITTER_URL: "_url dell'account twitter_"
 
-> NEWSLETTER_FACEBOOK_URL: "url dell'account facebook"
+> NEWSLETTER_FACEBOOK_URL: "_url dell'account facebook_"
 
-> NEWSLETTER_GOOGLEPLUS_URL: "url dell'account googleplus"
+> NEWSLETTER_GOOGLEPLUS_URL: "_url dell'account googleplus_"
 
-> NEWSLETTER_PREFERENCES_URL: "http://il-vostro-dominio/users/alarm_preferences"
+> NEWSLETTER_PREFERENCES_URL: "_http://il-vostro-dominio/users/alarm_preferences_"
 
 L'indirizzo della gestione degli utenti.
 
-> NEWSLETTER_HOME_URL: "il-vostro-dominio"
+> NEWSLETTER_HOME_URL: "_il-vostro-dominio_"
 
-### 4 - Configurare l'account email dei feedbacks (Invio segnalazioni)
+### 6 - Configurare l'account email dei feedbacks (Invio segnalazioni)
 Impostare questi valori per inviare e ricevere feedback da parte degli utenti
 
 > FEEDBACK_SENDER: "Feedback <email di invio feedback agli utenti>"
 
 > FEEDBACK_RECEIVER: "email su cui ricevere le segnalazioni da parte degli utenti"
 
-### 5 - Configurare l'account email utilizzato dai servizi
+### 7 - Configurare l'account email utilizzato dai servizi
 L'indirizzo email su cui si basano tutti i servizi di posta elettronica
 
 > DEFAULT_FROM: "App <il mittente email>"
@@ -109,7 +109,7 @@ L'indirizzo email su cui si basano tutti i servizi di posta elettronica
 
 Quando Airesis va incontro ad un errore, oppure i processi in background di Airesis inviano una segnalazione, saranno ricevute attraverso l'email sopra citata.
 
-### 6 - Configurare i dati per l'accesso in amministratore
+### 8 - Configurare i dati per l'accesso in amministratore
 
 > APP_SHORT_NAME: "_Airesis_"
 
@@ -125,14 +125,16 @@ Quando Airesis va incontro ad un errore, oppure i processi in background di Aire
 
 > ADMIN_PASSWORD: "_inserire qui la password del vostro account amministratore_"
 
-### 7 - Configurare DEVISE SECRET KEY
+### 9 - Configurare Devide
 Posizionare il terminale nella root di Airesis e lanciare il seguente comando
 
 > rake secret
 
 Aggiungere la secret key generata nel parametro `DEVISE_SECRET_KEY: "qui"` 
 
-### 8 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
+### 10 - [Configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
+
+### 11 - [Configure Amazon Cloudfront for assets and resources](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-CloudFront)
 
 ### 9 - Configurare le Costanti
 > ACTIVE_USERS_PERCENTAGE: "100"
