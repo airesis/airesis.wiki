@@ -1,21 +1,21 @@
-### 1 - Cloudfront for assets
+### 1 - Cloudfront per gli assets
 
-1. Go to page: [https://aws.amazon.com/it/cloudfront/](https://aws.amazon.com/it/cloudfront/) and register a new account by entering all the data or log in if you already have one.
+1. Vai alla pagina: [https://aws.amazon.com/it/cloudfront/](https://aws.amazon.com/it/cloudfront/) e registra un nuovo account inserendo tutti i dati richiesti, oppure accedi con il tuo account esistente se ne possiedi già uno.
 
-2. Once you have successfully registered an account go to the Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home)
+2. Una volta completata la registrazione o l'accesso al tuo account, vai alla Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home)
 
-3. Click **Cloudfront** and next **Create Distribution**, finally click **Get Started** for Web.
+3. Clicca **Cloudfront** e poi clicca **Create Distribution**, infine clicca **Get Started** nella sezione Web.
 
-4. In the **Origin Domain Name** enter the URL of your website, next click on **Create Distribution** at the bottom of the page.
+4. Nel campo **Origin Domain Name** inserisci l'URL del tuo sito web, in seguito clicca **Create Distribution** in fondo alla pagina.
 
-5. Wait the **Deployed** Status, then copy the **Domain Name** (example abcdef.cloudfront.net) in the field `ASSETS_HOST: "domainname.cloudfront.net"` of config/applicazion.yml.
+5. Attendi che dia come Status **Deployed**, poi copia il **Domain Name** (esempio: abcdef.cloudfront.net) nel campo `ASSETS_HOST: "domainname.cloudfront.net"` del file config/applicazion.yml.
 
-### 2 - Cloudfront for resources
+### 2 - Cloudfront per le risorse
 
-1. Go to the Amazon Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home) again.
+1. Accedi nuovamente alla tua Amazon Console: [https://console.aws.amazon.com/console/home](https://console.aws.amazon.com/console/home).
 
-2. Click **Cloudfront** and next **Create Distribution**, finally click **Get Started** for Web.
+2. Clicca **Cloudfront** successivamente clicca **Create Distribution**, infine clicca **Get Started** nella sezione Web.
 
-3. Click in the **Origin Domain Name** field and set your Amazon S3 Bucket used for your Airesis, next click on **Create Distribution** at the bottom of the page.
+3. Clicca nel campo **Origin Domain Name** e seleziona il tuo Amazon S3 Bucket che usi per Airesis, successivamente clicca su **Create Distribution** in fondo alla pagina.
 
-4. Wait the **Deployed** Status, then copy the **Domain Name** (example abcdef.cloudfront.net) in the field `AWS_ALIAS: "static.yourwebsite.com"` of config/applicazion.yml.
+4. Attendi che dia come Status **Deployed**, poi copia il **Domain Name** (esempio: abcdef.cloudfront.net) in the field `AWS_ALIAS: "static.yourwebsite.com"` of config/applicazion.yml.
