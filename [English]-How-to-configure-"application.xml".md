@@ -1,12 +1,16 @@
 ### 1 - Set the SSL
+
 > FORCE_SSL: "_true or false_"
 
 This option allow to force use of SSL protocol (https) on your Airesis application.
 
 You can set `true` if you want force SSL, or you can set `false` if you don't want it.
 
-### 2 - Configure social applications
-##### 1.1 [Optional] Configure the Facebook application
+### 2 - Set the Secret Key
+> SECRET_KEY_BASE: "_insert your secret key here_"
+
+### 3 - Configure social applications
+##### 3.1 [Optional] Configure the Facebook application
 
 > FACEBOOK_APP_ID: "_insert id here_"
 
@@ -14,7 +18,7 @@ You can set `true` if you want force SSL, or you can set `false` if you don't wa
 
 If you do not know how to do, please consult [this](https://developers.facebook.com/docs/web/tutorials/scrumptious/register-facebook-application?locale=it_IT) guide.
 
-##### 1.2 [Optional] Configure the Twitter application
+##### 3.2 [Optional] Configure the Twitter application
 
 > TWITTER_APP_ID: "_insert id here_"
 
@@ -22,13 +26,29 @@ If you do not know how to do, please consult [this](https://developers.facebook.
 
 The procedure is the same one used to create the Facebook application. You can create a Twitter application from [this](https://spring.io/guides/gs/register-twitter-app/) page.
 
-##### 1.3 [Optional] Configure the Google application
+##### 3.3 [Optional] Configure the Google application
 
 > GOOGLE_APP_ID: "_insert id here_"
 
 > GOOGLE_APP_SECRET: "_insert secret here_"
 
 To create a Google application, go to [this](https://console.developers.google.com/project) page and create a new project. Next go to the `APIs & auth` menu, then go to `Credentials` submenu. Click on `Create new Client ID` and then select `Web application`, fill in all necessary fields. In the next window select `Web application` and insert `JavaScript origins` and `redirect URIs` of your domain respecting the example. Use `Client ID` for `GOOGLE_APP_ID` ​​and `Client secret` for `GOOGLE_APP_SECRET`.
+
+##### 3.4 [Optional] Configure the Meetup application
+
+> MEETUP_APP_ID: "_insert id here_"
+
+> MEETUP_APP_SECRET: "_insert secret here_"
+
+You can create a Meetup application from [this](http://www.meetup.com/meetup_api/auth/#keys) page.
+
+##### 3.5 [Optional] Configure the Linkedin application
+
+> LINKEDIN_APP_ID: "_insert id here_"
+
+> LINKEDIN_APP_SECRET: "_insert secret here_"
+
+You can create a Linkedin application from [this](https://developer.linkedin.com/docs/oauth2) page.
 
 ##### 1.4 Configure Google Maps
 
