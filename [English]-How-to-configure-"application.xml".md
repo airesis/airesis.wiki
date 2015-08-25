@@ -77,21 +77,21 @@ You can generate the Google Recaptcha keys from [this](https://www.google.com/re
 ### 5 - Configure newsletter parameters
 These parameters are used to manage information about events and news of the platform. You can omit the social networks that will not be used.
 
-> NEWSLETTER_FROM_ADDRESS: "email address" 
+> NEWSLETTER_FROM_ADDRESS: "_email address_" 
 
 The newsletter is sent on behalf of this email.
 
-> NEWSLETTER_TWITTER_URL: "twitter url account"
+> NEWSLETTER_TWITTER_URL: "_twitter url account_"
 
-> NEWSLETTER_FACEBOOK_URL: "facebook url account"
+> NEWSLETTER_FACEBOOK_URL: "_facebook url account_"
 
-> NEWSLETTER_GOOGLEPLUS_URL: "googleplus url account"
+> NEWSLETTER_GOOGLEPLUS_URL: "_googleplus url account_"
 
-> NEWSLETTER_PREFERENCES_URL: "http://your- domain/users/alarm_preferences" 
+> NEWSLETTER_PREFERENCES_URL: "_http://your-domain_/users/alarm_preferences" 
 
 The address of the user management.
 
-> NEWSLETTER_HOME_URL: "your- domain"
+> NEWSLETTER_HOME_URL: "_your domain_"
 
 ### 4 - Configure the email account for feedbacks (Send Feedbacks)
 Set these values ​​to send and receive feedback from the users
