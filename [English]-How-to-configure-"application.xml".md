@@ -50,13 +50,19 @@ You can create a Meetup application from [this](http://www.meetup.com/meetup_api
 
 You can create a Linkedin application from [this](https://developer.linkedin.com/docs/oauth2) page.
 
-##### 1.4 Configure Google Maps
+##### 3.6 Configure Google Maps
 
 > MAPS_API_KEY: "_insert here your key to use the service of google maps in Airesis_"
 
 To create a Google Maps Key, go to [this](https://console.developers.google.com/project) page and create a new project. Next go to the `APIs & auth` menu, then go to `Credentials` submenu. Click on `Create new Key` and then select `Browser key` and enter your domain. Use `API key` for `MAPS_API_KEY`.
 
-##### 1.5 Configure Google Recaptcha
+##### 3.7 [Optional] Configure Google Analytics
+
+> GOOGLE_ANALYTICS_ID: "_your google analytics id_"
+
+You can create a Google Analytics account (with id) from [this](http://www.google.com/analytics/) page.
+
+##### 3.8 Configure Google Recaptcha
 
 > RECAPTCHA_PUBLIC: "_insert here the recaptcha public key_"
 
@@ -64,7 +70,7 @@ To create a Google Maps Key, go to [this](https://console.developers.google.com/
 
 You can generate the Google Recaptcha keys from [this](https://www.google.com/recaptcha/intro/index.html) page.
 
-##### 1.6 [Configure the Geocoding service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
+##### 3.9 [Configure the Geospatial service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
 
 ### 2 - [Configure the email server](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
