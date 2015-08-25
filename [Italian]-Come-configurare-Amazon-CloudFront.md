@@ -18,4 +18,4 @@
 
 3. Clicca nel campo **Origin Domain Name** e seleziona il tuo Amazon S3 Bucket che usi per Airesis, successivamente clicca su **Create Distribution** in fondo alla pagina.
 
-4. Attendi che dia come Status **Deployed**, poi copia il **Domain Name** (esempio: abcdef.cloudfront.net) in the field `AWS_ALIAS: "static.yourwebsite.com"` of config/applicazion.yml.
+4. Attendi che dia come Status **Deployed**, poi copia il **Domain Name** (esempio: abcdef.cloudfront.net) nel campo `AWS_ALIAS: "static.yourwebsite.com"` del file config/applicazion.yml.
