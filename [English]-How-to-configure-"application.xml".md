@@ -3,7 +3,7 @@
 
 This option allow to force use of SSL protocol (https) on your Airesis application.
 
-You can set `true` if you want force SSL, or you can set "_false_" if you don't want it.
+You can set `true` if you want force SSL, or you can set `false` if you don't want it.
 
 ### 2 - Configure social applications
 ##### 1.1 [Optional] Configure the Facebook application
