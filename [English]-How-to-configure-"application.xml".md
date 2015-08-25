@@ -240,4 +240,4 @@ This variable indicates the number of days after which if the author has not cho
 
 > PAYPAL_URL: "https://www.sandbox.paypal.com/cgi-bin/webscr"
 
-Replace the Paypal variables as you like, or delete them from config/application.yml if you do not intend to use.
+Replace the Paypal variables as you like, or delete them if you do not intend to use.
