@@ -72,9 +72,9 @@ You can generate the Google Recaptcha keys from [this](https://www.google.com/re
 
 ##### 3.9 [Configure the Geospatial service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
 
-### 2 - [Configure the email server](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
+### 4 - [Configure the email server](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-the-email-server-using-Gmail)
 
-### 3 - Configure newsletter parameters
+### 5 - Configure newsletter parameters
 These parameters are used to manage information about events and news of the platform. You can omit the social networks that will not be used.
 
 > NEWSLETTER_FROM_ADDRESS: "email address" 
