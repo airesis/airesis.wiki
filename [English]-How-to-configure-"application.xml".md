@@ -136,7 +136,7 @@ Add the secret key generated in the parameter `DEVISE_SECRET_KEY: "here"`
 
 ### 11 - [Configure Amazon Cloudfront for assets and resources](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-Amazon-CloudFront)
 
-### 12 - Configure Constants
+### 12 - [Optional] Configure Constants
 > ACTIVE_USERS_PERCENTAGE: "100"
 
 This variable represents the percentage of active users of the entire platform necessary to calculate the quorum for Open Space ONLY. This variable is useful to provide quorum accessible open space.
@@ -233,3 +233,11 @@ Warning this is an expert variable, don't touch it if you don't know what are yo
 > OTHERS_CHOOSE_VOTE_DATE_DAYS: "5"
 
 This variable indicates the number of days after which if the author has not chose a voting date, the users which have the right to choose a vote day, can do it.
+
+### 13 - [Optional] Configure Paypal
+
+> PAYPAL_MERCHANT: ""
+
+> PAYPAL_URL: "https://www.sandbox.paypal.com/cgi-bin/webscr"
+
+Replace the Paypal variables as you like, or delete them from config/application.yml if you do not intend to use.
