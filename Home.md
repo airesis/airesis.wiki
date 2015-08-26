@@ -18,10 +18,6 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-%22application.xml%22)
 
-* [[English] Configure the Geocoding service](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Configure-the-Geocoding-service)
-
-* [[English] How to block users](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-block-users)
-
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
