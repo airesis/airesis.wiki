@@ -40,26 +40,6 @@ This guide allows, if followed step by step, to completely install Airesis on a 
 
 * [[English] How to block users](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-block-users)
 
-
-### Italian
-
-* [[Italian] Come impostare un account amministratore o moderatore](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-un-account-amministratore-o-moderatore)
-
-* [[Italian] Come configurare "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-%22application.xml%22)
-
-* [[Italian] Come impostare la lingua predefinita](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-impostare-la-lingua-predefinita)
-
-* [[Italian] Come configurare Amazon Simple Storage (S3)](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-Simple-Storage-(S3))
-
-* [[Italian] Come configurare Amazon CloudFront](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-Amazon-CloudFront)
-
-* [[Italian] Come configurare il server email usando Gmail](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-configurare-il-server-email-usando-Gmail)
-
-* [[Italian] Configurare il servizio di Geocoding](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Configurare-il-servizio-di-Geocoding)
-
-* [[Italian] Come bloccare gli utenti](https://github.com/coorasse/Airesis/wiki/%5BItalian%5D-Come-bloccare-gli-utenti)
-
-
 # 4. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
