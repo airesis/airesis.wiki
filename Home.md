@@ -3,32 +3,17 @@
 
 * [[Italian] Wiki di Airesis](http://wiki.airesis.eu/doku.php?id=it:start)
 
-# 2. Installation Instructions
-Here is the complete guide to install Airesis in local or on a VPS. It is divided into sections so you can install modules when you need it.
-
-This guide allows, if followed step by step, to completely install Airesis on a Linux system with Debian (example Ubuntu) without difficulty, but the steps are the same also in the Windows environment. Airesis is a standard RubyOnRails application.
-
-### English
-
-* [[English] Installation of Airesis (production mode)](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-Installation-of-Airesis-(production-mode))
-
-# 3. Additional Guides
-
-### English
-
-* [[English] How to configure "application.xml"](https://github.com/coorasse/Airesis/wiki/%5BEnglish%5D-How-to-configure-%22application.xml%22)
-
-# 4. REST Services
+# 2. REST Services
 Airesis provides a complete suite of REST Services in JSON format to build personalized clients. Go to the specification page for more infos:
 [REST Services API](wiki/REST-Services-API)
 
-# 5. Release Notes
+# 3. Release Notes
 We have a complete list of release notes located here: [Release Notes](https://docs.google.com/document/d/1C8cwT7DB4fp3Oq-har2ZxGRT1g0msLn3cCaYBOUD-70/edit)
 
-# 6. Technical Support
+# 4. Technical Support
 For support services you can open an Issue [Here](https://github.com/coorasse/Airesis/issues) (Speak English)
 
-# 7. Application License
+# 5. Application License
 This software is released under AGPL license.
 
 For the license terms , see the `LICENSE` file available within the project.
